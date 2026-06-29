@@ -1,0 +1,2316 @@
+canonical_identifier: bkk:krp/KR3j0009/bkk/v1/markers/1
+seq: 1
+markers:
+  front:
+  - {type: variant, offset: 0, length: 0, content: '', SBCK: 吕氏春秋第一卷髙氏訓解雲間宋􅀖乂張􅀖瑩徐益孫何玉畏校}
+  - {type: page-break, offset: 0, content: '', id: KR3j0009_SBCK_001-1a}
+  - {type: variant, offset: 0, length: 7, content: 孟春紀第一孟春, WYG: 正月}
+  - {type: variant, offset: 0, length: 0, content: '', krp: 吕氏春秋第一卷髙氏訓解雲間宋邦乂張邦瑩徐益孫何玉畏校}
+  body:
+  - {type: xml-element, offset: 5, content: '', id: KR3j0009_tls_001-bkkxmlele1}
+  - {type: xml-element, offset: 5, content: '', id: KR3j0009_tls_001-bkkxmlele2}
+  - {type: xml-element, offset: 5, content: '', id: KR3j0009_tls_001-bkkxmlele3}
+  - {type: 'tls:seg', offset: 5, content: '', id: KR3j0009_tls_001-1a.3}
+  - {type: punctuation, offset: 5, content: 《, id: KR3j0009_tls_001-bkkpn1}
+  - {type: variant, offset: 5, length: 1, content: 孟, SBCK: 正}
+  - {type: variant, offset: 5, length: 1, content: 孟, krp: 正}
+  - {type: variant, offset: 6, length: 1, content: 春, SBCK: 月}
+  - {type: variant, offset: 6, length: 1, content: 春, krp: 月}
+  - {type: punctuation, offset: 8, content: 》, id: KR3j0009_tls_001-bkkpn2}
+  - {type: 'tls:seg', offset: 8, content: '', id: KR3j0009_tls_001-2a.1}
+  - {type: xml-element, offset: 8, content: '', id: KR3j0009_tls_001-bkkxmlele4}
+  - {type: xml-element, offset: 8, content: '', id: KR3j0009_tls_001-bkkxmlele5}
+  - {type: 'tls:seg', offset: 8, content: '', id: KR3j0009_tls_001-2a.2}
+  - {type: punctuation, offset: 10, content: ：, id: KR3j0009_tls_001-bkkpn3}
+  - {type: punctuation, offset: 14, content: ：, id: KR3j0009_tls_001-bkkpn4}
+  - {type: 'tls:seg', offset: 14, content: '', id: KR3j0009_tls_001-2a.3}
+  - {type: punctuation, offset: 18, content: ，, id: KR3j0009_tls_001-bkkpn5}
+  - {type: 'tls:seg', offset: 18, content: '', id: KR3j0009_tls_001-2a.4}
+  - {type: variant, offset: 18, length: 0, content: '', SBCK: 室北方宿衛之分野是月孟長春時夏之正月也營此宿日􅄤}
+  - {type: variant, offset: 18, length: 0, content: '', WYG: 孟長春時夏之正月也營室北方宿衛之分野是月日躔此宿}
+  - {type: variant, offset: 18, length: 0, content: '', krp: 室北方宿衛之分野是月孟長春時夏之正月也營此宿日躔}
+  - {type: punctuation, offset: 21, content: ，, id: KR3j0009_tls_001-bkkpn6}
+  - {type: 'tls:seg', offset: 21, content: '', id: KR3j0009_tls_001-2a.5}
+  - {type: punctuation, offset: 24, content: 。, id: KR3j0009_tls_001-bkkpn7}
+  - {type: xml-element, offset: 24, content: '', id: KR3j0009_tls_001-bkkxmlele6}
+  - {type: xml-element, offset: 24, content: '', id: KR3j0009_tls_001-bkkxmlele7}
+  - {type: 'tls:seg', offset: 24, content: '', id: KR3j0009_tls_001-2a.6}
+  - {type: variant, offset: 24, length: 0, content: '', SBCK: 燕之分野是月昏旦時皆中於參西方宿晉之分野尾東方宿方南}
+  - {type: variant, offset: 24, length: 0, content: '', WYG: 參西方宿晉之分野尾東方宿燕之分野是月昏旦時皆中於南方}
+  - {type: variant, offset: 24, length: 0, content: '', krp: 燕之分野是月昏旦時皆中於參西方宿晉之分野尾東方宿方南}
+  - {type: punctuation, offset: 28, content: 。, id: KR3j0009_tls_001-bkkpn8}
+  - {type: 'tls:seg', offset: 28, content: '', id: KR3j0009_tls_001-2a.7}
+  - {type: variant, offset: 31, length: 1, content: 皞, SBCK: 皥木德王天下之號死祀於東甲乙木日也太皥伏羲氏以德之帝方爲木}
+  - {type: variant, offset: 31, length: 1, content: 皞, WYG: 皥甲乙木日也太皥伏羲氏以木徳王天下之號死祀於東方為木徳之帝}
+  - {type: variant, offset: 31, length: 1, content: 皞, krp: 皥木德王天下之號死祀於東甲乙木日也太皥伏羲氏以德之帝方爲木}
+  - {type: punctuation, offset: 32, content: 。, id: KR3j0009_tls_001-bkkpn9}
+  - {type: 'tls:seg', offset: 32, content: '', id: KR3j0009_tls_001-2a.8}
+  - {type: page-break, offset: 32, content: '', id: KR3j0009_WYG_001-1b, image: WYG0848/WYG0848-0278d.png}
+  - {type: punctuation, offset: 36, content: 。, id: KR3j0009_tls_001-bkkpn10}
+  - {type: 'tls:seg', offset: 36, content: '', id: KR3j0009_tls_001-2a.9}
+  - {type: variant, offset: 36, length: 0, content: '', SBCK: 木德之帝死爲木官之神句芒少皥氏之裔子曰重佐}
+  - {type: variant, offset: 36, length: 0, content: '', WYG: 句芒少皥氏之裔子曰重佐木徳之帝死為木官之神}
+  - {type: variant, offset: 36, length: 0, content: '', krp: 木德之帝死爲木官之神句芒少皥氏之裔子曰重佐}
+  - {type: variant, offset: 37, length: 1, content: 蟲, SBCK: 􅆉}
+  - {type: punctuation, offset: 39, content: 。, id: KR3j0009_tls_001-bkkpn11}
+  - {type: 'tls:seg', offset: 39, content: '', id: KR3j0009_tls_001-2a.10}
+  - {type: punctuation, offset: 42, content: 。, id: KR3j0009_tls_001-bkkpn12}
+  - {type: 'tls:seg', offset: 42, content: '', id: KR3j0009_tls_001-2a.11}
+  - {type: variant, offset: 42, length: 0, content: '', SBCK: 屬也龍爲之長角木也位在東方東方少陽物去太隂甲散爲鱗鱗魚}
+  - {type: variant, offset: 42, length: 0, content: '', WYG: 東方少陽物去太隂甲散為鱗鱗魚屬也龍為之長角木也位在東方}
+  - {type: variant, offset: 42, length: 0, content: '', krp: 屬也龍爲之長角木也位在東方東方少陽物去太隂甲散爲鱗鱗魚}
+  - {type: punctuation, offset: 45, content: （, id: KR3j0009_tls_001-bkkpn13}
+  - {type: variant, offset: 45, length: 1, content: 簇, WYG: ''}
+  - {type: punctuation, offset: 46, content: ）, id: KR3j0009_tls_001-bkkpn14}
+  - {type: variant, offset: 46, length: 1, content: 蔟, SBCK: ''}
+  - {type: variant, offset: 46, length: 1, content: 蔟, krp: ''}
+  - {type: punctuation, offset: 47, content: 。, id: KR3j0009_tls_001-bkkpn15}
+  - {type: 'tls:seg', offset: 47, content: '', id: KR3j0009_tls_001-2a.12}
+  - {type: variant, offset: 48, length: 0, content: '', WYG: 數八太蔟陽律也竹管音與太蔟聲和太陰氣衰少陽氣發萬物動生蔟地而出故曰律中太蔟五行數五木第三故}
+  - {type: punctuation, offset: 50, content: 。, id: KR3j0009_tls_001-bkkpn16}
+  - {type: 'tls:seg', offset: 50, content: '', id: KR3j0009_tls_001-2a.13}
+  - {type: variant, offset: 50, length: 0, content: '', SBCK: 氣衰少陽氣發萬物動生簇地而出故太簇陽律也竹管音與太簇聲和太隂五木第三故數八曰律中太蔟五行數}
+  - {type: page-break, offset: 50, content: '', id: KR3j0009_SBCK_001-1b}
+  - {type: variant, offset: 50, length: 0, content: '', krp: 氣衰少陽氣發萬物動生簇地而出故太簇陽律也竹管音與太簇聲和太隂五木第三故數八曰律中太蔟五行數}
+  - {type: punctuation, offset: 53, content: 。, id: KR3j0009_tls_001-bkkpn17}
+  - {type: 'tls:seg', offset: 53, content: '', id: KR3j0009_tls_001-2a.14}
+  - {type: punctuation, offset: 56, content: 。, id: KR3j0009_tls_001-bkkpn18}
+  - {type: 'tls:seg', offset: 56, content: '', id: KR3j0009_tls_001-2a.15}
+  - {type: variant, offset: 56, length: 0, content: '', SBCK: 味酸酸者鑚也春東方木王木出羶木香羶也萬物應陽鑚地而}
+  - {type: variant, offset: 56, length: 0, content: '', WYG: 春東方木王木味酸酸者鑚也萬物應陽鑚地而出羶木香羶也}
+  - {type: variant, offset: 56, length: 0, content: '', krp: 味酸酸者鑚也春東方木王木出羶木香羶也萬物應陽鑚地而}
+  - {type: variant, offset: 58, length: 1, content: 戶, SBCK: 戸}
+  - {type: variant, offset: 58, length: 1, content: 戶, WYG: 户}
+  - {type: variant, offset: 58, length: 1, content: 戶, krp: 戸}
+  - {type: punctuation, offset: 59, content: 。, id: KR3j0009_tls_001-bkkpn19}
+  - {type: 'tls:seg', offset: 59, content: '', id: KR3j0009_tls_001-2a.16}
+  - {type: punctuation, offset: 62, content: 。, id: KR3j0009_tls_001-bkkpn20}
+  - {type: xml-element, offset: 62, content: '', id: KR3j0009_tls_001-bkkxmlele8}
+  - {type: xml-element, offset: 62, content: '', id: KR3j0009_tls_001-bkkxmlele9}
+  - {type: 'tls:seg', offset: 62, content: '', id: KR3j0009_tls_001-2a.17}
+  - {type: variant, offset: 62, length: 0, content: '', SBCK: 出由戸故祀戸也蟄伏之􅁼始動生􅁟先食所勝也一說脾属木自用其藏也脾属􅁟陳爼豆脾在前故曰祭先脾春木勝}
+  - {type: variant, offset: 62, length: 0, content: '', WYG: 蟄伏之類始動生出由户故祀户也脾屬土陳俎豆脾在前故曰祭先脾春木勝土先食所勝也一說脾屬木自用其藏也}
+  - {type: variant, offset: 62, length: 0, content: '', krp: 出由戸故祀戸也蟄伏之類始動生土先食所勝也一說脾属木自用其藏也脾属土陳爼豆脾在前故曰祭先脾春木勝}
+  - {type: punctuation, offset: 66, content: 。, id: KR3j0009_tls_001-bkkpn21}
+  - {type: 'tls:seg', offset: 66, content: '', id: KR3j0009_tls_001-2a.18}
+  - {type: variant, offset: 70, length: 0, content: '', SBCK: 火氣温故東風解凍氷泮釋地蟄伏之蟄讀如詩文王之什東方木木火母也動}
+  - {type: variant, offset: 70, length: 0, content: '', WYG: 蟄讀如詩文王之什東方木木火母也火氣温故東風解凍氷泮釋地蟄伏之蟲乗陽始振動}
+  - {type: variant, offset: 70, length: 0, content: '', krp: 火氣温故東風解凍氷泮釋地蟄伏之蟄讀如詩文王之什東方木木火母也動}
+  - {type: punctuation, offset: 71, content: 。, id: KR3j0009_tls_001-bkkpn22}
+  - {type: 'tls:seg', offset: 71, content: '', id: KR3j0009_tls_001-2a.19}
+  - {type: variant, offset: 71, length: 0, content: '', SBCK: 生也蟲乗陽始振}
+  - {type: variant, offset: 71, length: 0, content: '', WYG: 生也}
+  - {type: variant, offset: 71, length: 0, content: '', krp: 生也蟲乗陽始振}
+  - {type: variant, offset: 72, length: 0, content: '', SBCK: 上冰􅆩祭魚動}
+  - {type: variant, offset: 72, length: 0, content: '', WYG: 上冰獺祭魚魚鯉鮒之屬也應陽而動}
+  - {type: variant, offset: 72, length: 0, content: '', krp: 上冰獺祭魚動}
+  - {type: punctuation, offset: 75, content: 。, id: KR3j0009_tls_001-bkkpn23}
+  - {type: 'tls:seg', offset: 75, content: '', id: KR3j0009_tls_001-2a.20}
+  - {type: variant, offset: 75, length: 1, content: 獺, SBCK: 􅆩獱水禽也魚鯉鮒之属也應陽而世謂之}
+  - {type: variant, offset: 76, length: 0, content: '', WYG: 獱水禽也取鯉魚置水邊四面陳之世謂之}
+  - {type: variant, offset: 76, length: 0, content: '', krp: 獱水禽也魚鯉鮒之属也應陽而世謂之}
+  - {type: punctuation, offset: 78, content: 。, id: KR3j0009_tls_001-bkkpn24}
+  - {type: 'tls:seg', offset: 78, content: '', id: KR3j0009_tls_001-2a.21}
+  - {type: variant, offset: 78, length: 0, content: '', SBCK: 爲時候者取鯉魚置水邊四面陳之}
+  - {type: variant, offset: 78, length: 0, content: '', WYG: 為時}
+  - {type: variant, offset: 78, length: 0, content: '', krp: 爲時候者取鯉魚置水邊四面陳之}
+  - {type: variant, offset: 79, length: 1, content: 鴈, WYG: 者候雁}
+  - {type: page-break, offset: 79, content: '', id: KR3j0009_WYG_001-2a, image: WYG0848/WYG0848-0279a.png}
+  - {type: punctuation, offset: 81, content: 。, id: KR3j0009_tls_001-bkkpn25}
+  - {type: xml-element, offset: 81, content: '', id: KR3j0009_tls_001-bkkxmlele10}
+  - {type: xml-element, offset: 81, content: '', id: KR3j0009_tls_001-bkkxmlele11}
+  - {type: 'tls:seg', offset: 81, content: '', id: KR3j0009_tls_001-2a.22}
+  - {type: substitution, offset: 87, original: 个, replacement: 個, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0010}}
+  - {type: punctuation, offset: 88, content: ，, id: KR3j0009_tls_001-bkkpn26}
+  - {type: 'tls:seg', offset: 88, content: '', id: KR3j0009_tls_001-2a.23}
+  - {type: variant, offset: 88, length: 1, content: 乘, SBCK: 明堂也中方外圜通逹四出各有左右房謂之个猶􅀱時之鴈從彭蠡來北過至北極之沙漠也青陽者北出謂之玄堂是月天子朝日告朔行令於左个之隔也東出謂之青陽南出謂之明堂西出謂之總章北頭室也房東向堂乗}
+  - {type: variant, offset: 88, length: 1, content: 乘, WYG: 候時之雁從彭蠡來北過至北極之沙漠也青陽者明堂也中方外圜通達四出各有左右房謂之个猶隔也東出謂之青陽南出謂之明堂西出謂之總章北出謂之𤣥堂是月天子朝日告朔行令於左个之房東向堂北頭室也乗}
+  - {type: variant, offset: 88, length: 1, content: 乘, krp: 明堂也中方外圜通逹四出各有左右房謂之个猶候時之鴈從彭蠡來北過至北極之沙漠也青陽者北出謂之玄堂是月天子朝日告朔行令於左个之隔也東出謂之青陽南出謂之明堂西出謂之總章北頭室也房東向堂乗}
+  - {type: punctuation, offset: 91, content: ，, id: KR3j0009_tls_001-bkkpn27}
+  - {type: 'tls:seg', offset: 91, content: '', id: KR3j0009_tls_001-2a.24}
+  - {type: punctuation, offset: 94, content: ，, id: KR3j0009_tls_001-bkkpn28}
+  - {type: 'tls:seg', offset: 94, content: '', id: KR3j0009_tls_001-2a.25}
+  - {type: variant, offset: 94, length: 0, content: '', SBCK: 鳴相應和後世不能復致輅車也鸞鳥在衡和在軾以上爲龍七尺以上爲騋六尺以上爲馬也鏄銅爲之餙以金謂之鵉輅也周禮馬八尺}
+  - {type: variant, offset: 94, length: 0, content: '', WYG: 輅車也鸞鳥在衡和在軾鳴相應和後世不能復致鑄銅為之飾以金謂之鸞輅也周禮馬八尺以上為龍七尺以上為騋六尺以上為馬也}
+  - {type: variant, offset: 94, length: 0, content: '', krp: 鳴相應和後世不能復致輅車也鸞鳥在衡和在軾以上爲龍七尺以上爲騋六尺以上爲馬也鏄銅爲之餙以金謂之鵉輅也周禮馬八尺}
+  - {type: substitution, offset: 96, original: 旂, replacement: 旗, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1456}}
+  - {type: punctuation, offset: 97, content: ，, id: KR3j0009_tls_001-bkkpn29}
+  - {type: 'tls:seg', offset: 97, content: '', id: KR3j0009_tls_001-2a.26}
+  - {type: page-break, offset: 97, content: '', id: KR3j0009_SBCK_001-2a}
+  - {type: punctuation, offset: 100, content: ，, id: KR3j0009_tls_001-bkkpn30}
+  - {type: 'tls:seg', offset: 100, content: '', id: KR3j0009_tls_001-2a.27}
+  - {type: variant, offset: 102, length: 0, content: '', WYG: 玊旂旗名交龍為旂載者若今之雞翹車是也服佩也所衣服佩}
+  - {type: punctuation, offset: 103, content: ，, id: KR3j0009_tls_001-bkkpn31}
+  - {type: 'tls:seg', offset: 103, content: '', id: KR3j0009_tls_001-2a.28}
+  - {type: variant, offset: 103, length: 0, content: '', SBCK: 車是也服佩也所衣服佩玉皆青者旂旗名交龍爲旂載者若今之雞翹色也順木}
+  - {type: variant, offset: 103, length: 0, content: '', WYG: 皆青者順木色也}
+  - {type: variant, offset: 103, length: 0, content: '', krp: 車是也服佩也所衣服佩玉皆青者旂旗名交龍爲旂載者若今之雞翹色也順木}
+  - {type: punctuation, offset: 107, content: 。, id: KR3j0009_tls_001-bkkpn32}
+  - {type: 'tls:seg', offset: 107, content: '', id: KR3j0009_tls_001-2a.29}
+  - {type: variant, offset: 108, length: 1, content: 器, SBCK: 噐}
+  - {type: variant, offset: 108, length: 1, content: 器, krp: 噐}
+  - {type: variant, offset: 109, length: 1, content: 䟽, WYG: 疏}
+  - {type: substitution, offset: 109, original: 䟽, replacement: 疏, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3186}}
+  - {type: variant, offset: 111, length: 1, content: 達, SBCK: 逹金土以老食所勝也宗麥属金羊属土是月也逹以象陽氣之射出廟所用之噐皆䟽鏤通}
+  - {type: variant, offset: 111, length: 1, content: 達, krp: 逹金土以老食所勝也宗麥属金羊属土是月也逹以象陽氣之射出廟所用之噐皆䟽鏤通}
+  - {type: punctuation, offset: 112, content: 。, id: KR3j0009_tls_001-bkkpn33}
+  - {type: xml-element, offset: 112, content: '', id: KR3j0009_tls_001-bkkxmlele12}
+  - {type: xml-element, offset: 112, content: '', id: KR3j0009_tls_001-bkkxmlele13}
+  - {type: 'tls:seg', offset: 112, content: '', id: KR3j0009_tls_001-3a.1}
+  - {type: 'tls:seg', offset: 112, content: '', id: KR3j0009_tls_001-3a.2}
+  - {type: variant, offset: 112, length: 0, content: '', WYG: 麥屬金羊屬土是月也金土以老食所勝也宗廟所用之器皆疏鏤通逹以象陽氣之射出}
+  - {type: punctuation, offset: 115, content: ，, id: KR3j0009_tls_001-bkkpn34}
+  - {type: 'tls:seg', offset: 115, content: '', id: KR3j0009_tls_001-3a.3}
+  - {type: punctuation, offset: 118, content: 。, id: KR3j0009_tls_001-bkkpn35}
+  - {type: 'tls:seg', offset: 118, content: '', id: KR3j0009_tls_001-3a.4}
+  - {type: variant, offset: 118, length: 0, content: '', SBCK: 六日而立春冬至後四十在是月也立春之節多}
+  - {type: variant, offset: 118, length: 0, content: '', WYG: 冬至後四十六日而立春立春之節多在是月也}
+  - {type: variant, offset: 118, length: 0, content: '', krp: 六日而立春冬至後四十在是月也立春之節多}
+  - {type: punctuation, offset: 123, content: ，, id: KR3j0009_tls_001-bkkpn36}
+  - {type: 'tls:seg', offset: 123, content: '', id: KR3j0009_tls_001-3a.5}
+  - {type: punctuation, offset: 130, content: ：, id: KR3j0009_tls_001-bkkpn37}
+  - {type: 'tls:seg', offset: 130, content: '', id: KR3j0009_tls_001-3a.6}
+  - {type: punctuation, offset: 130, content: 「, id: KR3j0009_tls_001-bkkpn38}
+  - {type: page-break, offset: 132, content: '', id: KR3j0009_WYG_001-2b, image: WYG0848/WYG0848-0279b.png}
+  - {type: punctuation, offset: 134, content: ，, id: KR3j0009_tls_001-bkkpn39}
+  - {type: 'tls:seg', offset: 134, content: '', id: KR3j0009_tls_001-3a.7}
+  - {type: variant, offset: 135, length: 1, content: 德, WYG: 徳}
+  - {type: punctuation, offset: 138, content: 。, id: KR3j0009_tls_001-bkkpn40}
+  - {type: punctuation, offset: 138, content: 」, id: KR3j0009_tls_001-bkkpn41}
+  - {type: 'tls:seg', offset: 138, content: '', id: KR3j0009_tls_001-3a.8}
+  - {type: variant, offset: 138, length: 0, content: '', SBCK: 以序事故告天子以立春日也盛德在謁告也周禮太史掌國之六典正歲時方也木正東}
+  - {type: variant, offset: 138, length: 0, content: '', WYG: 謁告也周禮太史掌國之六典正歲時以序事故告天子以立春日也盛徳在木正東方也}
+  - {type: variant, offset: 138, length: 0, content: '', krp: 以序事故告天子以立春日也盛德在謁告也周禮太史掌國之六典正歲時方也木正東}
+  - {type: substitution, offset: 141, original: 齋, replacement: 齊, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3904}}
+  - {type: punctuation, offset: 142, content: 。, id: KR3j0009_tls_001-bkkpn42}
+  - {type: 'tls:seg', offset: 142, content: '', id: KR3j0009_tls_001-3a.9}
+  - {type: variant, offset: 142, length: 0, content: '', SBCK: 必遷坐自禋㓗也論語曰齋必變食居}
+  - {type: variant, offset: 142, length: 0, content: '', WYG: 論語曰齋必變食居必遷坐自禋㓗也}
+  - {type: variant, offset: 142, length: 0, content: '', krp: 必遷坐自禋㓗也論語曰齋必變食居}
+  - {type: punctuation, offset: 146, content: ，, id: KR3j0009_tls_001-bkkpn43}
+  - {type: 'tls:seg', offset: 146, content: '', id: KR3j0009_tls_001-3a.10}
+  - {type: punctuation, offset: 164, content: 。, id: KR3j0009_tls_001-bkkpn44}
+  - {type: xml-element, offset: 164, content: '', id: KR3j0009_tls_001-bkkxmlele14}
+  - {type: xml-element, offset: 164, content: '', id: KR3j0009_tls_001-bkkxmlele15}
+  - {type: 'tls:seg', offset: 164, content: '', id: KR3j0009_tls_001-3a.11}
+  - {type: variant, offset: 164, length: 0, content: '', SBCK: 迎春木率使也八里之郊氣於東方}
+  - {type: variant, offset: 164, length: 0, content: '', WYG: 率使也迎春木氣於東方八里之郊}
+  - {type: variant, offset: 164, length: 0, content: '', krp: 迎春木率使也八里之郊氣於東方}
+  - {type: punctuation, offset: 165, content: ，, id: KR3j0009_tls_001-bkkpn45}
+  - {type: 'tls:seg', offset: 165, content: '', id: KR3j0009_tls_001-3a.12}
+  - {type: punctuation, offset: 175, content: 。, id: KR3j0009_tls_001-bkkpn46}
+  - {type: 'tls:seg', offset: 175, content: '', id: KR3j0009_tls_001-3a.13}
+  - {type: variant, offset: 175, length: 0, content: '', SBCK: 也三公至尊賞爵禄之賞但言卿諸侯大夫者也坐而論道不嫌不賞故}
+  - {type: variant, offset: 175, length: 0, content: '', WYG: 賞爵禄之賞也三公至尊坐而論道不嫌不賞故但言卿諸侯大夫者也}
+  - {type: variant, offset: 175, length: 0, content: '', krp: 也三公至尊賞爵禄之賞但言卿諸侯大夫者也坐而論道不嫌不賞故}
+  - {type: variant, offset: 178, length: 1, content: 德, WYG: 徳}
+  - {type: punctuation, offset: 181, content: ，, id: KR3j0009_tls_001-bkkpn47}
+  - {type: 'tls:seg', offset: 181, content: '', id: KR3j0009_tls_001-3a.14}
+  - {type: punctuation, offset: 185, content: ，, id: KR3j0009_tls_001-bkkpn48}
+  - {type: 'tls:seg', offset: 185, content: '', id: KR3j0009_tls_001-3a.15}
+  - {type: punctuation, offset: 189, content: 。, id: KR3j0009_tls_001-bkkpn49}
+  - {type: 'tls:seg', offset: 189, content: '', id: KR3j0009_tls_001-3a.16}
+  - {type: variant, offset: 189, length: 0, content: '', SBCK: 和柔之令行其慶善施其澤惠下至于兆民相三公也出爲二伯一相處于内也布陽德之也無不被}
+  - {type: page-break, offset: 189, content: '', id: KR3j0009_SBCK_001-2b}
+  - {type: variant, offset: 189, length: 0, content: '', WYG: 相三公也出為二伯一相處于内也布陽徳和柔之令行其慶善施其澤惠下至于兆民無不被之也}
+  - {type: variant, offset: 189, length: 0, content: '', krp: 和柔之令行其慶善施其澤惠下至于兆民相三公也出爲二伯一相處于内也布陽德之也無不被}
+  - {type: punctuation, offset: 193, content: ，, id: KR3j0009_tls_001-bkkpn50}
+  - {type: 'tls:seg', offset: 193, content: '', id: KR3j0009_tls_001-3a.17}
+  - {type: punctuation, offset: 197, content: 。, id: KR3j0009_tls_001-bkkpn51}
+  - {type: xml-element, offset: 197, content: '', id: KR3j0009_tls_001-bkkxmlele16}
+  - {type: xml-element, offset: 197, content: '', id: KR3j0009_tls_001-bkkxmlele17}
+  - {type: 'tls:seg', offset: 197, content: '', id: KR3j0009_tls_001-3a.18}
+  - {type: variant, offset: 197, length: 1, content: 迺, SBCK: 所也各得其廼}
+  - {type: variant, offset: 197, length: 1, content: 迺, WYG: 各得其所也廼}
+  - {type: variant, offset: 197, length: 1, content: 迺, krp: 所也各得其廼}
+  - {type: substitution, offset: 197, original: 迺, replacement: 乃, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0004}}
+  - {type: punctuation, offset: 201, content: ，, id: KR3j0009_tls_001-bkkpn52}
+  - {type: 'tls:seg', offset: 201, content: '', id: KR3j0009_tls_001-3a.19}
+  - {type: punctuation, offset: 205, content: ，, id: KR3j0009_tls_001-bkkpn53}
+  - {type: 'tls:seg', offset: 205, content: '', id: KR3j0009_tls_001-3a.20}
+  - {type: punctuation, offset: 213, content: ，, id: KR3j0009_tls_001-bkkpn54}
+  - {type: 'tls:seg', offset: 213, content: '', id: KR3j0009_tls_001-3a.21}
+  - {type: variant, offset: 213, length: 0, content: '', SBCK: 行度遲速太史之職也故典六典法八法日月五星知之也命使司}
+  - {type: variant, offset: 213, length: 0, content: '', WYG: 典六典法八法日月五星行度遲速太史之職也故命使司知之也}
+  - {type: variant, offset: 213, length: 0, content: '', krp: 行度遲速太史之職也故典六典法八法日月五星知之也命使司}
+  - {type: punctuation, offset: 217, content: ，, id: KR3j0009_tls_001-bkkpn55}
+  - {type: 'tls:seg', offset: 217, content: '', id: KR3j0009_tls_001-3a.22}
+  - {type: page-break, offset: 217, content: '', id: KR3j0009_WYG_001-3a, image: WYG0848/WYG0848-0279c.png}
+  - {type: punctuation, offset: 221, content: ，, id: KR3j0009_tls_001-bkkpn56}
+  - {type: 'tls:seg', offset: 221, content: '', id: KR3j0009_tls_001-3a.23}
+  - {type: variant, offset: 222, length: 0, content: '', WYG: 初為常忒差也星辰宿度司知其度以起牽牛之}
+  - {type: variant, offset: 223, length: 1, content: 為, SBCK: 爲}
+  - {type: variant, offset: 223, length: 1, content: 為, krp: 爲}
+  - {type: punctuation, offset: 225, content: 。, id: KR3j0009_tls_001-bkkpn57}
+  - {type: xml-element, offset: 225, content: '', id: KR3j0009_tls_001-bkkxmlele18}
+  - {type: xml-element, offset: 225, content: '', id: KR3j0009_tls_001-bkkxmlele19}
+  - {type: 'tls:seg', offset: 225, content: '', id: KR3j0009_tls_001-4a.1}
+  - {type: 'tls:seg', offset: 225, content: '', id: KR3j0009_tls_001-4a.2}
+  - {type: variant, offset: 225, length: 0, content: '', SBCK: 宿度司知其忒差也星辰之初爲常度以起牽牛}
+  - {type: variant, offset: 225, length: 0, content: '', krp: 宿度司知其忒差也星辰之初爲常度以起牽牛}
+  - {type: punctuation, offset: 228, content: ，, id: KR3j0009_tls_001-bkkpn58}
+  - {type: 'tls:seg', offset: 228, content: '', id: KR3j0009_tls_001-4a.3}
+  - {type: variant, offset: 235, length: 1, content: 穀, SBCK: 􅂖}
+  - {type: variant, offset: 235, length: 1, content: 穀, krp: 糓}
+  - {type: punctuation, offset: 239, content: 。, id: KR3j0009_tls_001-bkkpn59}
+  - {type: 'tls:seg', offset: 239, content: '', id: KR3j0009_tls_001-4a.4}
+  - {type: variant, offset: 239, length: 0, content: '', SBCK: 從日求也上帝天帝也甲至癸也元善也祈}
+  - {type: variant, offset: 239, length: 0, content: '', WYG: 日從甲至癸也元善也祈求也上帝天帝也}
+  - {type: variant, offset: 239, length: 0, content: '', krp: 從日求也上帝天帝也甲至癸也元善也祈}
+  - {type: punctuation, offset: 243, content: ，, id: KR3j0009_tls_001-bkkpn60}
+  - {type: 'tls:seg', offset: 243, content: '', id: KR3j0009_tls_001-4a.5}
+  - {type: punctuation, offset: 249, content: ，, id: KR3j0009_tls_001-bkkpn61}
+  - {type: 'tls:seg', offset: 249, content: '', id: KR3j0009_tls_001-4a.6}
+  - {type: punctuation, offset: 258, content: ，, id: KR3j0009_tls_001-bkkpn62}
+  - {type: 'tls:seg', offset: 258, content: '', id: KR3j0009_tls_001-4a.7}
+  - {type: variant, offset: 258, length: 0, content: '', SBCK: 耜耕噐也措置也保介副也御致元善也辰十二辰從子至亥也耒籍田致于保介之間施用之也也擇善辰之日載耒耜之具於}
+  - {type: variant, offset: 258, length: 0, content: '', WYG: 元善也辰十二辰從子至亥也耒耜耕器也措置也保介副也御致也擇善辰之日載耒耜之具於籍田致于保介之間施用之也}
+  - {type: variant, offset: 258, length: 0, content: '', krp: 耜耕噐也措置也保介副也御致元善也辰十二辰從子至亥也耒籍田致于保介之間施用之也也擇善辰之日載耒耜之具於}
+  - {type: punctuation, offset: 272, content: ，, id: KR3j0009_tls_001-bkkpn63}
+  - {type: 'tls:seg', offset: 272, content: '', id: KR3j0009_tls_001-4a.8}
+  - {type: variant, offset: 272, length: 0, content: '', SBCK: 供上帝之粢盛故曰帝籍躬親也天子籍田千畆以}
+  - {type: variant, offset: 272, length: 0, content: '', WYG: 躬親也天子籍田千畝以供上帝之粢盛故曰帝籍}
+  - {type: variant, offset: 272, length: 0, content: '', krp: 供上帝之粢盛故曰帝籍躬親也天子籍田千畆以}
+  - {type: punctuation, offset: 276, content: ，, id: KR3j0009_tls_001-bkkpn64}
+  - {type: 'tls:seg', offset: 276, content: '', id: KR3j0009_tls_001-4a.9}
+  - {type: punctuation, offset: 280, content: ，, id: KR3j0009_tls_001-bkkpn65}
+  - {type: 'tls:seg', offset: 280, content: '', id: KR3j0009_tls_001-4a.10}
+  - {type: punctuation, offset: 287, content: 。, id: KR3j0009_tls_001-bkkpn66}
+  - {type: xml-element, offset: 287, content: '', id: KR3j0009_tls_001-bkkxmlele20}
+  - {type: xml-element, offset: 287, content: '', id: KR3j0009_tls_001-bkkxmlele21}
+  - {type: 'tls:seg', offset: 287, content: '', id: KR3j0009_tls_001-4a.11}
+  - {type: variant, offset: 287, length: 0, content: '', SBCK: 推謂一發也國語曰王禮以三爲文故天子三其上公三發卿九發大夫二十七發也耕一發班三之班次也謂公卿大夫各三}
+  - {type: variant, offset: 287, length: 0, content: '', WYG: 禮以三為文故天子三推謂一發也國語曰王耕一發班三之班次也謂公卿大夫各三其上公三發卿九發大夫二十七發也}
+  - {type: variant, offset: 287, length: 0, content: '', krp: 推謂一發也國語曰王禮以三爲文故天子三其上公三發卿九發大夫二十七發也耕一發班三之班次也謂公卿大夫各三}
+  - {type: punctuation, offset: 288, content: ，, id: KR3j0009_tls_001-bkkpn67}
+  - {type: 'tls:seg', offset: 288, content: '', id: KR3j0009_tls_001-4a.12}
+  - {type: page-break, offset: 291, content: '', id: KR3j0009_SBCK_001-3a}
+  - {type: punctuation, offset: 293, content: ，, id: KR3j0009_tls_001-bkkpn68}
+  - {type: 'tls:seg', offset: 293, content: '', id: KR3j0009_tls_001-4a.13}
+  - {type: variant, offset: 293, length: 0, content: '', SBCK: 功於先祖故於廟飲酒也爵飲爵太寢祖廟也示歸}
+  - {type: variant, offset: 293, length: 0, content: '', WYG: 爵飲爵太寢祖廟也示歸功於先祖故於廟飲酒也}
+  - {type: variant, offset: 293, length: 0, content: '', krp: 功於先祖故於廟飲酒也爵飲爵太寢祖廟也示歸}
+  - {type: page-break, offset: 296, content: '', id: KR3j0009_WYG_001-3b, image: WYG0848/WYG0848-0279d.png}
+  - {type: punctuation, offset: 303, content: ，, id: KR3j0009_tls_001-bkkpn69}
+  - {type: 'tls:seg', offset: 303, content: '', id: KR3j0009_tls_001-4a.14}
+  - {type: punctuation, offset: 305, content: 「, id: KR3j0009_tls_001-bkkpn70}
+  - {type: variant, offset: 306, length: 0, content: '', WYG: 酒御致天子之命勞羣臣於太廟飲之以}
+  - {type: punctuation, offset: 307, content: 」, id: KR3j0009_tls_001-bkkpn71}
+  - {type: punctuation, offset: 307, content: 。, id: KR3j0009_tls_001-bkkpn72}
+  - {type: xml-element, offset: 307, content: '', id: KR3j0009_tls_001-bkkxmlele22}
+  - {type: xml-element, offset: 307, content: '', id: KR3j0009_tls_001-bkkxmlele23}
+  - {type: 'tls:seg', offset: 307, content: '', id: KR3j0009_tls_001-5a.1}
+  - {type: 'tls:seg', offset: 307, content: '', id: KR3j0009_tls_001-5a.2}
+  - {type: variant, offset: 307, length: 0, content: '', SBCK: 臣於太廟飲之以酒御致天子之命勞群}
+  - {type: variant, offset: 307, length: 0, content: '', krp: 臣於太廟飲之以酒御致天子之命勞群}
+  - {type: punctuation, offset: 310, content: ，, id: KR3j0009_tls_001-bkkpn73}
+  - {type: 'tls:seg', offset: 310, content: '', id: KR3j0009_tls_001-5a.3}
+  - {type: punctuation, offset: 314, content: ，, id: KR3j0009_tls_001-bkkpn74}
+  - {type: 'tls:seg', offset: 314, content: '', id: KR3j0009_tls_001-5a.4}
+  - {type: punctuation, offset: 318, content: ，, id: KR3j0009_tls_001-bkkpn75}
+  - {type: 'tls:seg', offset: 318, content: '', id: KR3j0009_tls_001-5a.5}
+  - {type: punctuation, offset: 322, content: ，, id: KR3j0009_tls_001-bkkpn76}
+  - {type: 'tls:seg', offset: 322, content: '', id: KR3j0009_tls_001-5a.6}
+  - {type: punctuation, offset: 326, content: 。, id: KR3j0009_tls_001-bkkpn77}
+  - {type: xml-element, offset: 326, content: '', id: KR3j0009_tls_001-bkkxmlele24}
+  - {type: xml-element, offset: 326, content: '', id: KR3j0009_tls_001-bkkxmlele25}
+  - {type: 'tls:seg', offset: 326, content: '', id: KR3j0009_tls_001-5a.7}
+  - {type: variant, offset: 326, length: 0, content: '', SBCK: 乾下坤上天地和是月也泰卦用事挺而生也同繁衆動}
+  - {type: variant, offset: 326, length: 0, content: '', WYG: 是月也泰卦用事乾下坤上天地和同繁衆動挺而生也}
+  - {type: variant, offset: 326, length: 0, content: '', krp: 乾下坤上天地和是月也泰卦用事挺而生也同繁衆動}
+  - {type: punctuation, offset: 330, content: ：, id: KR3j0009_tls_001-bkkpn78}
+  - {type: 'tls:seg', offset: 330, content: '', id: KR3j0009_tls_001-5a.8}
+  - {type: punctuation, offset: 335, content: ，, id: KR3j0009_tls_001-bkkpn79}
+  - {type: 'tls:seg', offset: 335, content: '', id: KR3j0009_tls_001-5a.9}
+  - {type: variant, offset: 335, length: 0, content: '', SBCK: 也命農大夫舍止命令也東郊農郊視田事東郊監}
+  - {type: variant, offset: 335, length: 0, content: '', WYG: 命令也東郊農郊也命農大夫舍止東郊監視田事}
+  - {type: variant, offset: 335, length: 0, content: '', krp: 也命農大夫舍止命令也東郊農郊視田事東郊監}
+  - {type: punctuation, offset: 339, content: ，, id: KR3j0009_tls_001-bkkpn80}
+  - {type: 'tls:seg', offset: 339, content: '', id: KR3j0009_tls_001-5a.10}
+  - {type: punctuation, offset: 343, content: ，, id: KR3j0009_tls_001-bkkpn81}
+  - {type: 'tls:seg', offset: 343, content: '', id: KR3j0009_tls_001-5a.11}
+  - {type: variant, offset: 343, length: 0, content: '', SBCK: 畔紀督惰窳於疆下也修治也封界也起其疆端正其徑路不得邪行敗稼穡也詩云中田有廬疆埸有􅀲無休廢也}
+  - {type: variant, offset: 343, length: 0, content: '', WYG: 修治也封界也起其疆畔紀督惰窳於疆下也詩云中田有廬疆埸有𤓰無休廢也端正其徑路不得邪行敗稼穡也}
+  - {type: variant, offset: 343, length: 0, content: '', krp: 畔紀督惰窳於疆下也修治也封界也起其疆端正其徑路不得邪行敗稼穡也詩云中田有廬疆埸有瓜無休廢也}
+  - {type: punctuation, offset: 351, content: ，, id: KR3j0009_tls_001-bkkpn82}
+  - {type: 'tls:seg', offset: 351, content: '', id: KR3j0009_tls_001-5a.12}
+  - {type: variant, offset: 351, length: 0, content: '', SBCK: 廣平曰原下濕曰隰相視也阪險傾危也}
+  - {type: variant, offset: 351, length: 0, content: '', WYG: 相視也阪險傾危也廣平曰原下濕曰隰}
+  - {type: variant, offset: 351, length: 0, content: '', krp: 廣平曰原下濕曰隰相視也阪險傾危也}
+  - {type: punctuation, offset: 355, content: ，, id: KR3j0009_tls_001-bkkpn83}
+  - {type: 'tls:seg', offset: 355, content: '', id: KR3j0009_tls_001-5a.13}
+  - {type: variant, offset: 356, length: 1, content: 穀, SBCK: 榖}
+  - {type: variant, offset: 356, length: 1, content: 穀, WYG: 榖}
+  - {type: variant, offset: 356, length: 1, content: 穀, krp: 榖}
+  - {type: variant, offset: 358, length: 0, content: '', SBCK: 殖長}
+  - {type: variant, offset: 358, length: 0, content: '', krp: 殖長}
+  - {type: punctuation, offset: 359, content: ，, id: KR3j0009_tls_001-bkkpn84}
+  - {type: 'tls:seg', offset: 359, content: '', id: KR3j0009_tls_001-5a.14}
+  - {type: variant, offset: 359, length: 0, content: '', WYG: 殖長}
+  - {type: punctuation, offset: 363, content: ，, id: KR3j0009_tls_001-bkkpn85}
+  - {type: 'tls:seg', offset: 363, content: '', id: KR3j0009_tls_001-5a.15}
+  - {type: punctuation, offset: 367, content: 。, id: KR3j0009_tls_001-bkkpn86}
+  - {type: xml-element, offset: 367, content: '', id: KR3j0009_tls_001-bkkxmlele26}
+  - {type: xml-element, offset: 367, content: '', id: KR3j0009_tls_001-bkkxmlele27}
+  - {type: 'tls:seg', offset: 367, content: '', id: KR3j0009_tls_001-5a.16}
+  - {type: variant, offset: 367, length: 0, content: '', SBCK: 親庶民弗信詩云弗躬弗}
+  - {type: variant, offset: 367, length: 0, content: '', WYG: 詩云弗躬弗親庶民弗信}
+  - {type: variant, offset: 367, length: 0, content: '', krp: 親庶民弗信詩云弗躬弗}
+  - {type: punctuation, offset: 371, content: ，, id: KR3j0009_tls_001-bkkpn87}
+  - {type: 'tls:seg', offset: 371, content: '', id: KR3j0009_tls_001-5a.17}
+  - {type: variant, offset: 373, length: 1, content: 準, SBCK: 凖}
+  - {type: variant, offset: 373, length: 1, content: 準, WYG: 凖}
+  - {type: variant, offset: 373, length: 1, content: 準, krp: 凖}
+  - {type: punctuation, offset: 375, content: ，, id: KR3j0009_tls_001-bkkpn88}
+  - {type: 'tls:seg', offset: 375, content: '', id: KR3j0009_tls_001-5a.18}
+  - {type: punctuation, offset: 379, content: 。, id: KR3j0009_tls_001-bkkpn89}
+  - {type: xml-element, offset: 379, content: '', id: KR3j0009_tls_001-bkkxmlele28}
+  - {type: xml-element, offset: 379, content: '', id: KR3j0009_tls_001-bkkxmlele29}
+  - {type: 'tls:seg', offset: 379, content: '', id: KR3j0009_tls_001-6a.1}
+  - {type: 'tls:seg', offset: 379, content: '', id: KR3j0009_tls_001-6a.2}
+  - {type: variant, offset: 379, length: 0, content: '', SBCK: 其功農夫正直不疑惑也飭讀作勑勑督田事凖定}
+  - {type: variant, offset: 379, length: 0, content: '', WYG: 飭讀作勑勑督田事凖定其功農夫正直不疑惑也}
+  - {type: variant, offset: 379, length: 0, content: '', krp: 其功農夫正直不疑惑也飭讀作勑勑督田事凖定}
+  - {type: punctuation, offset: 382, content: ，, id: KR3j0009_tls_001-bkkpn90}
+  - {type: 'tls:seg', offset: 382, content: '', id: KR3j0009_tls_001-6a.3}
+  - {type: variant, offset: 388, length: 0, content: '', SBCK: 舞籥之舞周禮大胥掌學士之板以六樂之樂正樂官之長也入學官教國子講習羽位也㑹正}
+  - {type: page-break, offset: 388, content: '', id: KR3j0009_SBCK_001-3b}
+  - {type: page-break, offset: 388, content: '', id: KR3j0009_WYG_001-4a, image: WYG0848/WYG0848-0280a.png}
+  - {type: variant, offset: 388, length: 0, content: '', krp: 舞籥之舞周禮大胥掌學士之板以六樂之樂正樂官之長也入學官教國子講習羽位也㑹正}
+  - {type: punctuation, offset: 389, content: 。, id: KR3j0009_tls_001-bkkpn91}
+  - {type: 'tls:seg', offset: 389, content: '', id: KR3j0009_tls_001-6a.4}
+  - {type: variant, offset: 389, length: 0, content: '', WYG: 樂正樂官之長也入學官教國子講習羽籥之舞周禮大胥掌學士之板以六樂之㑹正舞位也}
+  - {type: punctuation, offset: 393, content: ，, id: KR3j0009_tls_001-bkkpn92}
+  - {type: 'tls:seg', offset: 393, content: '', id: KR3j0009_tls_001-6a.5}
+  - {type: punctuation, offset: 399, content: ，, id: KR3j0009_tls_001-bkkpn93}
+  - {type: 'tls:seg', offset: 399, content: '', id: KR3j0009_tls_001-6a.6}
+  - {type: punctuation, offset: 404, content: 。, id: KR3j0009_tls_001-bkkpn94}
+  - {type: 'tls:seg', offset: 404, content: '', id: KR3j0009_tls_001-6a.7}
+  - {type: variant, offset: 404, length: 0, content: '', SBCK: 也功典掌雲雨以殖嘉苖故祀之無用牝尚蠲㓗也施於民則祀之山林川澤百物所生又能興}
+  - {type: variant, offset: 404, length: 0, content: '', WYG: 典掌也功施於民則祀之山林川澤百物所生又能興雲雨以殖嘉苗故祀之無用牝尚蠲㓗也}
+  - {type: variant, offset: 404, length: 0, content: '', krp: 也功典掌雲雨以殖嘉苖故祀之無用牝尚蠲㓗也施於民則祀之山林川澤百物所生又能興}
+  - {type: punctuation, offset: 408, content: ，, id: KR3j0009_tls_001-bkkpn95}
+  - {type: 'tls:seg', offset: 408, content: '', id: KR3j0009_tls_001-6a.8}
+  - {type: variant, offset: 408, length: 0, content: '', SBCK: 長養也春木王尚}
+  - {type: variant, offset: 408, length: 0, content: '', WYG: 春木王尚長養也}
+  - {type: variant, offset: 408, length: 0, content: '', krp: 長養也春木王尚}
+  - {type: punctuation, offset: 411, content: ，, id: KR3j0009_tls_001-bkkpn96}
+  - {type: 'tls:seg', offset: 411, content: '', id: KR3j0009_tls_001-6a.9}
+  - {type: variant, offset: 417, length: 1, content: 夭, SBCK: ''}
+  - {type: variant, offset: 417, length: 1, content: 夭, WYG: ''}
+  - {type: variant, offset: 417, length: 1, content: 夭, krp: ''}
+  - {type: punctuation, offset: 420, content: ，, id: KR3j0009_tls_001-bkkpn97}
+  - {type: 'tls:seg', offset: 420, content: '', id: KR3j0009_tls_001-6a.10}
+  - {type: variant, offset: 423, length: 1, content: 卵, SBCK: 􅆑犬鹿子曰麛也蕃庶物也麛子曰}
+  - {type: punctuation, offset: 424, content: ，, id: KR3j0009_tls_001-bkkpn98}
+  - {type: 'tls:seg', offset: 424, content: '', id: KR3j0009_tls_001-6a.11}
+  - {type: variant, offset: 424, length: 0, content: '', WYG: 蕃庶物也麛子曰犬鹿子曰麛也}
+  - {type: variant, offset: 424, length: 0, content: '', krp: 犬鹿子曰麛也蕃庶物也麛子曰}
+  - {type: variant, offset: 427, length: 1, content: 眾, SBCK: 衆}
+  - {type: variant, offset: 427, length: 1, content: 眾, WYG: 衆}
+  - {type: variant, offset: 427, length: 1, content: 眾, krp: 衆}
+  - {type: substitution, offset: 427, original: 眾, replacement: 衆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3370}}
+  - {type: punctuation, offset: 428, content: ，, id: KR3j0009_tls_001-bkkpn99}
+  - {type: 'tls:seg', offset: 428, content: '', id: KR3j0009_tls_001-6a.12}
+  - {type: punctuation, offset: 432, content: ，, id: KR3j0009_tls_001-bkkpn100}
+  - {type: 'tls:seg', offset: 432, content: '', id: KR3j0009_tls_001-6a.13}
+  - {type: variant, offset: 432, length: 0, content: '', SBCK: 也置立}
+  - {type: variant, offset: 432, length: 0, content: '', WYG: 置立也}
+  - {type: variant, offset: 432, length: 0, content: '', krp: 也置立}
+  - {type: substitution, offset: 432, original: 揜, replacement: 掩, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3495}}
+  - {type: punctuation, offset: 436, content: 。, id: KR3j0009_tls_001-bkkpn101}
+  - {type: xml-element, offset: 436, content: '', id: KR3j0009_tls_001-bkkxmlele30}
+  - {type: xml-element, offset: 436, content: '', id: KR3j0009_tls_001-bkkxmlele31}
+  - {type: 'tls:seg', offset: 436, content: '', id: KR3j0009_tls_001-7a.1}
+  - {type: 'tls:seg', offset: 436, content: '', id: KR3j0009_tls_001-7a.2}
+  - {type: variant, offset: 436, length: 0, content: '', SBCK: 霾者覆藏之也順木德而尚仁恩者也髊讀水漬物之漬白骨曰骼有肉曰髊揜}
+  - {type: variant, offset: 436, length: 0, content: '', WYG: 髊讀水漬物之漬白骨曰骼有肉曰髊揜霾者覆藏之也順木徳而尚仁恩者也}
+  - {type: variant, offset: 436, length: 0, content: '', krp: 霾者覆藏之也順木德而尚仁恩者也髊讀水漬物之漬白骨曰骼有肉曰髊揜}
+  - {type: punctuation, offset: 439, content: ，, id: KR3j0009_tls_001-bkkpn102}
+  - {type: 'tls:seg', offset: 439, content: '', id: KR3j0009_tls_001-7a.3}
+  - {type: punctuation, offset: 444, content: ，, id: KR3j0009_tls_001-bkkpn103}
+  - {type: 'tls:seg', offset: 444, content: '', id: KR3j0009_tls_001-7a.4}
+  - {type: punctuation, offset: 450, content: 。, id: KR3j0009_tls_001-bkkpn104}
+  - {type: 'tls:seg', offset: 450, content: '', id: KR3j0009_tls_001-7a.5}
+  - {type: variant, offset: 450, length: 0, content: '', SBCK: 殃咎也稱舉也}
+  - {type: variant, offset: 450, length: 0, content: '', WYG: 稱舉也殃咎也}
+  - {type: variant, offset: 450, length: 0, content: '', krp: 殃咎也稱舉也}
+  - {type: punctuation, offset: 454, content: ，, id: KR3j0009_tls_001-bkkpn105}
+  - {type: 'tls:seg', offset: 454, content: '', id: KR3j0009_tls_001-7a.6}
+  - {type: variant, offset: 454, length: 0, content: '', WYG: 不可以從我始春當行仁非興兵征伐時也故曰}
+  - {type: punctuation, offset: 460, content: 。, id: KR3j0009_tls_001-bkkpn106}
+  - {type: 'tls:seg', offset: 460, content: '', id: KR3j0009_tls_001-7a.7}
+  - {type: variant, offset: 460, length: 0, content: '', SBCK: 也故曰不可以從我始春當行仁非興兵征伐時}
+  - {type: variant, offset: 460, length: 0, content: '', krp: 也故曰不可以從我始春當行仁非興兵征伐時}
+  - {type: punctuation, offset: 465, content: ，, id: KR3j0009_tls_001-bkkpn107}
+  - {type: 'tls:seg', offset: 465, content: '', id: KR3j0009_tls_001-7a.8}
+  - {type: variant, offset: 465, length: 0, content: '', SBCK: 猶變也戾}
+  - {type: variant, offset: 465, length: 0, content: '', WYG: 變猶戾也}
+  - {type: variant, offset: 465, length: 0, content: '', krp: 猶變也戾}
+  - {type: variant, offset: 466, length: 1, content: 絕, SBCK: 絶}
+  - {type: variant, offset: 466, length: 1, content: 絕, WYG: 絶}
+  - {type: variant, offset: 466, length: 1, content: 絕, krp: 絶}
+  - {type: substitution, offset: 466, original: 絕, replacement: 絶, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4557}}
+  - {type: punctuation, offset: 470, content: ，, id: KR3j0009_tls_001-bkkpn108}
+  - {type: 'tls:seg', offset: 470, content: '', id: KR3j0009_tls_001-7a.9}
+  - {type: variant, offset: 470, length: 0, content: '', SBCK: 斷也絶猶}
+  - {type: variant, offset: 470, length: 0, content: '', WYG: 絶猶斷也}
+  - {type: variant, offset: 470, length: 0, content: '', krp: 斷也絶猶}
+  - {type: page-break, offset: 473, content: '', id: KR3j0009_WYG_001-4b, image: WYG0848/WYG0848-0280b.png}
+  - {type: punctuation, offset: 475, content: 。, id: KR3j0009_tls_001-bkkpn109}
+  - {type: xml-element, offset: 475, content: '', id: KR3j0009_tls_001-bkkxmlele32}
+  - {type: xml-element, offset: 475, content: '', id: KR3j0009_tls_001-bkkxmlele33}
+  - {type: 'tls:seg', offset: 475, content: '', id: KR3j0009_tls_001-8a.1}
+  - {type: 'tls:seg', offset: 475, content: '', id: KR3j0009_tls_001-8a.2}
+  - {type: variant, offset: 475, length: 0, content: '', SBCK: 亂紀道也人反德爲}
+  - {type: variant, offset: 475, length: 0, content: '', WYG: 人反徳為亂紀道也}
+  - {type: variant, offset: 475, length: 0, content: '', krp: 亂紀道也人反德爲}
+  - {type: punctuation, offset: 480, content: ，, id: KR3j0009_tls_001-bkkpn110}
+  - {type: 'tls:seg', offset: 480, content: '', id: KR3j0009_tls_001-8a.3}
+  - {type: punctuation, offset: 485, content: ，, id: KR3j0009_tls_001-bkkpn111}
+  - {type: 'tls:seg', offset: 485, content: '', id: KR3j0009_tls_001-8a.4}
+  - {type: punctuation, offset: 489, content: ，, id: KR3j0009_tls_001-bkkpn112}
+  - {type: 'tls:seg', offset: 489, content: '', id: KR3j0009_tls_001-8a.5}
+  - {type: punctuation, offset: 493, content: 。, id: KR3j0009_tls_001-bkkpn113}
+  - {type: 'tls:seg', offset: 493, content: '', id: KR3j0009_tls_001-8a.6}
+  - {type: variant, offset: 493, length: 0, content: '', SBCK: 也木德用事春木也夏火不待秋冬故曰天氣不和國人惶恐也法當寛仁而行火性炎上故使草木槁落}
+  - {type: variant, offset: 493, length: 0, content: '', WYG: 春木也夏火也木徳用事法當寛仁而行火性炎上故使草木槁落不待秋冬故曰天氣不和國人惶恐也}
+  - {type: variant, offset: 493, length: 0, content: '', krp: 也木德用事春木也夏火不待秋冬故曰天氣不和國人惶恐也法當寛仁而行火性炎上故使草木槁落}
+  - {type: punctuation, offset: 496, content: ，, id: KR3j0009_tls_001-bkkpn114}
+  - {type: 'tls:seg', offset: 496, content: '', id: KR3j0009_tls_001-8a.7}
+  - {type: variant, offset: 497, length: 1, content: 其, SBCK: ''}
+  - {type: variant, offset: 497, length: 1, content: 其, WYG: ''}
+  - {type: variant, offset: 497, length: 1, content: 其, krp: ''}
+  - {type: page-break, offset: 498, content: '', id: KR3j0009_SBCK_001-4a}
+  - {type: punctuation, offset: 501, content: ，, id: KR3j0009_tls_001-bkkpn115}
+  - {type: 'tls:seg', offset: 501, content: '', id: KR3j0009_tls_001-8a.8}
+  - {type: variant, offset: 506, length: 1, content: 總, SBCK: ''}
+  - {type: variant, offset: 506, length: 1, content: 總, WYG: ''}
+  - {type: variant, offset: 506, length: 1, content: 總, krp: ''}
+  - {type: punctuation, offset: 508, content: ，, id: KR3j0009_tls_001-bkkpn116}
+  - {type: 'tls:seg', offset: 508, content: '', id: KR3j0009_tls_001-8a.9}
+  - {type: variant, offset: 508, length: 0, content: '', WYG: 藜莠蓬蒿並興木仁金殺而行其令氣不和故民疫病也金生水與水相干故風雨數至荒穢滋生是以}
+  - {type: punctuation, offset: 514, content: 。, id: KR3j0009_tls_001-bkkpn117}
+  - {type: 'tls:seg', offset: 514, content: '', id: KR3j0009_tls_001-8a.10}
+  - {type: variant, offset: 515, length: 0, content: '', SBCK: 其令氣不木仁金殺而雨數至荒穢滋生是以藜莠蓬蒿並興和故民疫病也金生水與水相于故風行}
+  - {type: variant, offset: 515, length: 0, content: '', krp: 其令氣不木仁金殺而雨數至荒穢滋生是以藜莠蓬蒿並興和故民疫病也金生水與水相于故風行}
+  - {type: punctuation, offset: 517, content: ，, id: KR3j0009_tls_001-bkkpn118}
+  - {type: 'tls:seg', offset: 517, content: '', id: KR3j0009_tls_001-8a.11}
+  - {type: variant, offset: 520, length: 1, content: 為, SBCK: 爲}
+  - {type: variant, offset: 520, length: 1, content: 為, krp: 爲}
+  - {type: punctuation, offset: 522, content: ，, id: KR3j0009_tls_001-bkkpn119}
+  - {type: 'tls:seg', offset: 522, content: '', id: KR3j0009_tls_001-8a.12}
+  - {type: punctuation, offset: 526, content: ，, id: KR3j0009_tls_001-bkkpn120}
+  - {type: 'tls:seg', offset: 526, content: '', id: KR3j0009_tls_001-8a.13}
+  - {type: punctuation, offset: 530, content: 。, id: KR3j0009_tls_001-bkkpn121}
+  - {type: xml-element, offset: 530, content: '', id: KR3j0009_tls_001-bkkxmlele34}
+  - {type: xml-element, offset: 530, content: '', id: KR3j0009_tls_001-bkkxmlele35}
+  - {type: 'tls:seg', offset: 530, content: '', id: KR3j0009_tls_001-9a.1}
+  - {type: 'tls:seg', offset: 530, content: '', id: KR3j0009_tls_001-9a.2}
+  - {type: punctuation, offset: 530, content: 《, id: KR3j0009_tls_001-bkkpn122}
+  - {type: variant, offset: 530, length: 0, content: '', SBCK: 隂乘陽故水潦爲敗雪春陽冬隂也而行其令應之不成熟也故曰首種不入霜大摯傷害五榖春爲歲始稼穡}
+  - {type: variant, offset: 530, length: 0, content: '', WYG: 春陽冬陰也而行其令隂乘陽故水潦為敗雪霜大摯傷害五榖春為嵗始稼穡應之不成熟也故曰首種不入}
+  - {type: variant, offset: 530, length: 0, content: '', krp: 隂乘陽故水潦爲敗雪春陽冬隂也而行其令應之不成熟也故曰首種不入霜大摯傷害五榖春爲歲始稼穡}
+  - {type: punctuation, offset: 532, content: 》, id: KR3j0009_tls_001-bkkpn123}
+  - {type: 'tls:seg', offset: 532, content: '', id: KR3j0009_tls_001-10a.1}
+  - {type: xml-element, offset: 532, content: '', id: KR3j0009_tls_001-bkkxmlele36}
+  - {type: xml-element, offset: 532, content: '', id: KR3j0009_tls_001-bkkxmlele37}
+  - {type: 'tls:seg', offset: 532, content: '', id: KR3j0009_tls_001-10a.2}
+  - {type: punctuation, offset: 534, content: ：, id: KR3j0009_tls_001-bkkpn124}
+  - {type: punctuation, offset: 538, content: ，, id: KR3j0009_tls_001-bkkpn125}
+  - {type: 'tls:seg', offset: 538, content: '', id: KR3j0009_tls_001-10a.3}
+  - {type: variant, offset: 540, length: 1, content: 也, SBCK: ''}
+  - {type: variant, offset: 540, length: 1, content: 也, WYG: ''}
+  - {type: variant, offset: 540, length: 1, content: 也, krp: ''}
+  - {type: punctuation, offset: 541, content: ；, id: KR3j0009_tls_001-bkkpn126}
+  - {type: 'tls:seg', offset: 541, content: '', id: KR3j0009_tls_001-10a.4}
+  - {type: punctuation, offset: 545, content: ，, id: KR3j0009_tls_001-bkkpn127}
+  - {type: 'tls:seg', offset: 545, content: '', id: KR3j0009_tls_001-10a.5}
+  - {type: variant, offset: 546, length: 0, content: '', WYG: 也始初}
+  - {type: punctuation, offset: 547, content: 。, id: KR3j0009_tls_001-bkkpn128}
+  - {type: 'tls:seg', offset: 547, content: '', id: KR3j0009_tls_001-10a.6}
+  - {type: variant, offset: 547, length: 0, content: '', SBCK: 也始初}
+  - {type: variant, offset: 547, length: 0, content: '', krp: 也始初}
+  - {type: page-break, offset: 552, content: '', id: KR3j0009_WYG_001-5a, image: WYG0848/WYG0848-0280c.png}
+  - {type: punctuation, offset: 560, content: 。, id: KR3j0009_tls_001-bkkpn129}
+  - {type: 'tls:seg', offset: 560, content: '', id: KR3j0009_tls_001-10a.7}
+  - {type: variant, offset: 560, length: 0, content: '', SBCK: 戾也櫻猶}
+  - {type: variant, offset: 560, length: 0, content: '', WYG: 攖猶戾也}
+  - {type: variant, offset: 560, length: 0, content: '', krp: 戾也櫻猶}
+  - {type: punctuation, offset: 565, content: ，, id: KR3j0009_tls_001-bkkpn130}
+  - {type: 'tls:seg', offset: 565, content: '', id: KR3j0009_tls_001-10a.8}
+  - {type: variant, offset: 568, length: 1, content: 為, SBCK: 爲}
+  - {type: variant, offset: 568, length: 1, content: 為, krp: 爲}
+  - {type: punctuation, offset: 572, content: 。, id: KR3j0009_tls_001-bkkpn131}
+  - {type: 'tls:seg', offset: 572, content: '', id: KR3j0009_tls_001-10a.9}
+  - {type: variant, offset: 572, length: 0, content: '', SBCK: 性也故事也全猶順也天}
+  - {type: variant, offset: 572, length: 0, content: '', WYG: 全猶順也天性也故事也}
+  - {type: variant, offset: 572, length: 0, content: '', krp: 性也故事也全猶順也天}
+  - {type: variant, offset: 578, length: 0, content: '', SBCK: 也自從也官正}
+  - {type: variant, offset: 578, length: 0, content: '', WYG: 也官正也自從}
+  - {type: variant, offset: 578, length: 0, content: '', krp: 也自從也官正}
+  - {type: punctuation, offset: 579, content: 。, id: KR3j0009_tls_001-bkkpn132}
+  - {type: 'tls:seg', offset: 579, content: '', id: KR3j0009_tls_001-10a.10}
+  - {type: punctuation, offset: 586, content: 。, id: KR3j0009_tls_001-bkkpn133}
+  - {type: xml-element, offset: 586, content: '', id: KR3j0009_tls_001-bkkxmlele38}
+  - {type: xml-element, offset: 586, content: '', id: KR3j0009_tls_001-bkkxmlele39}
+  - {type: 'tls:seg', offset: 586, content: '', id: KR3j0009_tls_001-10a.11}
+  - {type: variant, offset: 586, length: 0, content: '', SBCK: 也生性}
+  - {type: variant, offset: 586, length: 0, content: '', WYG: 生性也}
+  - {type: variant, offset: 586, length: 0, content: '', krp: 也生性}
+  - {type: punctuation, offset: 591, content: ，, id: KR3j0009_tls_001-bkkpn134}
+  - {type: 'tls:seg', offset: 591, content: '', id: KR3j0009_tls_001-10a.12}
+  - {type: variant, offset: 591, length: 0, content: '', SBCK: 王也主謂}
+  - {type: variant, offset: 591, length: 0, content: '', WYG: 主謂王也}
+  - {type: variant, offset: 591, length: 0, content: '', krp: 王也主謂}
+  - {type: punctuation, offset: 598, content: ，, id: KR3j0009_tls_001-bkkpn135}
+  - {type: 'tls:seg', offset: 598, content: '', id: KR3j0009_tls_001-10a.13}
+  - {type: variant, offset: 601, length: 1, content: 為, SBCK: 爲}
+  - {type: variant, offset: 601, length: 1, content: 為, krp: 爲}
+  - {type: punctuation, offset: 605, content: 。, id: KR3j0009_tls_001-bkkpn136}
+  - {type: 'tls:seg', offset: 605, content: '', id: KR3j0009_tls_001-10a.14}
+  - {type: variant, offset: 605, length: 0, content: '', SBCK: 故以害生也失其所爲立官之多立官致任不肖人亂象干度也法}
+  - {type: page-break, offset: 605, content: '', id: KR3j0009_SBCK_001-4b}
+  - {type: variant, offset: 605, length: 0, content: '', WYG: 多立官致任不肖人亂象干度故以害生也失其所為立官之法也}
+  - {type: variant, offset: 605, length: 0, content: '', krp: 故以害生也失其所爲立官之多立官致任不肖人亂象干度也法}
+  - {type: punctuation, offset: 611, content: ，, id: KR3j0009_tls_001-bkkpn137}
+  - {type: 'tls:seg', offset: 611, content: '', id: KR3j0009_tls_001-10a.15}
+  - {type: variant, offset: 613, length: 1, content: 寇, SBCK: 冦}
+  - {type: variant, offset: 613, length: 1, content: 寇, WYG: 冦}
+  - {type: variant, offset: 613, length: 1, content: 寇, krp: 冦}
+  - {type: punctuation, offset: 615, content: ，, id: KR3j0009_tls_001-bkkpn138}
+  - {type: 'tls:seg', offset: 615, content: '', id: KR3j0009_tls_001-10a.16}
+  - {type: punctuation, offset: 623, content: ，, id: KR3j0009_tls_001-bkkpn139}
+  - {type: 'tls:seg', offset: 623, content: '', id: KR3j0009_tls_001-10a.17}
+  - {type: variant, offset: 627, length: 1, content: 為, SBCK: 爲}
+  - {type: variant, offset: 627, length: 1, content: 為, krp: 爲}
+  - {type: punctuation, offset: 631, content: 。, id: KR3j0009_tls_001-bkkpn140}
+  - {type: xml-element, offset: 631, content: '', id: KR3j0009_tls_001-bkkxmlele40}
+  - {type: xml-element, offset: 631, content: '', id: KR3j0009_tls_001-bkkxmlele41}
+  - {type: 'tls:seg', offset: 631, content: '', id: KR3j0009_tls_001-11a.1}
+  - {type: 'tls:seg', offset: 631, content: '', id: KR3j0009_tls_001-11a.2}
+  - {type: variant, offset: 631, length: 0, content: '', SBCK: 所以自亡也亦失其所爲修兵之若秦築長城以備患不知長城之也法}
+  - {type: variant, offset: 631, length: 0, content: '', WYG: 若秦築長城以備患不知長城之所以自亡也亦失其所為修兵之法也}
+  - {type: variant, offset: 631, length: 0, content: '', krp: 所以自亡也亦失其所爲修兵之若秦築長城以備患不知長城之也法}
+  - {type: punctuation, offset: 636, content: ，, id: KR3j0009_tls_001-bkkpn141}
+  - {type: 'tls:seg', offset: 636, content: '', id: KR3j0009_tls_001-11a.3}
+  - {type: variant, offset: 636, length: 1, content: 土, SBCK: 􅁟}
+  - {type: variant, offset: 638, length: 1, content: 汩, SBCK: 抇}
+  - {type: variant, offset: 638, length: 1, content: 汩, WYG: 抇}
+  - {type: variant, offset: 638, length: 1, content: 汩, krp: 抇}
+  - {type: punctuation, offset: 640, content: ，, id: KR3j0009_tls_001-bkkpn142}
+  - {type: 'tls:seg', offset: 640, content: '', id: KR3j0009_tls_001-11a.4}
+  - {type: punctuation, offset: 644, content: 。, id: KR3j0009_tls_001-bkkpn143}
+  - {type: 'tls:seg', offset: 644, content: '', id: KR3j0009_tls_001-11a.5}
+  - {type: variant, offset: 644, length: 0, content: '', SBCK: 骨濁也抇讀曰骨}
+  - {type: variant, offset: 644, length: 0, content: '', WYG: 抇讀曰骨骨濁也}
+  - {type: variant, offset: 644, length: 0, content: '', krp: 骨濁也抇讀曰骨}
+  - {type: variant, offset: 647, length: 1, content: 壽, SBCK: 夀}
+  - {type: variant, offset: 647, length: 1, content: 壽, WYG: 夀}
+  - {type: variant, offset: 647, length: 1, content: 壽, krp: 夀}
+  - {type: punctuation, offset: 648, content: ，, id: KR3j0009_tls_001-bkkpn144}
+  - {type: 'tls:seg', offset: 648, content: '', id: KR3j0009_tls_001-11a.6}
+  - {type: punctuation, offset: 652, content: ，, id: KR3j0009_tls_001-bkkpn145}
+  - {type: 'tls:seg', offset: 652, content: '', id: KR3j0009_tls_001-11a.7}
+  - {type: variant, offset: 655, length: 1, content: 壽, SBCK: 夀使天折也抇亂也亂之}
+  - {type: variant, offset: 655, length: 1, content: 壽, WYG: 夀抇亂也亂之使夭折也}
+  - {type: variant, offset: 655, length: 1, content: 壽, krp: 夀使天折也抇亂也亂之}
+  - {type: punctuation, offset: 656, content: 。, id: KR3j0009_tls_001-bkkpn146}
+  - {type: 'tls:seg', offset: 656, content: '', id: KR3j0009_tls_001-11a.8}
+  - {type: punctuation, offset: 659, content: ，, id: KR3j0009_tls_001-bkkpn147}
+  - {type: 'tls:seg', offset: 659, content: '', id: KR3j0009_tls_001-11a.9}
+  - {type: punctuation, offset: 664, content: ，, id: KR3j0009_tls_001-bkkpn148}
+  - {type: 'tls:seg', offset: 664, content: '', id: KR3j0009_tls_001-11a.10}
+  - {type: variant, offset: 664, length: 0, content: '', WYG: 非所以性養也物者貨賄所以養人也世人貪欲過制者多所以取禍故曰}
+  - {type: page-break, offset: 664, content: '', id: KR3j0009_WYG_001-5b, image: WYG0848/WYG0848-0280d.png}
+  - {type: punctuation, offset: 670, content: 。, id: KR3j0009_tls_001-bkkpn149}
+  - {type: xml-element, offset: 670, content: '', id: KR3j0009_tls_001-bkkxmlele42}
+  - {type: xml-element, offset: 670, content: '', id: KR3j0009_tls_001-bkkxmlele43}
+  - {type: 'tls:seg', offset: 670, content: '', id: KR3j0009_tls_001-11a.11}
+  - {type: variant, offset: 670, length: 0, content: '', SBCK: 貪欲過制者多所以取禍故物者貨賄所以養人也世人性養也曰非所以}
+  - {type: variant, offset: 670, length: 0, content: '', krp: 貪欲過制者多所以取禍故物者貨賄所以養人也世人性養也曰非所以}
+  - {type: punctuation, offset: 674, content: ，, id: KR3j0009_tls_001-bkkpn150}
+  - {type: 'tls:seg', offset: 674, content: '', id: KR3j0009_tls_001-11a.12}
+  - {type: punctuation, offset: 681, content: ，, id: KR3j0009_tls_001-bkkpn151}
+  - {type: 'tls:seg', offset: 681, content: '', id: KR3j0009_tls_001-11a.13}
+  - {type: variant, offset: 681, length: 0, content: '', SBCK: 以身役物有夫無爲者不惑者多以性養物也爲者則以物役身故曰}
+  - {type: variant, offset: 681, length: 0, content: '', WYG: 夫無為者不以身役物有為者則以物役身故曰惑者多以性養物也}
+  - {type: variant, offset: 681, length: 0, content: '', krp: 以身役物有夫無爲者不惑者多以性養物也爲者則以物役身故曰}
+  - {type: punctuation, offset: 687, content: 。, id: KR3j0009_tls_001-bkkpn152}
+  - {type: 'tls:seg', offset: 687, content: '', id: KR3j0009_tls_001-11a.14}
+  - {type: variant, offset: 687, length: 0, content: '', SBCK: 重喻身輕喻物}
+  - {type: variant, offset: 687, length: 0, content: '', WYG: 輕喻物重喻身}
+  - {type: variant, offset: 687, length: 0, content: '', krp: 重喻身輕喻物}
+  - {type: punctuation, offset: 691, content: ，, id: KR3j0009_tls_001-bkkpn153}
+  - {type: 'tls:seg', offset: 691, content: '', id: KR3j0009_tls_001-11a.15}
+  - {type: variant, offset: 694, length: 1, content: 為, SBCK: 爲}
+  - {type: variant, offset: 694, length: 1, content: 為, krp: 爲}
+  - {type: punctuation, offset: 696, content: ，, id: KR3j0009_tls_001-bkkpn154}
+  - {type: 'tls:seg', offset: 696, content: '', id: KR3j0009_tls_001-11a.16}
+  - {type: variant, offset: 698, length: 1, content: 為, SBCK: 爲}
+  - {type: variant, offset: 698, length: 1, content: 為, krp: 爲}
+  - {type: punctuation, offset: 701, content: 。, id: KR3j0009_tls_001-bkkpn155}
+  - {type: 'tls:seg', offset: 701, content: '', id: KR3j0009_tls_001-11a.17}
+  - {type: punctuation, offset: 703, content: ，, id: KR3j0009_tls_001-bkkpn156}
+  - {type: 'tls:seg', offset: 703, content: '', id: KR3j0009_tls_001-11a.18}
+  - {type: punctuation, offset: 709, content: 。, id: KR3j0009_tls_001-bkkpn157}
+  - {type: xml-element, offset: 709, content: '', id: KR3j0009_tls_001-bkkxmlele44}
+  - {type: xml-element, offset: 709, content: '', id: KR3j0009_tls_001-bkkxmlele45}
+  - {type: 'tls:seg', offset: 709, content: '', id: KR3j0009_tls_001-11a.19}
+  - {type: variant, offset: 711, length: 1, content: 為, SBCK: 爲}
+  - {type: variant, offset: 711, length: 1, content: 為, krp: 爲}
+  - {type: punctuation, offset: 714, content: ，, id: KR3j0009_tls_001-bkkpn158}
+  - {type: 'tls:seg', offset: 714, content: '', id: KR3j0009_tls_001-11a.20}
+  - {type: variant, offset: 716, length: 1, content: 為, SBCK: 爲}
+  - {type: variant, offset: 716, length: 1, content: 為, krp: 爲}
+  - {type: punctuation, offset: 719, content: ，, id: KR3j0009_tls_001-bkkpn159}
+  - {type: 'tls:seg', offset: 719, content: '', id: KR3j0009_tls_001-11a.21}
+  - {type: variant, offset: 721, length: 1, content: 為, SBCK: 爲}
+  - {type: variant, offset: 721, length: 1, content: 為, krp: 爲}
+  - {type: punctuation, offset: 724, content: 。, id: KR3j0009_tls_001-bkkpn160}
+  - {type: 'tls:seg', offset: 724, content: '', id: KR3j0009_tls_001-11a.22}
+  - {type: punctuation, offset: 730, content: ，, id: KR3j0009_tls_001-bkkpn161}
+  - {type: 'tls:seg', offset: 730, content: '', id: KR3j0009_tls_001-11a.23}
+  - {type: punctuation, offset: 734, content: 。, id: KR3j0009_tls_001-bkkpn162}
+  - {type: xml-element, offset: 734, content: '', id: KR3j0009_tls_001-bkkxmlele46}
+  - {type: xml-element, offset: 734, content: '', id: KR3j0009_tls_001-bkkxmlele47}
+  - {type: 'tls:seg', offset: 734, content: '', id: KR3j0009_tls_001-12a.1}
+  - {type: 'tls:seg', offset: 734, content: '', id: KR3j0009_tls_001-12a.2}
+  - {type: variant, offset: 734, length: 0, content: '', SBCK: 危危病者也假令有幸且猶}
+  - {type: variant, offset: 734, length: 0, content: '', WYG: 假令有幸且猶危危病者也}
+  - {type: variant, offset: 734, length: 0, content: '', krp: 危危病者也假令有幸且猶}
+  - {type: punctuation, offset: 739, content: ，, id: KR3j0009_tls_001-bkkpn163}
+  - {type: 'tls:seg', offset: 739, content: '', id: KR3j0009_tls_001-12a.3}
+  - {type: variant, offset: 740, length: 1, content: 聽, SBCK: 􅃪}
+  - {type: page-break, offset: 743, content: '', id: KR3j0009_SBCK_001-5a}
+  - {type: punctuation, offset: 744, content: ，, id: KR3j0009_tls_001-bkkpn164}
+  - {type: 'tls:seg', offset: 744, content: '', id: KR3j0009_tls_001-12a.4}
+  - {type: variant, offset: 744, length: 1, content: 已, SBCK: 也慊快巳}
+  - {type: variant, offset: 744, length: 0, content: '', WYG: 慊快也}
+  - {type: variant, offset: 744, length: 1, content: 已, krp: 也慊快巳}
+  - {type: punctuation, offset: 751, content: ，, id: KR3j0009_tls_001-bkkpn165}
+  - {type: 'tls:seg', offset: 751, content: '', id: KR3j0009_tls_001-12a.5}
+  - {type: punctuation, offset: 754, content: 。, id: KR3j0009_tls_001-bkkpn166}
+  - {type: 'tls:seg', offset: 754, content: '', id: KR3j0009_tls_001-12a.6}
+  - {type: variant, offset: 754, length: 0, content: '', SBCK: 當聽也以聾故不}
+  - {type: variant, offset: 754, length: 0, content: '', WYG: 以聾故不當聽也}
+  - {type: variant, offset: 754, length: 0, content: '', krp: 當聽也以聾故不}
+  - {type: punctuation, offset: 758, content: ，, id: KR3j0009_tls_001-bkkpn167}
+  - {type: 'tls:seg', offset: 758, content: '', id: KR3j0009_tls_001-12a.7}
+  - {type: punctuation, offset: 763, content: ，, id: KR3j0009_tls_001-bkkpn168}
+  - {type: 'tls:seg', offset: 763, content: '', id: KR3j0009_tls_001-12a.8}
+  - {type: variant, offset: 763, length: 1, content: 已, SBCK: 巳}
+  - {type: variant, offset: 763, length: 1, content: 已, krp: 巳}
+  - {type: punctuation, offset: 770, content: ，, id: KR3j0009_tls_001-bkkpn169}
+  - {type: 'tls:seg', offset: 770, content: '', id: KR3j0009_tls_001-12a.9}
+  - {type: punctuation, offset: 773, content: 。, id: KR3j0009_tls_001-bkkpn170}
+  - {type: 'tls:seg', offset: 773, content: '', id: KR3j0009_tls_001-12a.10}
+  - {type: variant, offset: 773, length: 0, content: '', SBCK: 當視也以盲故不}
+  - {type: variant, offset: 773, length: 0, content: '', WYG: 以盲故不當視也}
+  - {type: variant, offset: 773, length: 0, content: '', krp: 當視也以盲故不}
+  - {type: punctuation, offset: 777, content: ，, id: KR3j0009_tls_001-bkkpn171}
+  - {type: 'tls:seg', offset: 777, content: '', id: KR3j0009_tls_001-12a.11}
+  - {type: punctuation, offset: 782, content: ，, id: KR3j0009_tls_001-bkkpn172}
+  - {type: 'tls:seg', offset: 782, content: '', id: KR3j0009_tls_001-12a.12}
+  - {type: variant, offset: 782, length: 1, content: 已, SBCK: 巳}
+  - {type: variant, offset: 782, length: 1, content: 已, krp: 巳}
+  - {type: punctuation, offset: 789, content: ，, id: KR3j0009_tls_001-bkkpn173}
+  - {type: 'tls:seg', offset: 789, content: '', id: KR3j0009_tls_001-12a.13}
+  - {type: page-break, offset: 790, content: '', id: KR3j0009_WYG_001-6a, image: WYG0848/WYG0848-0281a.png}
+  - {type: punctuation, offset: 792, content: 。, id: KR3j0009_tls_001-bkkpn174}
+  - {type: xml-element, offset: 792, content: '', id: KR3j0009_tls_001-bkkxmlele48}
+  - {type: xml-element, offset: 792, content: '', id: KR3j0009_tls_001-bkkxmlele49}
+  - {type: 'tls:seg', offset: 792, content: '', id: KR3j0009_tls_001-12a.14}
+  - {type: variant, offset: 792, length: 0, content: '', SBCK: 瘖以色亂目使目不明五味實口使口爽傷也故不當食也老子曰五聲亂耳使耳不聰五}
+  - {type: variant, offset: 792, length: 0, content: '', WYG: 以瘖故不當食也老子曰五聲亂耳使耳不聰五色亂目使目不明五味實口使口爽傷也}
+  - {type: variant, offset: 792, length: 0, content: '', krp: 瘖以色亂目使目不明五味實口使口爽傷也故不當食也老子曰五聲亂耳使耳不聰五}
+  - {type: punctuation, offset: 803, content: ，, id: KR3j0009_tls_001-bkkpn175}
+  - {type: 'tls:seg', offset: 803, content: '', id: KR3j0009_tls_001-12a.15}
+  - {type: punctuation, offset: 809, content: ，, id: KR3j0009_tls_001-bkkpn176}
+  - {type: 'tls:seg', offset: 809, content: '', id: KR3j0009_tls_001-12a.16}
+  - {type: variant, offset: 813, length: 1, content: 舍, SBCK: 舎}
+  - {type: variant, offset: 813, length: 1, content: 舍, krp: 舎}
+  - {type: punctuation, offset: 815, content: ，, id: KR3j0009_tls_001-bkkpn177}
+  - {type: 'tls:seg', offset: 815, content: '', id: KR3j0009_tls_001-12a.17}
+  - {type: punctuation, offset: 821, content: 。, id: KR3j0009_tls_001-bkkpn178}
+  - {type: 'tls:seg', offset: 821, content: '', id: KR3j0009_tls_001-12a.18}
+  - {type: punctuation, offset: 826, content: ，, id: KR3j0009_tls_001-bkkpn179}
+  - {type: 'tls:seg', offset: 826, content: '', id: KR3j0009_tls_001-12a.19}
+  - {type: punctuation, offset: 836, content: ，, id: KR3j0009_tls_001-bkkpn180}
+  - {type: 'tls:seg', offset: 836, content: '', id: KR3j0009_tls_001-12a.20}
+  - {type: variant, offset: 836, length: 0, content: '', SBCK: 眩惑}
+  - {type: variant, offset: 836, length: 0, content: '', WYG: 惑眩}
+  - {type: variant, offset: 836, length: 0, content: '', krp: 眩惑}
+  - {type: punctuation, offset: 839, content: ，, id: KR3j0009_tls_001-bkkpn181}
+  - {type: 'tls:seg', offset: 839, content: '', id: KR3j0009_tls_001-12a.21}
+  - {type: punctuation, offset: 846, content: 。, id: KR3j0009_tls_001-bkkpn182}
+  - {type: 'tls:seg', offset: 846, content: '', id: KR3j0009_tls_001-12a.22}
+  - {type: variant, offset: 846, length: 0, content: '', SBCK: 能自禁也遁流逸不}
+  - {type: variant, offset: 846, length: 0, content: '', krp: 能自禁也遁流逸不}
+  - {type: variant, offset: 847, length: 0, content: '', WYG: 流逸不能自禁也遁}
+  - {type: punctuation, offset: 848, content: ，, id: KR3j0009_tls_001-bkkpn183}
+  - {type: 'tls:seg', offset: 848, content: '', id: KR3j0009_tls_001-13a.1}
+  - {type: punctuation, offset: 853, content: ？, id: KR3j0009_tls_001-bkkpn184}
+  - {type: xml-element, offset: 853, content: '', id: KR3j0009_tls_001-bkkxmlele50}
+  - {type: xml-element, offset: 853, content: '', id: KR3j0009_tls_001-bkkxmlele51}
+  - {type: 'tls:seg', offset: 853, content: '', id: KR3j0009_tls_001-13a.2}
+  - {type: variant, offset: 853, length: 0, content: '', SBCK: 傷病也惡安也}
+  - {type: variant, offset: 853, length: 0, content: '', WYG: 惡安也傷病也}
+  - {type: variant, offset: 853, length: 0, content: '', krp: 傷病也惡安也}
+  - {type: variant, offset: 856, length: 1, content: 弓, SBCK: 􅃓}
+  - {type: 'tls:seg', offset: 859, content: '', id: KR3j0009_tls_001-13a.3}
+  - {type: punctuation, offset: 862, content: ，, id: KR3j0009_tls_001-bkkpn185}
+  - {type: 'tls:seg', offset: 862, content: '', id: KR3j0009_tls_001-13a.4}
+  - {type: punctuation, offset: 866, content: 。, id: KR3j0009_tls_001-bkkpn186}
+  - {type: 'tls:seg', offset: 866, content: '', id: KR3j0009_tls_001-13a.5}
+  - {type: variant, offset: 866, length: 0, content: '', SBCK: 埻招射之故曰無不中也的也衆人所見㑹􅃓}
+  - {type: variant, offset: 866, length: 0, content: '', WYG: 招埻的也衆人所見㑹弓射之故曰無不中也}
+  - {type: variant, offset: 866, length: 0, content: '', krp: 埻招射之故曰無不中也的也衆人所見㑹弓}
+  - {type: punctuation, offset: 870, content: ，, id: KR3j0009_tls_001-bkkpn187}
+  - {type: 'tls:seg', offset: 870, content: '', id: KR3j0009_tls_001-13a.6}
+  - {type: punctuation, offset: 874, content: ，, id: KR3j0009_tls_001-bkkpn188}
+  - {type: 'tls:seg', offset: 874, content: '', id: KR3j0009_tls_001-13a.7}
+  - {type: punctuation, offset: 878, content: ；, id: KR3j0009_tls_001-bkkpn189}
+  - {type: 'tls:seg', offset: 878, content: '', id: KR3j0009_tls_001-13a.8}
+  - {type: variant, offset: 878, length: 0, content: '', SBCK: 故生隕也章章明美貌}
+  - {type: variant, offset: 878, length: 0, content: '', WYG: 章章明美貌故生隕也}
+  - {type: variant, offset: 878, length: 0, content: '', krp: 故生隕也章章明美貌}
+  - {type: punctuation, offset: 882, content: ，, id: KR3j0009_tls_001-bkkpn190}
+  - {type: 'tls:seg', offset: 882, content: '', id: KR3j0009_tls_001-13a.9}
+  - {type: punctuation, offset: 886, content: 。, id: KR3j0009_tls_001-bkkpn191}
+  - {type: 'tls:seg', offset: 886, content: '', id: KR3j0009_tls_001-13a.10}
+  - {type: variant, offset: 886, length: 0, content: '', SBCK: 性故生長久也便利也利其生}
+  - {type: variant, offset: 886, length: 0, content: '', WYG: 便利也利其生性故生長久也}
+  - {type: variant, offset: 886, length: 0, content: '', krp: 性故生長久也便利也利其生}
+  - {type: page-break, offset: 887, content: '', id: KR3j0009_SBCK_001-5b}
+  - {type: punctuation, offset: 894, content: ，, id: KR3j0009_tls_001-bkkpn192}
+  - {type: 'tls:seg', offset: 894, content: '', id: KR3j0009_tls_001-13a.11}
+  - {type: variant, offset: 898, length: 0, content: '', WYG: 也天身}
+  - {type: punctuation, offset: 899, content: 。, id: KR3j0009_tls_001-bkkpn193}
+  - {type: xml-element, offset: 899, content: '', id: KR3j0009_tls_001-bkkxmlele52}
+  - {type: xml-element, offset: 899, content: '', id: KR3j0009_tls_001-bkkxmlele53}
+  - {type: 'tls:seg', offset: 899, content: '', id: KR3j0009_tls_001-13a.12}
+  - {type: variant, offset: 899, length: 0, content: '', SBCK: 也天身}
+  - {type: variant, offset: 899, length: 0, content: '', krp: 也天身}
+  - {type: punctuation, offset: 905, content: ，, id: KR3j0009_tls_001-bkkpn194}
+  - {type: 'tls:seg', offset: 905, content: '', id: KR3j0009_tls_001-13a.13}
+  - {type: punctuation, offset: 908, content: ，, id: KR3j0009_tls_001-bkkpn195}
+  - {type: 'tls:seg', offset: 908, content: '', id: KR3j0009_tls_001-13a.14}
+  - {type: page-break, offset: 910, content: '', id: KR3j0009_WYG_001-6b, image: WYG0848/WYG0848-0281b.png}
+  - {type: punctuation, offset: 911, content: ，, id: KR3j0009_tls_001-bkkpn196}
+  - {type: 'tls:seg', offset: 911, content: '', id: KR3j0009_tls_001-13a.15}
+  - {type: punctuation, offset: 914, content: ，, id: KR3j0009_tls_001-bkkpn197}
+  - {type: 'tls:seg', offset: 914, content: '', id: KR3j0009_tls_001-13a.16}
+  - {type: punctuation, offset: 917, content: ，, id: KR3j0009_tls_001-bkkpn198}
+  - {type: 'tls:seg', offset: 917, content: '', id: KR3j0009_tls_001-13a.17}
+  - {type: punctuation, offset: 926, content: 。, id: KR3j0009_tls_001-bkkpn199}
+  - {type: xml-element, offset: 926, content: '', id: KR3j0009_tls_001-bkkxmlele54}
+  - {type: xml-element, offset: 926, content: '', id: KR3j0009_tls_001-bkkxmlele55}
+  - {type: 'tls:seg', offset: 926, content: '', id: KR3j0009_tls_001-13a.18}
+  - {type: punctuation, offset: 930, content: ：, id: KR3j0009_tls_001-bkkpn200}
+  - {type: 'tls:seg', offset: 930, content: '', id: KR3j0009_tls_001-13a.19}
+  - {type: punctuation, offset: 934, content: ，, id: KR3j0009_tls_001-bkkpn201}
+  - {type: 'tls:seg', offset: 934, content: '', id: KR3j0009_tls_001-13a.20}
+  - {type: variant, offset: 934, length: 0, content: '', SBCK: 行焉是其信也法天不言四時}
+  - {type: variant, offset: 934, length: 0, content: '', WYG: 法天不言四時行焉是其信也}
+  - {type: variant, offset: 934, length: 0, content: '', krp: 行焉是其信也法天不言四時}
+  - {type: punctuation, offset: 938, content: ，, id: KR3j0009_tls_001-bkkpn202}
+  - {type: 'tls:seg', offset: 938, content: '', id: KR3j0009_tls_001-13a.21}
+  - {type: punctuation, offset: 942, content: ；, id: KR3j0009_tls_001-bkkpn203}
+  - {type: 'tls:seg', offset: 942, content: '', id: KR3j0009_tls_001-13a.22}
+  - {type: variant, offset: 942, length: 0, content: '', SBCK: 曰不謀慮而當合得事實詩云不識不知順帝之則故}
+  - {type: variant, offset: 942, length: 0, content: '', WYG: 詩云不識不知順帝之則故曰不謀慮而當合得事實}
+  - {type: variant, offset: 942, length: 0, content: '', krp: 曰不謀慮而當合得事實詩云不識不知順帝之則故}
+  - {type: punctuation, offset: 947, content: ，, id: KR3j0009_tls_001-bkkpn204}
+  - {type: 'tls:seg', offset: 947, content: '', id: KR3j0009_tls_001-13a.23}
+  - {type: punctuation, offset: 952, content: ；, id: KR3j0009_tls_001-bkkpn205}
+  - {type: 'tls:seg', offset: 952, content: '', id: KR3j0009_tls_001-13a.24}
+  - {type: variant, offset: 952, length: 0, content: '', WYG: 宇宙區宇之内言其徳大皆覆被也}
+  - {type: variant, offset: 953, length: 0, content: '', SBCK: 德大皆覆被也宇宙區宇之内言其}
+  - {type: variant, offset: 953, length: 0, content: '', krp: 德大皆覆被也宇宙區宇之内言其}
+  - {type: punctuation, offset: 959, content: ，, id: KR3j0009_tls_001-bkkpn206}
+  - {type: 'tls:seg', offset: 959, content: '', id: KR3j0009_tls_001-13a.25}
+  - {type: punctuation, offset: 963, content: ，, id: KR3j0009_tls_001-bkkpn207}
+  - {type: 'tls:seg', offset: 963, content: '', id: KR3j0009_tls_001-13a.26}
+  - {type: variant, offset: 963, length: 0, content: '', SBCK: 裹猶囊也受猶承也}
+  - {type: variant, offset: 963, length: 0, content: '', WYG: 受猶承也裹猶囊也}
+  - {type: variant, offset: 963, length: 0, content: '', krp: 裹猶囊也受猶承也}
+  - {type: punctuation, offset: 967, content: ；, id: KR3j0009_tls_001-bkkpn208}
+  - {type: 'tls:seg', offset: 967, content: '', id: KR3j0009_tls_001-13a.27}
+  - {type: variant, offset: 967, length: 0, content: '', SBCK: 不載故曰若天地然也其德如天無不覆如地無}
+  - {type: variant, offset: 967, length: 0, content: '', WYG: 其徳如天無不覆如地無不載故曰若天地然也}
+  - {type: variant, offset: 967, length: 0, content: '', krp: 不載故曰若天地然也其德如天無不覆如地無}
+  - {type: variant, offset: 968, length: 1, content: 為, SBCK: 爲}
+  - {type: variant, offset: 968, length: 1, content: 為, krp: 爲}
+  - {type: punctuation, offset: 974, content: ，, id: KR3j0009_tls_001-bkkpn209}
+  - {type: 'tls:seg', offset: 974, content: '', id: KR3j0009_tls_001-13a.28}
+  - {type: variant, offset: 974, length: 0, content: '', SBCK: 戰戰栗栗日慎一日常戰栗也故堯戒曰}
+  - {type: variant, offset: 974, length: 0, content: '', WYG: 常戰栗也故堯戒曰戰戰栗栗日慎一日}
+  - {type: variant, offset: 974, length: 0, content: '', krp: 戰戰栗栗日慎一日常戰栗也故堯戒曰}
+  - {type: variant, offset: 975, length: 1, content: 為, SBCK: 爲}
+  - {type: variant, offset: 975, length: 1, content: 為, krp: 爲}
+  - {type: substitution, offset: 980, original: 惽, replacement: 惛, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3928}}
+  - {type: punctuation, offset: 981, content: ；, id: KR3j0009_tls_001-bkkpn210}
+  - {type: 'tls:seg', offset: 981, content: '', id: KR3j0009_tls_001-13a.29}
+  - {type: variant, offset: 981, length: 0, content: '', SBCK: 悶義亦然也惽讀憂悶之}
+  - {type: variant, offset: 981, length: 0, content: '', WYG: 惽讀憂悶之悶義亦然也}
+  - {type: variant, offset: 981, length: 0, content: '', krp: 悶義亦然也惽讀憂悶之}
+  - {type: variant, offset: 985, length: 1, content: 德, WYG: 徳}
+  - {type: punctuation, offset: 988, content: 。, id: KR3j0009_tls_001-bkkpn211}
+  - {type: xml-element, offset: 988, content: '', id: KR3j0009_tls_001-bkkxmlele56}
+  - {type: xml-element, offset: 988, content: '', id: KR3j0009_tls_001-bkkxmlele57}
+  - {type: 'tls:seg', offset: 988, content: '', id: KR3j0009_tls_001-14a.1}
+  - {type: 'tls:seg', offset: 988, content: '', id: KR3j0009_tls_001-14a.2}
+  - {type: variant, offset: 988, length: 0, content: '', SBCK: 所虧闕故曰全其德行升降無}
+  - {type: variant, offset: 988, length: 0, content: '', WYG: 其徳行升降無所虧闕故曰全}
+  - {type: variant, offset: 988, length: 0, content: '', krp: 所虧闕故曰全其德行升降無}
+  - {type: punctuation, offset: 994, content: ，, id: KR3j0009_tls_001-bkkpn212}
+  - {type: 'tls:seg', offset: 994, content: '', id: KR3j0009_tls_001-14a.3}
+  - {type: variant, offset: 997, length: 1, content: 為, SBCK: 爲患至破亡故曰適足以爲不知持盈止足之道以也}
+  - {type: variant, offset: 997, length: 1, content: 為, krp: 爲患至破亡故曰適足以爲不知持盈止足之道以也}
+  - {type: punctuation, offset: 999, content: ，, id: KR3j0009_tls_001-bkkpn213}
+  - {type: 'tls:seg', offset: 999, content: '', id: KR3j0009_tls_001-14a.4}
+  - {type: variant, offset: 1000, length: 1, content: 如, SBCK: 知}
+  - {type: variant, offset: 1000, length: 1, content: 如, WYG: 知持盈止足之道以至破亡故曰適足以為患也不知}
+  - {type: variant, offset: 1000, length: 1, content: 如, krp: 知}
+  - {type: punctuation, offset: 1003, content: 。, id: KR3j0009_tls_001-bkkpn214}
+  - {type: 'tls:seg', offset: 1003, content: '', id: KR3j0009_tls_001-14a.5}
+  - {type: punctuation, offset: 1010, content: ，, id: KR3j0009_tls_001-bkkpn215}
+  - {type: 'tls:seg', offset: 1010, content: '', id: KR3j0009_tls_001-14a.6}
+  - {type: page-break, offset: 1011, content: '', id: KR3j0009_WYG_001-7a, image: WYG0848/WYG0848-0281c.png}
+  - {type: punctuation, offset: 1016, content: ？, id: KR3j0009_tls_001-bkkpn216}
+  - {type: xml-element, offset: 1016, content: '', id: KR3j0009_tls_001-bkkxmlele58}
+  - {type: xml-element, offset: 1016, content: '', id: KR3j0009_tls_001-bkkxmlele59}
+  - {type: 'tls:seg', offset: 1016, content: '', id: KR3j0009_tls_001-14a.7}
+  - {type: variant, offset: 1016, length: 0, content: '', SBCK: 無勢貧賤爲於身無闕故曰雖欲過之奚由也不能致情欲之物故曰難也於禮無}
+  - {type: page-break, offset: 1016, content: '', id: KR3j0009_SBCK_001-6a}
+  - {type: variant, offset: 1016, length: 0, content: '', WYG: 貧賤無勢不能致情欲之物故曰難也於禮無為於身無闕故曰雖欲過之奚由也}
+  - {type: variant, offset: 1016, length: 0, content: '', krp: 無勢貧賤爲於身無闕故曰雖欲過之奚由也不能致情欲之物故曰難也於禮無}
+  - {type: punctuation, offset: 1020, content: ，, id: KR3j0009_tls_001-bkkpn217}
+  - {type: 'tls:seg', offset: 1020, content: '', id: KR3j0009_tls_001-14a.8}
+  - {type: punctuation, offset: 1024, content: ，, id: KR3j0009_tls_001-bkkpn218}
+  - {type: 'tls:seg', offset: 1024, content: '', id: KR3j0009_tls_001-14a.9}
+  - {type: punctuation, offset: 1028, content: ，, id: KR3j0009_tls_001-bkkpn219}
+  - {type: 'tls:seg', offset: 1028, content: '', id: KR3j0009_tls_001-14a.10}
+  - {type: variant, offset: 1028, length: 0, content: '', SBCK: 門用輦此驕逸之務也人引車曰輦出門乗車入}
+  - {type: variant, offset: 1028, length: 0, content: '', WYG: 人引車曰輦出門乗車入門用輦此驕逸之務也}
+  - {type: variant, offset: 1028, length: 0, content: '', krp: 門用輦此驕逸之務也人引車曰輦出門乗車入}
+  - {type: variant, offset: 1031, length: 1, content: 佁, SBCK: 招}
+  - {type: variant, offset: 1031, length: 1, content: 佁, WYG: 招}
+  - {type: variant, offset: 1031, length: 1, content: 佁, krp: 招}
+  - {type: variant, offset: 1032, length: 1, content: 蹶, SBCK: 蹷}
+  - {type: variant, offset: 1032, length: 1, content: 蹶, WYG: 蹷}
+  - {type: variant, offset: 1032, length: 1, content: 蹶, krp: 蹷}
+  - {type: punctuation, offset: 1035, content: 。, id: KR3j0009_tls_001-bkkpn220}
+  - {type: 'tls:seg', offset: 1035, content: '', id: KR3j0009_tls_001-14a.11}
+  - {type: variant, offset: 1035, length: 0, content: '', SBCK: 至於蹷機故曰務以自佚也詩云不逺伊爾招至也蹷機門内之位也乗輦于宫中遊翔不過蹷之謂薄送我畿此}
+  - {type: variant, offset: 1035, length: 0, content: '', WYG: 招至也蹷機門内之位也乗輦于宫中逰翔至於蹷機故曰務以自佚也詩云不逺伊爾薄送我畿此不過蹷之謂}
+  - {type: variant, offset: 1035, length: 0, content: '', krp: 至於蹷機故曰務以自佚也詩云不逺伊爾招至也蹷機門内之位也乗輦于宫中遊翔不過蹷之謂薄送我畿此}
+  - {type: punctuation, offset: 1039, content: ，, id: KR3j0009_tls_001-bkkpn221}
+  - {type: 'tls:seg', offset: 1039, content: '', id: KR3j0009_tls_001-14a.12}
+  - {type: variant, offset: 1041, length: 1, content: 自, SBCK: 相}
+  - {type: variant, offset: 1041, length: 1, content: 自, WYG: 相}
+  - {type: variant, offset: 1041, length: 1, content: 自, krp: 相}
+  - {type: variant, offset: 1042, length: 1, content: 彊, SBCK: 􅆠}
+  - {type: variant, offset: 1042, length: 1, content: 彊, krp: 疆}
+  - {type: punctuation, offset: 1043, content: ，, id: KR3j0009_tls_001-bkkpn222}
+  - {type: 'tls:seg', offset: 1043, content: '', id: KR3j0009_tls_001-14a.13}
+  - {type: punctuation, offset: 1050, content: 。, id: KR3j0009_tls_001-bkkpn223}
+  - {type: 'tls:seg', offset: 1050, content: '', id: KR3j0009_tls_001-14a.14}
+  - {type: variant, offset: 1050, length: 0, content: '', SBCK: 子曰五味實口使口爽傷故謂之爛腸之食也論語曰肉雖多不使勝食氣乂曰不爲酒困老}
+  - {type: variant, offset: 1050, length: 0, content: '', WYG: 論語曰肉雖多不使勝食氣又曰不為酒困老子曰五味實口使口爽傷故謂之爛腸之食也}
+  - {type: variant, offset: 1050, length: 0, content: '', krp: 子曰五味實口使口爽傷故謂之爛腸之食也論語曰肉雖多不使勝食氣乂曰不爲酒困老}
+  - {type: variant, offset: 1051, length: 1, content: 曼, SBCK: 㬅}
+  - {type: variant, offset: 1051, length: 1, content: 曼, krp: 㬅}
+  - {type: punctuation, offset: 1054, content: ，, id: KR3j0009_tls_001-bkkpn224}
+  - {type: 'tls:seg', offset: 1054, content: '', id: KR3j0009_tls_001-14a.15}
+  - {type: punctuation, offset: 1055, content: 、, id: KR3j0009_tls_001-bkkpn225}
+  - {type: punctuation, offset: 1058, content: ，, id: KR3j0009_tls_001-bkkpn226}
+  - {type: 'tls:seg', offset: 1058, content: '', id: KR3j0009_tls_001-14a.16}
+  - {type: punctuation, offset: 1062, content: ，, id: KR3j0009_tls_001-bkkpn227}
+  - {type: 'tls:seg', offset: 1062, content: '', id: KR3j0009_tls_001-14a.17}
+  - {type: punctuation, offset: 1069, content: 。, id: KR3j0009_tls_001-bkkpn228}
+  - {type: xml-element, offset: 1069, content: '', id: KR3j0009_tls_001-bkkxmlele60}
+  - {type: xml-element, offset: 1069, content: '', id: KR3j0009_tls_001-bkkxmlele61}
+  - {type: 'tls:seg', offset: 1069, content: '', id: KR3j0009_tls_001-14a.18}
+  - {type: variant, offset: 1069, length: 0, content: '', SBCK: 肌羙色靡㬅細溱洧之上有絢盻之樂芍藥之和昔者殷紂使樂師也皓齒詩所謂齒如瓠犀也鄭國􅁋辟男女私㑹於其樂噐自投濮水之中暨衛靈公北朝于晉宿于濮作朝歌北鄙靡靡之樂以爲􅁋亂武王伐紂樂師抱公至晉國晉平公作樂公曰寡人得新聲請以樂君上夜聞水中有琴瑟之音乃使師㳙以琴冩其音靈紂之太師以此音自投於濮水得此聲必於濮水之遂使涓作之平公大說師曠止之曰此亡國之音也滛辟㓕亡故曰伐性之斧者也上地在衛因曰鄭衛之音以其}
+  - {type: page-break, offset: 1069, content: '', id: KR3j0009_SBCK_001-6b}
+  - {type: variant, offset: 1069, length: 0, content: '', WYG: 靡曼細肌美色也皓齒詩所謂齒如瓠犀也鄭國淫辟男女私㑹於溱洧之上有絢盻之樂芍藥之和昔者殷紂使樂師作朝歌北鄙靡靡之樂以為淫亂武王伐紂樂師抱其樂器自投濮水之中暨衛靈公北朝于晉宿于濮上夜聞水中有琴瑟之音乃使師涓以琴冩其音靈公至晉國晉平公作樂公曰寡人得新聲請以樂君遂使涓作之平公大說師曠止之曰此亡國之音也紂之太師以此音自投於濮水得此聲必於濮水之上地在衛因曰鄭衛之音以其淫辟滅亡故曰伐性之斧者也}
+  - {type: page-break, offset: 1069, content: '', id: KR3j0009_WYG_001-7b, image: WYG0848/WYG0848-0281d.png}
+  - {type: variant, offset: 1069, length: 0, content: '', krp: 肌羙色靡㬅細溱洧之上有絢盻之樂芍藥之和昔者殷紂使樂師也皓齒詩所謂齒如瓠犀也鄭國淫辟男女私㑹於其樂噐自投濮水之中暨衛靈公北朝于晉宿于濮作朝歌北鄙靡靡之樂以爲淫亂武王伐紂樂師抱公至晉國晉平公作樂公曰寡人得新聲請以樂君上夜聞水中有琴瑟之音乃使師㳙以琴冩其音靈紂之太師以此音自投於濮水得此聲必於濮水之遂使涓作之平公大說師曠止之曰此亡國之音也滛辟㓕亡故曰伐性之斧者也上地在衛因曰鄭衛之音以其}
+  - {type: punctuation, offset: 1072, content: ，, id: KR3j0009_tls_001-bkkpn229}
+  - {type: 'tls:seg', offset: 1072, content: '', id: KR3j0009_tls_001-14a.19}
+  - {type: punctuation, offset: 1078, content: 。, id: KR3j0009_tls_001-bkkpn230}
+  - {type: 'tls:seg', offset: 1078, content: '', id: KR3j0009_tls_001-14a.20}
+  - {type: punctuation, offset: 1089, content: ，, id: KR3j0009_tls_001-bkkpn231}
+  - {type: 'tls:seg', offset: 1089, content: '', id: KR3j0009_tls_001-14a.21}
+  - {type: punctuation, offset: 1094, content: ，, id: KR3j0009_tls_001-bkkpn232}
+  - {type: 'tls:seg', offset: 1094, content: '', id: KR3j0009_tls_001-14a.22}
+  - {type: variant, offset: 1094, length: 0, content: '', SBCK: 堯時許古人謂皆不肯富貴者髙位實疾顛故曰重生故也由方因善綣舜時臯陶周時伯夷漢時四皓}
+  - {type: variant, offset: 1094, length: 0, content: '', WYG: 古人謂堯時許由方因善綣舜時臯陶周時伯夷漢時四皓皆不肯富貴者髙位實疾顛故曰重生故也}
+  - {type: variant, offset: 1094, length: 0, content: '', krp: 堯時許古人謂皆不肯富貴者髙位實疾顛故曰重生故也由方因善綣舜時臯陶周時伯夷漢時四皓}
+  - {type: punctuation, offset: 1099, content: ，, id: KR3j0009_tls_001-bkkpn233}
+  - {type: 'tls:seg', offset: 1099, content: '', id: KR3j0009_tls_001-14a.23}
+  - {type: variant, offset: 1099, length: 1, content: 為, SBCK: 爲}
+  - {type: variant, offset: 1099, length: 1, content: 為, krp: 爲}
+  - {type: variant, offset: 1102, length: 0, content: '', SBCK: 也以爲其可以全生保性之實也夸虚也非以爲輕富貴求虚名}
+  - {type: variant, offset: 1102, length: 0, content: '', krp: 也以爲其可以全生保性之實也夸虚也非以爲輕富貴求虚名}
+  - {type: punctuation, offset: 1103, content: 。, id: KR3j0009_tls_001-bkkpn234}
+  - {type: 'tls:seg', offset: 1103, content: '', id: KR3j0009_tls_001-14a.24}
+  - {type: variant, offset: 1103, length: 0, content: '', WYG: 夸虚也非以為輕富貴求虚名也以為其可以全生保性之實也}
+  - {type: variant, offset: 1107, length: 0, content: '', WYG: 不可不察也論此上句貴賤禍福}
+  - {type: punctuation, offset: 1112, content: 。, id: KR3j0009_tls_001-bkkpn235}
+  - {type: xml-element, offset: 1112, content: '', id: KR3j0009_tls_001-bkkxmlele62}
+  - {type: xml-element, offset: 1112, content: '', id: KR3j0009_tls_001-bkkxmlele63}
+  - {type: 'tls:seg', offset: 1112, content: '', id: KR3j0009_tls_001-15a.1}
+  - {type: 'tls:seg', offset: 1112, content: '', id: KR3j0009_tls_001-16a.1}
+  - {type: punctuation, offset: 1112, content: 《, id: KR3j0009_tls_001-bkkpn236}
+  - {type: variant, offset: 1112, length: 0, content: '', SBCK: 福不可不察也論此上句貴賤禍}
+  - {type: variant, offset: 1112, length: 0, content: '', krp: 福不可不察也論此上句貴賤禍}
+  - {type: variant, offset: 1113, length: 1, content: 己, SBCK: 巳}
+  - {type: variant, offset: 1113, length: 1, content: 己, krp: 巳}
+  - {type: punctuation, offset: 1114, content: 》, id: KR3j0009_tls_001-bkkpn237}
+  - {type: 'tls:seg', offset: 1114, content: '', id: KR3j0009_tls_001-16a.2}
+  - {type: page-break, offset: 1114, content: '', id: KR3j0009_WYG_001-8a, image: WYG0848/WYG0848-0282a.png}
+  - {type: punctuation, offset: 1116, content: ：, id: KR3j0009_tls_001-bkkpn238}
+  - {type: punctuation, offset: 1117, content: ，, id: KR3j0009_tls_001-bkkpn239}
+  - {type: punctuation, offset: 1120, content: 。, id: KR3j0009_tls_001-bkkpn240}
+  - {type: 'tls:seg', offset: 1120, content: '', id: KR3j0009_tls_001-16a.3}
+  - {type: punctuation, offset: 1126, content: ，, id: KR3j0009_tls_001-bkkpn241}
+  - {type: 'tls:seg', offset: 1126, content: '', id: KR3j0009_tls_001-16a.4}
+  - {type: variant, offset: 1128, length: 1, content: 己, SBCK: 巳}
+  - {type: variant, offset: 1128, length: 1, content: 己, krp: 巳}
+  - {type: punctuation, offset: 1131, content: ，, id: KR3j0009_tls_001-bkkpn242}
+  - {type: 'tls:seg', offset: 1131, content: '', id: KR3j0009_tls_001-16a.5}
+  - {type: punctuation, offset: 1136, content: 。, id: KR3j0009_tls_001-bkkpn243}
+  - {type: 'tls:seg', offset: 1136, content: '', id: KR3j0009_tls_001-16a.6}
+  - {type: variant, offset: 1136, length: 0, content: '', SBCK: 指雖不如倕指巧猶自爲用故言有之利故也倕堯之巧工也雖巧無益於巳故不愛之也巳}
+  - {type: variant, offset: 1136, length: 0, content: '', WYG: 倕堯之巧工也雖巧無益於己致不愛之也巳指雖不如倕指巧猶自為用故言有之利故也}
+  - {type: variant, offset: 1136, length: 0, content: '', krp: 指雖不如倕指巧猶自爲用故言有之利故也倕堯之巧工也雖巧無益於巳故不愛之也巳}
+  - {type: variant, offset: 1142, length: 1, content: 玉, WYG: 玊}
+  - {type: punctuation, offset: 1143, content: 、, id: KR3j0009_tls_001-bkkpn244}
+  - {type: punctuation, offset: 1147, content: ，, id: KR3j0009_tls_001-bkkpn245}
+  - {type: 'tls:seg', offset: 1147, content: '', id: KR3j0009_tls_001-16a.7}
+  - {type: variant, offset: 1147, length: 0, content: '', SBCK: 日三夜色澤不變玉之崑山之玉燔以爐炭三之明珠珠之羙者也羙者也江漢有夜光}
+  - {type: variant, offset: 1147, length: 0, content: '', WYG: 崑山之玉燔以爐炭三日三夜色澤不變玉之美者也江漢有夜光之明珠珠之美者也}
+  - {type: variant, offset: 1147, length: 0, content: '', krp: 日三夜色澤不變玉之崑山之玉燔以爐炭三之明珠珠之羙者也羙者也江漢有夜光}
+  - {type: variant, offset: 1149, length: 1, content: 己, SBCK: 巳}
+  - {type: variant, offset: 1149, length: 1, content: 己, krp: 巳}
+  - {type: punctuation, offset: 1156, content: ，, id: KR3j0009_tls_001-bkkpn246}
+  - {type: 'tls:seg', offset: 1156, content: '', id: KR3j0009_tls_001-16a.8}
+  - {type: page-break, offset: 1159, content: '', id: KR3j0009_SBCK_001-7a}
+  - {type: punctuation, offset: 1161, content: 。, id: KR3j0009_tls_001-bkkpn247}
+  - {type: xml-element, offset: 1161, content: '', id: KR3j0009_tls_001-bkkxmlele64}
+  - {type: xml-element, offset: 1161, content: '', id: KR3j0009_tls_001-bkkxmlele65}
+  - {type: 'tls:seg', offset: 1161, content: '', id: KR3j0009_tls_001-16a.9}
+  - {type: variant, offset: 1161, length: 0, content: '', SBCK: 好也而愛之者有之爲巳用得其利故也蒼璧石多玉少也珠之不圜者曰璣皆喻不}
+  - {type: variant, offset: 1161, length: 0, content: '', WYG: 蒼璧石多玊少也珠之不圓者曰璣皆喻不好也而愛之者有之為己用得其利故也}
+  - {type: variant, offset: 1161, length: 0, content: '', krp: 好也而愛之者有之爲巳用得其利故也蒼璧石多玉少也珠之不圜者曰璣皆喻不}
+  - {type: variant, offset: 1165, length: 1, content: 為, SBCK: 爲}
+  - {type: variant, offset: 1165, length: 1, content: 為, krp: 爲}
+  - {type: punctuation, offset: 1168, content: ，, id: KR3j0009_tls_001-bkkpn248}
+  - {type: 'tls:seg', offset: 1168, content: '', id: KR3j0009_tls_001-16a.10}
+  - {type: variant, offset: 1169, length: 0, content: '', WYG: 利我亦大矣吾亦我有有我身也天下之利有我如我之愛蒼璧與小璣有之利故也故曰}
+  - {type: punctuation, offset: 1174, content: 。, id: KR3j0009_tls_001-bkkpn249}
+  - {type: 'tls:seg', offset: 1174, content: '', id: KR3j0009_tls_001-16a.11}
+  - {type: variant, offset: 1174, length: 0, content: '', SBCK: 天下之利有我如我吾亦我有有我身也故也故曰利我亦大矣之愛蒼璧與小璣有之利}
+  - {type: variant, offset: 1174, length: 0, content: '', krp: 天下之利有我如我吾亦我有有我身也故也故曰利我亦大矣之愛蒼璧與小璣有之利}
+  - {type: punctuation, offset: 1178, content: ，, id: KR3j0009_tls_001-bkkpn250}
+  - {type: 'tls:seg', offset: 1178, content: '', id: KR3j0009_tls_001-16a.12}
+  - {type: variant, offset: 1179, length: 1, content: 為, SBCK: 爲}
+  - {type: variant, offset: 1179, length: 1, content: 為, krp: 爲}
+  - {type: punctuation, offset: 1182, content: ，, id: KR3j0009_tls_001-bkkpn251}
+  - {type: punctuation, offset: 1187, content: ；, id: KR3j0009_tls_001-bkkpn252}
+  - {type: 'tls:seg', offset: 1187, content: '', id: KR3j0009_tls_001-16a.13}
+  - {type: variant, offset: 1187, length: 0, content: '', SBCK: 天子不足以比巳之所賤論其所貴所賤人雖尊爲}
+  - {type: variant, offset: 1187, length: 0, content: '', krp: 天子不足以比巳之所賤論其所貴所賤人雖尊爲}
+  - {type: variant, offset: 1189, length: 0, content: '', WYG: 所貴所賤人雖尊為天子不足以比己之所賤論其}
+  - {type: punctuation, offset: 1191, content: ，, id: KR3j0009_tls_001-bkkpn253}
+  - {type: 'tls:seg', offset: 1191, content: '', id: KR3j0009_tls_001-16a.14}
+  - {type: punctuation, offset: 1195, content: ，, id: KR3j0009_tls_001-bkkpn254}
+  - {type: variant, offset: 1198, length: 0, content: '', WYG: 易之論其所輕富而所重人雖富有天下之財不肯以己}
+  - {type: page-break, offset: 1198, content: '', id: KR3j0009_WYG_001-8b, image: WYG0848/WYG0848-0282b.png}
+  - {type: punctuation, offset: 1200, content: ；, id: KR3j0009_tls_001-bkkpn255}
+  - {type: 'tls:seg', offset: 1200, content: '', id: KR3j0009_tls_001-16a.15}
+  - {type: variant, offset: 1200, length: 0, content: '', SBCK: 有天下之財不肯以巳易之論其所輕富而所重人雖富}
+  - {type: variant, offset: 1200, length: 0, content: '', krp: 有天下之財不肯以巳易之論其所輕富而所重人雖富}
+  - {type: punctuation, offset: 1204, content: ，, id: KR3j0009_tls_001-bkkpn256}
+  - {type: 'tls:seg', offset: 1204, content: '', id: KR3j0009_tls_001-16a.16}
+  - {type: punctuation, offset: 1208, content: ，, id: KR3j0009_tls_001-bkkpn257}
+  - {type: 'tls:seg', offset: 1208, content: '', id: KR3j0009_tls_001-16a.17}
+  - {type: punctuation, offset: 1213, content: 。, id: KR3j0009_tls_001-bkkpn258}
+  - {type: 'tls:seg', offset: 1213, content: '', id: KR3j0009_tls_001-16a.18}
+  - {type: variant, offset: 1213, length: 0, content: '', SBCK: 危也曙明日也有一日失貧賤所以安也富貴所以不能復得之也其所以安終身}
+  - {type: variant, offset: 1213, length: 0, content: '', WYG: 貧賤所以安也富貴所以危也曙明日也有一日失其所以安終身不能復得之也}
+  - {type: variant, offset: 1213, length: 0, content: '', krp: 危也曙明日也有一日失貧賤所以安也富貴所以不能復得之也其所以安終身}
+  - {type: punctuation, offset: 1216, content: ，, id: KR3j0009_tls_001-bkkpn259}
+  - {type: 'tls:seg', offset: 1216, content: '', id: KR3j0009_tls_001-16a.19}
+  - {type: punctuation, offset: 1223, content: 。, id: KR3j0009_tls_001-bkkpn260}
+  - {type: xml-element, offset: 1223, content: '', id: KR3j0009_tls_001-bkkxmlele66}
+  - {type: xml-element, offset: 1223, content: '', id: KR3j0009_tls_001-bkkxmlele67}
+  - {type: 'tls:seg', offset: 1223, content: '', id: KR3j0009_tls_001-16a.20}
+  - {type: variant, offset: 1223, length: 0, content: '', SBCK: 不尚此三道尚無爲者之所慎者故曰有道}
+  - {type: variant, offset: 1223, length: 0, content: '', WYG: 道尚無為不尚此三者故曰有道者之所慎}
+  - {type: variant, offset: 1223, length: 0, content: '', krp: 不尚此三道尚無爲者之所慎者故曰有道}
+  - {type: punctuation, offset: 1231, content: ，, id: KR3j0009_tls_001-bkkpn261}
+  - {type: 'tls:seg', offset: 1231, content: '', id: KR3j0009_tls_001-16a.21}
+  - {type: variant, offset: 1232, length: 1, content: 達, SBCK: 逹}
+  - {type: variant, offset: 1232, length: 1, content: 達, krp: 逹}
+  - {type: punctuation, offset: 1239, content: 。, id: KR3j0009_tls_001-bkkpn262}
+  - {type: 'tls:seg', offset: 1239, content: '', id: KR3j0009_tls_001-16a.22}
+  - {type: variant, offset: 1239, length: 0, content: '', SBCK: 而反有害之者故曰}
+  - {type: variant, offset: 1239, length: 0, content: '', WYG: 守慎無為輕貴重身當時行則行時止則止而反有害之者故曰不達乎性命之情者也}
+  - {type: variant, offset: 1239, length: 0, content: '', krp: 而反有害之者故曰}
+  - {type: variant, offset: 1240, length: 1, content: 達, SBCK: 逹乎性命之情者也守慎無爲輕貴重身當時行則行時止則止不逹}
+  - {type: variant, offset: 1240, length: 1, content: 達, krp: 逹乎性命之情者也守慎無爲輕貴重身當時行則行時止則止不逹}
+  - {type: punctuation, offset: 1246, content: ，, id: KR3j0009_tls_001-bkkpn263}
+  - {type: 'tls:seg', offset: 1246, content: '', id: KR3j0009_tls_001-16a.23}
+  - {type: variant, offset: 1248, length: 0, content: '', WYG: 何益雖慎之猶見害故曰}
+  - {type: punctuation, offset: 1250, content: ？, id: KR3j0009_tls_001-bkkpn264}
+  - {type: 'tls:seg', offset: 1250, content: '', id: KR3j0009_tls_001-16a.24}
+  - {type: variant, offset: 1250, length: 0, content: '', SBCK: 害故曰何益雖慎之猶見}
+  - {type: variant, offset: 1250, length: 0, content: '', krp: 害故曰何益雖慎之猶見}
+  - {type: page-break, offset: 1256, content: '', id: KR3j0009_SBCK_001-7b}
+  - {type: punctuation, offset: 1257, content: ，, id: KR3j0009_tls_001-bkkpn265}
+  - {type: 'tls:seg', offset: 1257, content: '', id: KR3j0009_tls_001-16a.25}
+  - {type: punctuation, offset: 1264, content: ；, id: KR3j0009_tls_001-bkkpn266}
+  - {type: 'tls:seg', offset: 1264, content: '', id: KR3j0009_tls_001-16a.26}
+  - {type: punctuation, offset: 1272, content: ，, id: KR3j0009_tls_001-bkkpn267}
+  - {type: 'tls:seg', offset: 1272, content: '', id: KR3j0009_tls_001-16a.27}
+  - {type: punctuation, offset: 1279, content: ；, id: KR3j0009_tls_001-bkkpn268}
+  - {type: 'tls:seg', offset: 1279, content: '', id: KR3j0009_tls_001-16a.28}
+  - {type: variant, offset: 1283, length: 1, content: 慎, SBCK: 愼}
+  - {type: variant, offset: 1283, length: 1, content: 慎, krp: 愼}
+  - {type: punctuation, offset: 1285, content: 。, id: KR3j0009_tls_001-bkkpn269}
+  - {type: xml-element, offset: 1285, content: '', id: KR3j0009_tls_001-bkkxmlele68}
+  - {type: xml-element, offset: 1285, content: '', id: KR3j0009_tls_001-bkkxmlele69}
+  - {type: 'tls:seg', offset: 1285, content: '', id: KR3j0009_tls_001-16a.29}
+  - {type: variant, offset: 1285, length: 0, content: '', SBCK: 以糠糠其盲昧子目非利之師瞽師目無見者也故枕子徐歩窺兒於堂故曰有殊弗知愼者也殊猶甚也者也聾者不聞雷之聲不頓䫙自拍觧謝咎過而反}
+  - {type: variant, offset: 1285, length: 0, content: '', WYG: 師瞽師目無見者也故枕子以糠糠其盲眯子目非利之者也聾者不聞雷之聲不頓䫙自拍解謝咎過而反徐步窺兒於堂故曰有殊弗知慎者也殊猶甚也}
+  - {type: page-break, offset: 1285, content: '', id: KR3j0009_WYG_001-9a, image: WYG0848/WYG0848-0282c.png}
+  - {type: variant, offset: 1285, length: 0, content: '', krp: 以糠糠其盲昧子目非利之師瞽師目無見者也故枕子徐歩窺兒於堂故曰有殊弗知愼者也殊猶甚也者也聾者不聞雷之聲不頓䫙自拍觧謝咎過而反}
+  - {type: variant, offset: 1288, length: 1, content: 慎, SBCK: 愼}
+  - {type: variant, offset: 1288, length: 1, content: 慎, krp: 愼}
+  - {type: punctuation, offset: 1290, content: ，, id: KR3j0009_tls_001-bkkpn270}
+  - {type: 'tls:seg', offset: 1290, content: '', id: KR3j0009_tls_001-16a.30}
+  - {type: punctuation, offset: 1298, content: ，, id: KR3j0009_tls_001-bkkpn271}
+  - {type: 'tls:seg', offset: 1298, content: '', id: KR3j0009_tls_001-16a.31}
+  - {type: variant, offset: 1301, length: 1, content: 別, SBCK: 别}
+  - {type: variant, offset: 1301, length: 1, content: 別, WYG: 别也言不能别知}
+  - {type: variant, offset: 1301, length: 1, content: 別, krp: 别}
+  - {type: punctuation, offset: 1303, content: 。, id: KR3j0009_tls_001-bkkpn272}
+  - {type: 'tls:seg', offset: 1303, content: '', id: KR3j0009_tls_001-16a.32}
+  - {type: variant, offset: 1303, length: 0, content: '', SBCK: 能别言不也知}
+  - {type: variant, offset: 1303, length: 0, content: '', krp: 能别言不也知}
+  - {type: variant, offset: 1306, length: 1, content: 別, SBCK: 别}
+  - {type: variant, offset: 1306, length: 1, content: 別, WYG: 别}
+  - {type: variant, offset: 1306, length: 1, content: 別, krp: 别}
+  - {type: punctuation, offset: 1308, content: ，, id: KR3j0009_tls_001-bkkpn273}
+  - {type: 'tls:seg', offset: 1308, content: '', id: KR3j0009_tls_001-16a.33}
+  - {type: punctuation, offset: 1315, content: ，, id: KR3j0009_tls_001-bkkpn274}
+  - {type: 'tls:seg', offset: 1315, content: '', id: KR3j0009_tls_001-16a.34}
+  - {type: punctuation, offset: 1322, content: ，, id: KR3j0009_tls_001-bkkpn275}
+  - {type: 'tls:seg', offset: 1322, content: '', id: KR3j0009_tls_001-16a.35}
+  - {type: punctuation, offset: 1327, content: ，, id: KR3j0009_tls_001-bkkpn276}
+  - {type: 'tls:seg', offset: 1327, content: '', id: KR3j0009_tls_001-16a.36}
+  - {type: punctuation, offset: 1332, content: ，, id: KR3j0009_tls_001-bkkpn277}
+  - {type: 'tls:seg', offset: 1332, content: '', id: KR3j0009_tls_001-16a.37}
+  - {type: punctuation, offset: 1337, content: 。, id: KR3j0009_tls_001-bkkpn278}
+  - {type: 'tls:seg', offset: 1337, content: '', id: KR3j0009_tls_001-16a.38}
+  - {type: variant, offset: 1337, length: 0, content: '', SBCK: 人之所非也巳之所是衆是巳之所是非巳之所非而以此求同於巳者也故故曰未嘗是巳之所非衆人之所是也故曰未嘗非太惑謂之}
+  - {type: variant, offset: 1337, length: 0, content: '', WYG: 己之所是衆人之所非也故曰未嘗是己之所非衆人之所是也故曰未嘗非是己之所是非己之所非而以此求同於己者也故謂之太惑}
+  - {type: variant, offset: 1337, length: 0, content: '', krp: 人之所非也巳之所是衆是巳之所是非巳之所非而以此求同於巳者也故故曰未嘗是巳之所非衆人之所是也故曰未嘗非太惑謂之}
+  - {type: punctuation, offset: 1341, content: ，, id: KR3j0009_tls_001-bkkpn279}
+  - {type: 'tls:seg', offset: 1341, content: '', id: KR3j0009_tls_001-16a.39}
+  - {type: variant, offset: 1345, length: 0, content: '', WYG: 也禍咎}
+  - {type: punctuation, offset: 1346, content: 。, id: KR3j0009_tls_001-bkkpn280}
+  - {type: xml-element, offset: 1346, content: '', id: KR3j0009_tls_001-bkkxmlele70}
+  - {type: xml-element, offset: 1346, content: '', id: KR3j0009_tls_001-bkkxmlele71}
+  - {type: 'tls:seg', offset: 1346, content: '', id: KR3j0009_tls_001-16a.40}
+  - {type: variant, offset: 1346, length: 0, content: '', SBCK: 也禍咎}
+  - {type: variant, offset: 1346, length: 0, content: '', krp: 也禍咎}
+  - {type: punctuation, offset: 1350, content: ，, id: KR3j0009_tls_001-bkkpn281}
+  - {type: 'tls:seg', offset: 1350, content: '', id: KR3j0009_tls_001-16a.41}
+  - {type: punctuation, offset: 1354, content: ；, id: KR3j0009_tls_001-bkkpn282}
+  - {type: 'tls:seg', offset: 1354, content: '', id: KR3j0009_tls_001-16a.42}
+  - {type: punctuation, offset: 1358, content: ，, id: KR3j0009_tls_001-bkkpn283}
+  - {type: 'tls:seg', offset: 1358, content: '', id: KR3j0009_tls_001-16a.43}
+  - {type: punctuation, offset: 1362, content: 。, id: KR3j0009_tls_001-bkkpn284}
+  - {type: xml-element, offset: 1362, content: '', id: KR3j0009_tls_001-bkkxmlele72}
+  - {type: xml-element, offset: 1362, content: '', id: KR3j0009_tls_001-bkkxmlele73}
+  - {type: 'tls:seg', offset: 1362, content: '', id: KR3j0009_tls_001-16a.44}
+  - {type: variant, offset: 1362, length: 0, content: '', SBCK: 亡者未之有也故曰必亡以其天之所禍也不死不}
+  - {type: variant, offset: 1362, length: 0, content: '', WYG: 以其天之所禍也不死不亡者未之有也故曰必亡}
+  - {type: variant, offset: 1362, length: 0, content: '', krp: 亡者未之有也故曰必亡以其天之所禍也不死不}
+  - {type: punctuation, offset: 1367, content: ，, id: KR3j0009_tls_001-bkkpn285}
+  - {type: 'tls:seg', offset: 1367, content: '', id: KR3j0009_tls_001-16a.45}
+  - {type: punctuation, offset: 1371, content: ，, id: KR3j0009_tls_001-bkkpn286}
+  - {type: 'tls:seg', offset: 1371, content: '', id: KR3j0009_tls_001-16a.46}
+  - {type: punctuation, offset: 1375, content: 。, id: KR3j0009_tls_001-bkkpn287}
+  - {type: 'tls:seg', offset: 1375, content: '', id: KR3j0009_tls_001-16a.47}
+  - {type: variant, offset: 1375, length: 1, content: 壽, SBCK: 惑致之也召致也以夀}
+  - {type: variant, offset: 1375, length: 1, content: 壽, WYG: 召致也以惑致之也夀}
+  - {type: variant, offset: 1375, length: 1, content: 壽, krp: 惑致之也召致也以夀}
+  - {type: page-break, offset: 1379, content: '', id: KR3j0009_SBCK_001-8a}
+  - {type: punctuation, offset: 1381, content: 。, id: KR3j0009_tls_001-bkkpn288}
+  - {type: 'tls:seg', offset: 1381, content: '', id: KR3j0009_tls_001-16a.48}
+  - {type: variant, offset: 1381, length: 0, content: '', SBCK: 召之也亦以仁義}
+  - {type: variant, offset: 1381, length: 0, content: '', WYG: 亦以仁義召之也}
+  - {type: variant, offset: 1381, length: 0, content: '', krp: 召之也亦以仁義}
+  - {type: punctuation, offset: 1385, content: ，, id: KR3j0009_tls_001-bkkpn289}
+  - {type: 'tls:seg', offset: 1385, content: '', id: KR3j0009_tls_001-16a.49}
+  - {type: punctuation, offset: 1389, content: ，, id: KR3j0009_tls_001-bkkpn290}
+  - {type: 'tls:seg', offset: 1389, content: '', id: KR3j0009_tls_001-16a.50}
+  - {type: punctuation, offset: 1395, content: ，, id: KR3j0009_tls_001-bkkpn291}
+  - {type: 'tls:seg', offset: 1395, content: '', id: KR3j0009_tls_001-16a.51}
+  - {type: variant, offset: 1395, length: 0, content: '', SBCK: 也召之者不行仁義殘亡應行而至故曰察其召之所召仁與義也推行仁義夀長自至故曰不察所召也}
+  - {type: variant, offset: 1395, length: 0, content: '', WYG: 所召仁與義也推行仁義夀長自至故曰不察所召也召之者不行仁義殘亡應行而至故曰察其召之也}
+  - {type: page-break, offset: 1395, content: '', id: KR3j0009_WYG_001-9b, image: WYG0848/WYG0848-0282d.png}
+  - {type: variant, offset: 1395, length: 0, content: '', krp: 也召之者不行仁義殘亡應行而至故曰察其召之所召仁與義也推行仁義夀長自至故曰不察所召也}
+  - {type: punctuation, offset: 1402, content: 。, id: KR3j0009_tls_001-bkkpn292}
+  - {type: 'tls:seg', offset: 1402, content: '', id: KR3j0009_tls_001-16a.52}
+  - {type: variant, offset: 1402, length: 0, content: '', SBCK: 人其亡也忽焉皆巳自召之何禹湯罪巳其興也勃焉桀紂罪御可禁}
+  - {type: variant, offset: 1402, length: 0, content: '', WYG: 禹湯罪己其興也勃焉桀紂罪人其亡也忽焉皆已自召之何可禁禦}
+  - {type: variant, offset: 1402, length: 0, content: '', krp: 人其亡也忽焉皆巳自召之何禹湯罪巳其興也勃焉桀紂罪御可禁}
+  - {type: punctuation, offset: 1408, content: 。, id: KR3j0009_tls_001-bkkpn293}
+  - {type: xml-element, offset: 1408, content: '', id: KR3j0009_tls_001-bkkxmlele74}
+  - {type: xml-element, offset: 1408, content: '', id: KR3j0009_tls_001-bkkxmlele75}
+  - {type: 'tls:seg', offset: 1408, content: '', id: KR3j0009_tls_001-17a.1}
+  - {type: 'tls:seg', offset: 1408, content: '', id: KR3j0009_tls_001-17a.2}
+  - {type: variant, offset: 1408, length: 0, content: '', SBCK: 知也熟猶}
+  - {type: variant, offset: 1408, length: 0, content: '', WYG: 熟猶知也}
+  - {type: variant, offset: 1408, length: 0, content: '', krp: 知也熟猶}
+  - {type: punctuation, offset: 1415, content: ，, id: KR3j0009_tls_001-bkkpn294}
+  - {type: 'tls:seg', offset: 1415, content: '', id: KR3j0009_tls_001-17a.3}
+  - {type: variant, offset: 1416, length: 1, content: 絕, SBCK: 絶}
+  - {type: variant, offset: 1416, length: 1, content: 絕, WYG: 絶}
+  - {type: variant, offset: 1416, length: 1, content: 絕, krp: 絶}
+  - {type: substitution, offset: 1416, original: 絕, replacement: 絶, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4557}}
+  - {type: variant, offset: 1418, length: 1, content: 亶, SBCK: 勯}
+  - {type: variant, offset: 1418, length: 1, content: 亶, WYG: 勯}
+  - {type: variant, offset: 1418, length: 1, content: 亶, krp: 勯}
+  - {type: punctuation, offset: 1419, content: ，, id: KR3j0009_tls_001-bkkpn295}
+  - {type: 'tls:seg', offset: 1419, content: '', id: KR3j0009_tls_001-17a.4}
+  - {type: variant, offset: 1424, length: 1, content: 者, SBCK: ''}
+  - {type: variant, offset: 1424, length: 1, content: 者, WYG: ''}
+  - {type: variant, offset: 1424, length: 1, content: 者, krp: ''}
+  - {type: punctuation, offset: 1425, content: ，, id: KR3j0009_tls_001-bkkpn296}
+  - {type: 'tls:seg', offset: 1425, content: '', id: KR3j0009_tls_001-17a.5}
+  - {type: variant, offset: 1426, length: 0, content: '', WYG: 也烏獲秦武王力士也能舉千鈞勯讀曰單單盡}
+  - {type: punctuation, offset: 1427, content: 。, id: KR3j0009_tls_001-bkkpn297}
+  - {type: 'tls:seg', offset: 1427, content: '', id: KR3j0009_tls_001-17a.6}
+  - {type: variant, offset: 1427, length: 0, content: '', SBCK: 千鈞勯讀日單單盡也烏獲秦武王力士也能舉}
+  - {type: variant, offset: 1427, length: 0, content: '', krp: 千鈞勯讀日單單盡也烏獲秦武王力士也能舉}
+  - {type: variant, offset: 1430, length: 1, content: 豎, SBCK: 竪}
+  - {type: variant, offset: 1430, length: 1, content: 豎, WYG: 竪}
+  - {type: variant, offset: 1430, length: 1, content: 豎, krp: 竪}
+  - {type: punctuation, offset: 1435, content: ，, id: KR3j0009_tls_001-bkkpn298}
+  - {type: 'tls:seg', offset: 1435, content: '', id: KR3j0009_tls_001-17a.7}
+  - {type: variant, offset: 1439, length: 0, content: '', SBCK: 以}
+  - {type: variant, offset: 1439, length: 0, content: '', WYG: 以}
+  - {type: variant, offset: 1439, length: 0, content: '', krp: 以}
+  - {type: variant, offset: 1440, length: 1, content: 者, SBCK: ''}
+  - {type: variant, offset: 1440, length: 1, content: 者, WYG: ''}
+  - {type: variant, offset: 1440, length: 1, content: 者, krp: ''}
+  - {type: punctuation, offset: 1441, content: ，, id: KR3j0009_tls_001-bkkpn299}
+  - {type: variant, offset: 1442, length: 0, content: '', SBCK: 也之至也恣從}
+  - {type: variant, offset: 1442, length: 0, content: '', WYG: 也恣從也之至}
+  - {type: variant, offset: 1442, length: 0, content: '', krp: 也之至也恣從}
+  - {type: punctuation, offset: 1443, content: 。, id: KR3j0009_tls_001-bkkpn300}
+  - {type: 'tls:seg', offset: 1443, content: '', id: KR3j0009_tls_001-17a.8}
+  - {type: punctuation, offset: 1449, content: ，, id: KR3j0009_tls_001-bkkpn301}
+  - {type: 'tls:seg', offset: 1449, content: '', id: KR3j0009_tls_001-17a.9}
+  - {type: variant, offset: 1449, length: 0, content: '', SBCK: 貴人謂公卿大夫也人主謂王者諸侯也}
+  - {type: variant, offset: 1449, length: 0, content: '', WYG: 人主謂王者諸侯也貴人謂公卿大夫也}
+  - {type: variant, offset: 1449, length: 0, content: '', krp: 貴人謂公卿大夫也人主謂王者諸侯也}
+  - {type: punctuation, offset: 1453, content: ，, id: KR3j0009_tls_001-bkkpn302}
+  - {type: 'tls:seg', offset: 1453, content: '', id: KR3j0009_tls_001-17a.10}
+  - {type: variant, offset: 1458, length: 1, content: 久, SBCK: 乆}
+  - {type: variant, offset: 1458, length: 1, content: 久, WYG: 乆}
+  - {type: variant, offset: 1458, length: 1, content: 久, krp: 乆}
+  - {type: punctuation, offset: 1460, content: ，, id: KR3j0009_tls_001-bkkpn303}
+  - {type: 'tls:seg', offset: 1460, content: '', id: KR3j0009_tls_001-17a.11}
+  - {type: variant, offset: 1460, length: 0, content: '', SBCK: 也視活}
+  - {type: variant, offset: 1460, length: 0, content: '', WYG: 視活也}
+  - {type: variant, offset: 1460, length: 0, content: '', krp: 也視活}
+  - {type: punctuation, offset: 1465, content: ，, id: KR3j0009_tls_001-bkkpn304}
+  - {type: 'tls:seg', offset: 1465, content: '', id: KR3j0009_tls_001-17a.12}
+  - {type: punctuation, offset: 1469, content: ？, id: KR3j0009_tls_001-bkkpn305}
+  - {type: xml-element, offset: 1469, content: '', id: KR3j0009_tls_001-bkkxmlele76}
+  - {type: xml-element, offset: 1469, content: '', id: KR3j0009_tls_001-bkkxmlele77}
+  - {type: 'tls:seg', offset: 1469, content: '', id: KR3j0009_tls_001-17a.13}
+  - {type: variant, offset: 1469, length: 0, content: '', SBCK: 侈縱欲暴虐反戾王者貴人所行滛若烏獲多力倒引牛尾尾絶不能行故曰欲之何益天常不順生道日所施行無不倒逆其生雖欲長生也}
+  - {type: variant, offset: 1469, length: 0, content: '', WYG: 王者貴人所行淫侈縱欲暴虐反戾天常不順生道日所施行無不倒逆其生雖欲長生若烏獲多力倒引牛尾尾絶不能行故曰欲之何益也}
+  - {type: variant, offset: 1469, length: 0, content: '', krp: 侈縱欲暴虐反戾王者貴人所行滛若烏獲多力倒引牛尾尾絶不能行故曰欲之何益天常不順生道日所施行無不倒逆其生雖欲長生也}
+  - {type: variant, offset: 1471, length: 1, content: 之, SBCK: ''}
+  - {type: variant, offset: 1471, length: 1, content: 之, WYG: ''}
+  - {type: variant, offset: 1471, length: 1, content: 之, krp: ''}
+  - {type: punctuation, offset: 1474, content: ，, id: KR3j0009_tls_001-bkkpn306}
+  - {type: 'tls:seg', offset: 1474, content: '', id: KR3j0009_tls_001-17a.14}
+  - {type: punctuation, offset: 1477, content: ；, id: KR3j0009_tls_001-bkkpn307}
+  - {type: 'tls:seg', offset: 1477, content: '', id: KR3j0009_tls_001-17a.15}
+  - {type: page-break, offset: 1481, content: '', id: KR3j0009_WYG_001-10a, image: WYG0848/WYG0848-0283a.png}
+  - {type: punctuation, offset: 1482, content: ，, id: KR3j0009_tls_001-bkkpn308}
+  - {type: 'tls:seg', offset: 1482, content: '', id: KR3j0009_tls_001-17a.16}
+  - {type: punctuation, offset: 1484, content: ；, id: KR3j0009_tls_001-bkkpn309}
+  - {type: 'tls:seg', offset: 1484, content: '', id: KR3j0009_tls_001-17a.17}
+  - {type: variant, offset: 1484, length: 0, content: '', SBCK: 欲也欲情}
+  - {type: variant, offset: 1484, length: 0, content: '', WYG: 欲情欲也}
+  - {type: variant, offset: 1484, length: 0, content: '', krp: 欲也欲情}
+  - {type: page-break, offset: 1487, content: '', id: KR3j0009_SBCK_001-8b}
+  - {type: punctuation, offset: 1491, content: 。, id: KR3j0009_tls_001-bkkpn310}
+  - {type: xml-element, offset: 1491, content: '', id: KR3j0009_tls_001-bkkxmlele78}
+  - {type: xml-element, offset: 1491, content: '', id: KR3j0009_tls_001-bkkxmlele79}
+  - {type: 'tls:seg', offset: 1491, content: '', id: KR3j0009_tls_001-18a.1}
+  - {type: 'tls:seg', offset: 1491, content: '', id: KR3j0009_tls_001-18a.2}
+  - {type: variant, offset: 1491, length: 0, content: '', SBCK: 節也適猶}
+  - {type: variant, offset: 1491, length: 0, content: '', WYG: 適猶節也}
+  - {type: variant, offset: 1491, length: 0, content: '', krp: 節也適猶}
+  - {type: variant, offset: 1495, length: 1, content: 陰, SBCK: 隂}
+  - {type: variant, offset: 1495, length: 1, content: 陰, krp: 隂}
+  - {type: punctuation, offset: 1496, content: ，, id: KR3j0009_tls_001-bkkpn311}
+  - {type: 'tls:seg', offset: 1496, content: '', id: KR3j0009_tls_001-18a.3}
+  - {type: variant, offset: 1497, length: 1, content: 高, WYG: 髙}
+  - {type: punctuation, offset: 1501, content: ，, id: KR3j0009_tls_001-bkkpn312}
+  - {type: 'tls:seg', offset: 1501, content: '', id: KR3j0009_tls_001-18a.4}
+  - {type: variant, offset: 1502, length: 1, content: 陰, SBCK: 隂}
+  - {type: variant, offset: 1502, length: 1, content: 陰, krp: 隂}
+  - {type: variant, offset: 1504, length: 1, content: 蹶, SBCK: 蹷疾也蹷逆寒}
+  - {type: variant, offset: 1504, length: 1, content: 蹶, WYG: 蹷蹷逆寒疾也}
+  - {type: variant, offset: 1504, length: 1, content: 蹶, krp: 蹷疾也蹷逆寒}
+  - {type: punctuation, offset: 1505, content: ，, id: KR3j0009_tls_001-bkkpn313}
+  - {type: 'tls:seg', offset: 1505, content: '', id: KR3j0009_tls_001-18a.5}
+  - {type: punctuation, offset: 1509, content: ，, id: KR3j0009_tls_001-bkkpn314}
+  - {type: 'tls:seg', offset: 1509, content: '', id: KR3j0009_tls_001-18a.6}
+  - {type: variant, offset: 1509, length: 0, content: '', SBCK: 能行也痿躄不}
+  - {type: variant, offset: 1509, length: 0, content: '', WYG: 痿躄不能行也}
+  - {type: variant, offset: 1509, length: 0, content: '', krp: 能行也痿躄不}
+  - {type: variant, offset: 1510, length: 1, content: 陰, SBCK: 隂}
+  - {type: variant, offset: 1510, length: 1, content: 陰, krp: 隂}
+  - {type: variant, offset: 1516, length: 0, content: '', WYG: 也患害}
+  - {type: punctuation, offset: 1517, content: 。, id: KR3j0009_tls_001-bkkpn315}
+  - {type: xml-element, offset: 1517, content: '', id: KR3j0009_tls_001-bkkxmlele80}
+  - {type: xml-element, offset: 1517, content: '', id: KR3j0009_tls_001-bkkxmlele81}
+  - {type: 'tls:seg', offset: 1517, content: '', id: KR3j0009_tls_001-18a.7}
+  - {type: variant, offset: 1517, length: 0, content: '', SBCK: 也患害}
+  - {type: variant, offset: 1517, length: 0, content: '', krp: 也患害}
+  - {type: punctuation, offset: 1525, content: ，, id: KR3j0009_tls_001-bkkpn316}
+  - {type: 'tls:seg', offset: 1525, content: '', id: KR3j0009_tls_001-18a.8}
+  - {type: variant, offset: 1525, length: 0, content: '', SBCK: 疾也爲蹷}
+  - {type: variant, offset: 1525, length: 0, content: '', WYG: 為蹷疾也}
+  - {type: variant, offset: 1525, length: 0, content: '', krp: 疾也爲蹷}
+  - {type: variant, offset: 1526, length: 1, content: 為, SBCK: 爲}
+  - {type: variant, offset: 1526, length: 1, content: 為, krp: 爲}
+  - {type: variant, offset: 1527, length: 1, content: 高, SBCK: 髙}
+  - {type: variant, offset: 1527, length: 1, content: 高, WYG: 髙}
+  - {type: variant, offset: 1527, length: 1, content: 高, krp: 髙}
+  - {type: punctuation, offset: 1529, content: ，, id: KR3j0009_tls_001-bkkpn317}
+  - {type: 'tls:seg', offset: 1529, content: '', id: KR3j0009_tls_001-18a.9}
+  - {type: variant, offset: 1529, length: 0, content: '', SBCK: 疾也爲痿}
+  - {type: variant, offset: 1529, length: 0, content: '', WYG: 為痿疾也}
+  - {type: variant, offset: 1529, length: 0, content: '', krp: 疾也爲痿}
+  - {type: variant, offset: 1531, length: 2, content: 眾珍, SBCK: 衆珎胃也爲傷}
+  - {type: variant, offset: 1531, length: 1, content: 眾, WYG: 衆}
+  - {type: variant, offset: 1531, length: 2, content: 眾珍, krp: 衆珎胃也爲傷}
+  - {type: substitution, offset: 1531, original: 眾, replacement: 衆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3370}}
+  - {type: punctuation, offset: 1533, content: ，, id: KR3j0009_tls_001-bkkpn318}
+  - {type: 'tls:seg', offset: 1533, content: '', id: KR3j0009_tls_001-18a.10}
+  - {type: variant, offset: 1533, length: 0, content: '', WYG: 為傷胃也}
+  - {type: punctuation, offset: 1537, content: 。, id: KR3j0009_tls_001-bkkpn319}
+  - {type: 'tls:seg', offset: 1537, content: '', id: KR3j0009_tls_001-18a.11}
+  - {type: variant, offset: 1537, length: 0, content: '', SBCK: 亶厚也燀讀曰亶}
+  - {type: variant, offset: 1537, length: 0, content: '', krp: 亶厚也燀讀曰亶}
+  - {type: variant, offset: 1538, length: 0, content: '', WYG: 讀曰亶亶厚也燀}
+  - {type: variant, offset: 1541, length: 1, content: 塞, SBCK: 寒閉結也}
+  - {type: variant, offset: 1541, length: 1, content: 塞, WYG: 寒}
+  - {type: variant, offset: 1541, length: 1, content: 塞, krp: 寒閉結也}
+  - {type: punctuation, offset: 1542, content: ，, id: KR3j0009_tls_001-bkkpn320}
+  - {type: 'tls:seg', offset: 1542, content: '', id: KR3j0009_tls_001-18a.12}
+  - {type: variant, offset: 1543, length: 1, content: 塞, SBCK: 寒脈理理寒}
+  - {type: variant, offset: 1543, length: 1, content: 塞, WYG: 寒脈理閉結也理寒}
+  - {type: variant, offset: 1543, length: 1, content: 塞, krp: 寒脈理理寒}
+  - {type: variant, offset: 1547, length: 1, content: 達, SBCK: 逹也逹通}
+  - {type: variant, offset: 1547, length: 1, content: 達, krp: 逹也逹通}
+  - {type: punctuation, offset: 1548, content: ；, id: KR3j0009_tls_001-bkkpn321}
+  - {type: 'tls:seg', offset: 1548, content: '', id: KR3j0009_tls_001-18a.13}
+  - {type: variant, offset: 1548, length: 0, content: '', WYG: 達通也}
+  - {type: variant, offset: 1549, length: 1, content: 眾, SBCK: 衆}
+  - {type: variant, offset: 1549, length: 1, content: 眾, WYG: 衆}
+  - {type: variant, offset: 1549, length: 1, content: 眾, krp: 衆}
+  - {type: substitution, offset: 1549, original: 眾, replacement: 衆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3370}}
+  - {type: variant, offset: 1550, length: 1, content: 珍, SBCK: 珎}
+  - {type: variant, offset: 1550, length: 1, content: 珍, krp: 珎}
+  - {type: punctuation, offset: 1554, content: ，, id: KR3j0009_tls_001-bkkpn322}
+  - {type: 'tls:seg', offset: 1554, content: '', id: KR3j0009_tls_001-18a.14}
+  - {type: variant, offset: 1554, length: 0, content: '', SBCK: 也充滿}
+  - {type: variant, offset: 1554, length: 0, content: '', WYG: 充滿也}
+  - {type: variant, offset: 1554, length: 0, content: '', krp: 也充滿}
+  - {type: punctuation, offset: 1560, content: ；, id: KR3j0009_tls_001-bkkpn323}
+  - {type: 'tls:seg', offset: 1560, content: '', id: KR3j0009_tls_001-18a.15}
+  - {type: variant, offset: 1560, length: 0, content: '', SBCK: 肥肉厚酒爛膓之食此之謂也鞔讀曰懣不勝食氣爲懣病也}
+  - {type: variant, offset: 1560, length: 0, content: '', WYG: 鞔讀曰懣不勝食氣為懣病也肥肉厚酒爛膓之食此之謂也}
+  - {type: variant, offset: 1560, length: 0, content: '', krp: 肥肉厚酒爛膓之食此之謂也鞔讀曰懣不勝食氣爲懣病也}
+  - {type: variant, offset: 1566, length: 1, content: 達, SBCK: 逹閉也不逹壅}
+  - {type: variant, offset: 1566, length: 1, content: 達, krp: 逹閉也不逹壅}
+  - {type: punctuation, offset: 1567, content: ，, id: KR3j0009_tls_001-bkkpn324}
+  - {type: 'tls:seg', offset: 1567, content: '', id: KR3j0009_tls_001-18a.16}
+  - {type: variant, offset: 1567, length: 0, content: '', WYG: 不達壅閉也}
+  - {type: punctuation, offset: 1574, content: ？, id: KR3j0009_tls_001-bkkpn325}
+  - {type: xml-element, offset: 1574, content: '', id: KR3j0009_tls_001-bkkxmlele82}
+  - {type: xml-element, offset: 1574, content: '', id: KR3j0009_tls_001-bkkxmlele83}
+  - {type: 'tls:seg', offset: 1574, content: '', id: KR3j0009_tls_001-18a.17}
+  - {type: variant, offset: 1574, length: 0, content: '', SBCK: 得也言不}
+  - {type: variant, offset: 1574, length: 0, content: '', WYG: 言不得也}
+  - {type: variant, offset: 1574, length: 0, content: '', krp: 得也言不}
+  - {type: variant, offset: 1579, length: 1, content: 為, SBCK: 爲}
+  - {type: variant, offset: 1579, length: 1, content: 為, krp: 爲}
+  - {type: punctuation, offset: 1585, content: ，, id: KR3j0009_tls_001-bkkpn326}
+  - {type: 'tls:seg', offset: 1585, content: '', id: KR3j0009_tls_001-18a.18}
+  - {type: variant, offset: 1592, length: 1, content: 已, SBCK: 巳}
+  - {type: variant, offset: 1592, length: 1, content: 已, krp: 巳}
+  - {type: punctuation, offset: 1594, content: ，, id: KR3j0009_tls_001-bkkpn327}
+  - {type: 'tls:seg', offset: 1594, content: '', id: KR3j0009_tls_001-18a.19}
+  - {type: variant, offset: 1594, length: 0, content: '', SBCK: 曰囿詩云王在靈囿畜禽獸所大曰苑小可以遊觀娱志故曰足以勞形而巳樹果曰園詩曰園有樹桃有水曰池}
+  - {type: variant, offset: 1594, length: 0, content: '', WYG: 畜禽獸所大曰苑小曰囿詩云王在靈囿樹果曰園詩曰園有樹桃有水曰池可以遊觀娱志故曰足以勞形而已}
+  - {type: page-break, offset: 1594, content: '', id: KR3j0009_WYG_001-10b, image: WYG0848/WYG0848-0283b.png}
+  - {type: variant, offset: 1594, length: 0, content: '', krp: 曰囿詩云王在靈囿畜禽獸所大曰苑小可以遊觀娱志故曰足以勞形而巳樹果曰園詩曰園有樹桃有水曰池}
+  - {type: variant, offset: 1595, length: 1, content: 為, SBCK: 爲}
+  - {type: variant, offset: 1595, length: 1, content: 為, krp: 爲}
+  - {type: variant, offset: 1596, length: 1, content: 宮, SBCK: 宫}
+  - {type: variant, offset: 1596, length: 1, content: 宮, krp: 宫}
+  - {type: punctuation, offset: 1601, content: ，, id: KR3j0009_tls_001-bkkpn328}
+  - {type: 'tls:seg', offset: 1601, content: '', id: KR3j0009_tls_001-18a.20}
+  - {type: variant, offset: 1604, length: 0, content: '', SBCK: 備一作}
+  - {type: variant, offset: 1604, length: 0, content: '', WYG: 一作備}
+  - {type: variant, offset: 1604, length: 0, content: '', krp: 備一作}
+  - {type: variant, offset: 1607, length: 1, content: 已, SBCK: 巳}
+  - {type: variant, offset: 1607, length: 1, content: 已, krp: 巳}
+  - {type: punctuation, offset: 1609, content: ；, id: KR3j0009_tls_001-bkkpn329}
+  - {type: 'tls:seg', offset: 1609, content: '', id: KR3j0009_tls_001-18a.21}
+  - {type: variant, offset: 1609, length: 0, content: '', SBCK: 宫謂之室室謂之宫築宫廟也室􅃦也爾雅曰炎濕謂雨露故曰足以備之而巳土方而高曰臺有屋曰榭燥謂陽}
+  - {type: page-break, offset: 1609, content: '', id: KR3j0009_SBCK_001-9a}
+  - {type: variant, offset: 1609, length: 0, content: '', WYG: 宮廟也室寢也爾雅曰宮謂之室室謂之宫築土方而高曰臺有屋曰榭燥謂陽炎濕謂雨露故曰足以備之而已}
+  - {type: variant, offset: 1609, length: 0, content: '', krp: 宫謂之室室謂之宫築宫廟也室寢也爾雅曰炎濕謂雨露故曰足以備之而巳土方而高曰臺有屋曰榭燥謂陽}
+  - {type: variant, offset: 1610, length: 1, content: 為, SBCK: 爲}
+  - {type: variant, offset: 1610, length: 1, content: 為, krp: 爲}
+  - {type: punctuation, offset: 1616, content: ，, id: KR3j0009_tls_001-bkkpn330}
+  - {type: 'tls:seg', offset: 1616, content: '', id: KR3j0009_tls_001-18a.22}
+  - {type: substitution, offset: 1620, original: 煖, replacement: 暖, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1352}}
+  - {type: variant, offset: 1623, length: 1, content: 已, SBCK: 巳}
+  - {type: variant, offset: 1623, length: 1, content: 已, krp: 巳}
+  - {type: punctuation, offset: 1625, content: ，, id: KR3j0009_tls_001-bkkpn331}
+  - {type: 'tls:seg', offset: 1625, content: '', id: KR3j0009_tls_001-18a.23}
+  - {type: variant, offset: 1625, length: 0, content: '', SBCK: 也逸安}
+  - {type: variant, offset: 1625, length: 0, content: '', WYG: 逸安也}
+  - {type: variant, offset: 1625, length: 0, content: '', krp: 也逸安}
+  - {type: variant, offset: 1626, length: 1, content: 為, SBCK: 爲}
+  - {type: variant, offset: 1626, length: 1, content: 為, krp: 爲}
+  - {type: punctuation, offset: 1632, content: ，, id: KR3j0009_tls_001-bkkpn332}
+  - {type: 'tls:seg', offset: 1632, content: '', id: KR3j0009_tls_001-18a.24}
+  - {type: variant, offset: 1637, length: 1, content: 虛, SBCK: 虚}
+  - {type: variant, offset: 1637, length: 1, content: 虛, WYG: 虚}
+  - {type: variant, offset: 1637, length: 1, content: 虛, krp: 虚}
+  - {type: variant, offset: 1639, length: 1, content: 已, SBCK: 巳}
+  - {type: variant, offset: 1639, length: 1, content: 已, krp: 巳}
+  - {type: punctuation, offset: 1641, content: ，, id: KR3j0009_tls_001-bkkpn333}
+  - {type: 'tls:seg', offset: 1641, content: '', id: KR3j0009_tls_001-18a.25}
+  - {type: variant, offset: 1641, length: 0, content: '', SBCK: 人掌王之六飲水漿醴凉鑿酏也酏讀如詩虵虵不言之虵周禮採黍相醴不以麯也濁而甜耳又酒正二曰醴齊醴者以蘖與}
+  - {type: variant, offset: 1641, length: 0, content: '', WYG: 酏讀如詩虵虵不言之虵周禮漿人掌王之六飲水漿醴涼醫酏也又酒正二曰醴齊醴者以蘖與黍相醴不以麯也濁而甜耳}
+  - {type: variant, offset: 1641, length: 0, content: '', krp: 人掌王之六飲水漿醴凉鑿酏也酏讀如詩虵虵不言之虵周禮採黍相醴不以麯也濁而甜耳又酒正二曰醴齊醴者以蘖與}
+  - {type: variant, offset: 1642, length: 1, content: 為, SBCK: 爲}
+  - {type: variant, offset: 1642, length: 1, content: 為, krp: 爲}
+  - {type: punctuation, offset: 1648, content: ，, id: KR3j0009_tls_001-bkkpn334}
+  - {type: 'tls:seg', offset: 1648, content: '', id: KR3j0009_tls_001-18a.26}
+  - {type: variant, offset: 1655, length: 1, content: 已, SBCK: 巳}
+  - {type: variant, offset: 1655, length: 1, content: 已, krp: 巳}
+  - {type: punctuation, offset: 1657, content: 。, id: KR3j0009_tls_001-bkkpn335}
+  - {type: xml-element, offset: 1657, content: '', id: KR3j0009_tls_001-bkkxmlele84}
+  - {type: xml-element, offset: 1657, content: '', id: KR3j0009_tls_001-bkkxmlele85}
+  - {type: 'tls:seg', offset: 1657, content: '', id: KR3j0009_tls_001-18a.27}
+  - {type: variant, offset: 1657, length: 1, content: 此, SBCK: 也色青黄赤白黒也聲五音宫商角徴羽}
+  - {type: variant, offset: 1657, length: 1, content: 此, WYG: 聲五音宮商角徴羽也色青黄赤白黒也}
+  - {type: variant, offset: 1657, length: 1, content: 此, krp: 也色青黄赤白黒也聲五音宫商角徴羽}
+  - {type: punctuation, offset: 1660, content: ，, id: KR3j0009_tls_001-bkkpn336}
+  - {type: 'tls:seg', offset: 1660, content: '', id: KR3j0009_tls_001-18a.28}
+  - {type: punctuation, offset: 1668, content: ，, id: KR3j0009_tls_001-bkkpn337}
+  - {type: 'tls:seg', offset: 1668, content: '', id: KR3j0009_tls_001-18a.29}
+  - {type: punctuation, offset: 1675, content: ，, id: KR3j0009_tls_001-bkkpn338}
+  - {type: 'tls:seg', offset: 1675, content: '', id: KR3j0009_tls_001-18a.30}
+  - {type: punctuation, offset: 1679, content: 。, id: KR3j0009_tls_001-bkkpn339}
+  - {type: xml-element, offset: 1679, content: '', id: KR3j0009_tls_001-bkkxmlele86}
+  - {type: xml-element, offset: 1679, content: '', id: KR3j0009_tls_001-bkkxmlele87}
+  - {type: 'tls:seg', offset: 1679, content: '', id: KR3j0009_tls_001-19a.1}
+  - {type: 'tls:seg', offset: 1679, content: '', id: KR3j0009_tls_001-19a.2}
+  - {type: punctuation, offset: 1679, content: 《, id: KR3j0009_tls_001-bkkpn340}
+  - {type: variant, offset: 1679, length: 0, content: '', SBCK: 也和適節猶和不過制也其情性而巳}
+  - {type: variant, offset: 1679, length: 0, content: '', WYG: 節猶和也和適其情性而已不過制也}
+  - {type: page-break, offset: 1679, content: '', id: KR3j0009_WYG_001-11a, image: WYG0848/WYG0848-0283c.png}
+  - {type: variant, offset: 1679, length: 0, content: '', krp: 也和適節猶和不過制也其情性而巳}
+  - {type: punctuation, offset: 1681, content: 》, id: KR3j0009_tls_001-bkkpn341}
+  - {type: 'tls:seg', offset: 1681, content: '', id: KR3j0009_tls_001-20a.1}
+  - {type: xml-element, offset: 1681, content: '', id: KR3j0009_tls_001-bkkxmlele88}
+  - {type: xml-element, offset: 1681, content: '', id: KR3j0009_tls_001-bkkxmlele89}
+  - {type: 'tls:seg', offset: 1681, content: '', id: KR3j0009_tls_001-20a.2}
+  - {type: punctuation, offset: 1683, content: ：, id: KR3j0009_tls_001-bkkpn342}
+  - {type: 'tls:seg', offset: 1683, content: '', id: KR3j0009_tls_001-20a.3}
+  - {type: punctuation, offset: 1692, content: ，, id: KR3j0009_tls_001-bkkpn343}
+  - {type: 'tls:seg', offset: 1692, content: '', id: KR3j0009_tls_001-20a.4}
+  - {type: punctuation, offset: 1695, content: ，, id: KR3j0009_tls_001-bkkpn344}
+  - {type: 'tls:seg', offset: 1695, content: '', id: KR3j0009_tls_001-20a.5}
+  - {type: variant, offset: 1695, length: 0, content: '', SBCK: 也公正}
+  - {type: variant, offset: 1695, length: 0, content: '', krp: 也公正}
+  - {type: variant, offset: 1696, length: 0, content: '', WYG: 正也公}
+  - {type: punctuation, offset: 1701, content: 。, id: KR3j0009_tls_001-bkkpn345}
+  - {type: 'tls:seg', offset: 1701, content: '', id: KR3j0009_tls_001-20a.6}
+  - {type: variant, offset: 1701, length: 0, content: '', SBCK: 也平和}
+  - {type: variant, offset: 1701, length: 0, content: '', krp: 也平和}
+  - {type: variant, offset: 1702, length: 0, content: '', WYG: 和也平}
+  - {type: punctuation, offset: 1705, content: 。, id: KR3j0009_tls_001-bkkpn346}
+  - {type: 'tls:seg', offset: 1705, content: '', id: KR3j0009_tls_001-20a.7}
+  - {type: variant, offset: 1705, length: 0, content: '', SBCK: 出也得猶}
+  - {type: variant, offset: 1705, length: 0, content: '', WYG: 得猶出也}
+  - {type: variant, offset: 1705, length: 0, content: '', krp: 出也得猶}
+  - {type: punctuation, offset: 1711, content: ，, id: KR3j0009_tls_001-bkkpn347}
+  - {type: 'tls:seg', offset: 1711, content: '', id: KR3j0009_tls_001-20a.8}
+  - {type: variant, offset: 1711, length: 0, content: '', SBCK: 記也上志古}
+  - {type: variant, offset: 1711, length: 0, content: '', WYG: 上志古記也}
+  - {type: variant, offset: 1711, length: 0, content: '', krp: 記也上志古}
+  - {type: page-break, offset: 1712, content: '', id: KR3j0009_SBCK_001-9b}
+  - {type: variant, offset: 1716, length: 1, content: 眾, SBCK: 衆}
+  - {type: variant, offset: 1716, length: 1, content: 眾, WYG: 衆}
+  - {type: variant, offset: 1716, length: 1, content: 眾, krp: 衆}
+  - {type: substitution, offset: 1716, original: 眾, replacement: 衆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3370}}
+  - {type: punctuation, offset: 1718, content: ，, id: KR3j0009_tls_001-bkkpn348}
+  - {type: 'tls:seg', offset: 1718, content: '', id: KR3j0009_tls_001-20a.9}
+  - {type: variant, offset: 1721, length: 1, content: 必, SBCK: ''}
+  - {type: variant, offset: 1721, length: 1, content: 必, WYG: ''}
+  - {type: variant, offset: 1721, length: 1, content: 必, krp: ''}
+  - {type: punctuation, offset: 1724, content: ，, id: KR3j0009_tls_001-bkkpn349}
+  - {type: 'tls:seg', offset: 1724, content: '', id: KR3j0009_tls_001-20a.10}
+  - {type: punctuation, offset: 1730, content: 。, id: KR3j0009_tls_001-bkkpn350}
+  - {type: xml-element, offset: 1730, content: '', id: KR3j0009_tls_001-bkkxmlele90}
+  - {type: xml-element, offset: 1730, content: '', id: KR3j0009_tls_001-bkkxmlele91}
+  - {type: 'tls:seg', offset: 1730, content: '', id: KR3j0009_tls_001-20a.11}
+  - {type: variant, offset: 1730, length: 0, content: '', SBCK: 正也偏私不}
+  - {type: variant, offset: 1730, length: 0, content: '', WYG: 偏私不正也}
+  - {type: variant, offset: 1730, length: 0, content: '', krp: 正也偏私不}
+  - {type: punctuation, offset: 1735, content: ，, id: KR3j0009_tls_001-bkkpn351}
+  - {type: 'tls:seg', offset: 1735, content: '', id: KR3j0009_tls_001-20a.12}
+  - {type: punctuation, offset: 1738, content: 。, id: KR3j0009_tls_001-bkkpn352}
+  - {type: 'tls:seg', offset: 1738, content: '', id: KR3j0009_tls_001-20a.13}
+  - {type: variant, offset: 1738, length: 0, content: '', SBCK: 也生性}
+  - {type: variant, offset: 1738, length: 0, content: '', WYG: 生性也}
+  - {type: variant, offset: 1738, length: 0, content: '', krp: 也生性}
+  - {type: punctuation, offset: 1739, content: 《, id: KR3j0009_tls_001-bkkpn353}
+  - {type: punctuation, offset: 1741, content: 》, id: KR3j0009_tls_001-bkkpn354}
+  - {type: punctuation, offset: 1742, content: ：, id: KR3j0009_tls_001-bkkpn355}
+  - {type: 'tls:seg', offset: 1742, content: '', id: KR3j0009_tls_001-20a.14}
+  - {type: punctuation, offset: 1742, content: 「, id: KR3j0009_tls_001-bkkpn356}
+  - {type: punctuation, offset: 1746, content: ，, id: KR3j0009_tls_001-bkkpn357}
+  - {type: 'tls:seg', offset: 1746, content: '', id: KR3j0009_tls_001-20a.15}
+  - {type: punctuation, offset: 1750, content: ，, id: KR3j0009_tls_001-bkkpn358}
+  - {type: 'tls:seg', offset: 1750, content: '', id: KR3j0009_tls_001-20a.16}
+  - {type: variant, offset: 1750, length: 0, content: '', SBCK: 云魯道有蕩蕩蕩平易也詩}
+  - {type: variant, offset: 1750, length: 0, content: '', WYG: 蕩蕩平易也詩云魯道有蕩}
+  - {type: variant, offset: 1750, length: 0, content: '', krp: 云魯道有蕩蕩蕩平易也詩}
+  - {type: punctuation, offset: 1754, content: ，, id: KR3j0009_tls_001-bkkpn359}
+  - {type: 'tls:seg', offset: 1754, content: '', id: KR3j0009_tls_001-20a.17}
+  - {type: punctuation, offset: 1758, content: ，, id: KR3j0009_tls_001-bkkpn360}
+  - {type: 'tls:seg', offset: 1758, content: '', id: KR3j0009_tls_001-20a.18}
+  - {type: variant, offset: 1758, length: 0, content: '', SBCK: 也義法}
+  - {type: variant, offset: 1758, length: 0, content: '', WYG: 義法也}
+  - {type: variant, offset: 1758, length: 0, content: '', krp: 也義法}
+  - {type: punctuation, offset: 1762, content: ，, id: KR3j0009_tls_001-bkkpn361}
+  - {type: 'tls:seg', offset: 1762, content: '', id: KR3j0009_tls_001-20a.19}
+  - {type: punctuation, offset: 1766, content: ，, id: KR3j0009_tls_001-bkkpn362}
+  - {type: 'tls:seg', offset: 1766, content: '', id: KR3j0009_tls_001-20a.20}
+  - {type: variant, offset: 1766, length: 0, content: '', SBCK: 公平於曲惠也或有也好私好鬻}
+  - {type: variant, offset: 1766, length: 0, content: '', WYG: 或有也好私好鬻公平於曲惠也}
+  - {type: variant, offset: 1766, length: 0, content: '', krp: 公平於曲惠也或有也好私好鬻}
+  - {type: punctuation, offset: 1770, content: ，, id: KR3j0009_tls_001-bkkpn363}
+  - {type: 'tls:seg', offset: 1770, content: '', id: KR3j0009_tls_001-20a.21}
+  - {type: punctuation, offset: 1774, content: 」, id: KR3j0009_tls_001-bkkpn364}
+  - {type: punctuation, offset: 1774, content: 。, id: KR3j0009_tls_001-bkkpn365}
+  - {type: xml-element, offset: 1774, content: '', id: KR3j0009_tls_001-bkkxmlele92}
+  - {type: xml-element, offset: 1774, content: '', id: KR3j0009_tls_001-bkkxmlele93}
+  - {type: 'tls:seg', offset: 1774, content: '', id: KR3j0009_tls_001-21a.1}
+  - {type: 'tls:seg', offset: 1774, content: '', id: KR3j0009_tls_001-21a.2}
+  - {type: variant, offset: 1774, length: 0, content: '', SBCK: 威也惡擅作}
+  - {type: variant, offset: 1774, length: 0, content: '', WYG: 惡擅作威也}
+  - {type: variant, offset: 1774, length: 0, content: '', krp: 威也惡擅作}
+  - {type: punctuation, offset: 1783, content: ，, id: KR3j0009_tls_001-bkkpn366}
+  - {type: 'tls:seg', offset: 1783, content: '', id: KR3j0009_tls_001-21a.3}
+  - {type: variant, offset: 1783, length: 0, content: '', WYG: 天下之天下也書曰皇天無親惟徳是輔故曰}
+  - {type: page-break, offset: 1787, content: '', id: KR3j0009_WYG_001-11b, image: WYG0848/WYG0848-0283d.png}
+  - {type: punctuation, offset: 1789, content: 。, id: KR3j0009_tls_001-bkkpn367}
+  - {type: 'tls:seg', offset: 1789, content: '', id: KR3j0009_tls_001-21a.4}
+  - {type: variant, offset: 1789, length: 1, content: 陰, SBCK: 曰書故曰天下之天下也皇天無親惟德是輔隂}
+  - {type: variant, offset: 1789, length: 1, content: 陰, krp: 曰書故曰天下之天下也皇天無親惟德是輔隂}
+  - {type: punctuation, offset: 1793, content: ，, id: KR3j0009_tls_001-bkkpn368}
+  - {type: 'tls:seg', offset: 1793, content: '', id: KR3j0009_tls_001-21a.5}
+  - {type: variant, offset: 1796, length: 1, content: 類, SBCK: 􅁼}
+  - {type: punctuation, offset: 1797, content: ，, id: KR3j0009_tls_001-bkkpn369}
+  - {type: 'tls:seg', offset: 1797, content: '', id: KR3j0009_tls_001-21a.6}
+  - {type: punctuation, offset: 1801, content: ，, id: KR3j0009_tls_001-bkkpn370}
+  - {type: 'tls:seg', offset: 1801, content: '', id: KR3j0009_tls_001-21a.7}
+  - {type: punctuation, offset: 1805, content: ，, id: KR3j0009_tls_001-bkkpn371}
+  - {type: 'tls:seg', offset: 1805, content: '', id: KR3j0009_tls_001-21a.8}
+  - {type: variant, offset: 1805, length: 0, content: '', SBCK: 異也私猶}
+  - {type: variant, offset: 1805, length: 0, content: '', WYG: 私猶異也}
+  - {type: variant, offset: 1805, length: 0, content: '', krp: 異也私猶}
+  - {type: punctuation, offset: 1809, content: ，, id: KR3j0009_tls_001-bkkpn372}
+  - {type: 'tls:seg', offset: 1809, content: '', id: KR3j0009_tls_001-21a.9}
+  - {type: punctuation, offset: 1813, content: 。, id: KR3j0009_tls_001-bkkpn373}
+  - {type: 'tls:seg', offset: 1813, content: '', id: KR3j0009_tls_001-21a.10}
+  - {type: variant, offset: 1813, length: 0, content: '', SBCK: 私也阿亦}
+  - {type: variant, offset: 1813, length: 0, content: '', WYG: 阿亦私也}
+  - {type: variant, offset: 1813, length: 0, content: '', krp: 私也阿亦}
+  - {type: punctuation, offset: 1817, content: ，, id: KR3j0009_tls_001-bkkpn374}
+  - {type: 'tls:seg', offset: 1817, content: '', id: KR3j0009_tls_001-21a.11}
+  - {type: punctuation, offset: 1822, content: ，, id: KR3j0009_tls_001-bkkpn375}
+  - {type: 'tls:seg', offset: 1822, content: '', id: KR3j0009_tls_001-21a.12}
+  - {type: variant, offset: 1822, length: 0, content: '', SBCK: 魯詩云建尔元子俾侯于魯伯禽周公子也成王封之於}
+  - {type: variant, offset: 1822, length: 0, content: '', WYG: 伯禽周公子也成王封之於魯詩云建爾元子俾侯于魯}
+  - {type: variant, offset: 1822, length: 0, content: '', krp: 魯詩云建尔元子俾侯于魯伯禽周公子也成王封之於}
+  - {type: punctuation, offset: 1825, content: ：, id: KR3j0009_tls_001-bkkpn376}
+  - {type: 'tls:seg', offset: 1825, content: '', id: KR3j0009_tls_001-21a.13}
+  - {type: punctuation, offset: 1825, content: 「, id: KR3j0009_tls_001-bkkpn377}
+  - {type: punctuation, offset: 1830, content: 。, id: KR3j0009_tls_001-bkkpn378}
+  - {type: punctuation, offset: 1830, content: 」, id: KR3j0009_tls_001-bkkpn379}
+  - {type: xml-element, offset: 1830, content: '', id: KR3j0009_tls_001-bkkxmlele94}
+  - {type: xml-element, offset: 1830, content: '', id: KR3j0009_tls_001-bkkxmlele95}
+  - {type: 'tls:seg', offset: 1830, content: '', id: KR3j0009_tls_001-21a.14}
+  - {type: variant, offset: 1830, length: 1, content: 荊, SBCK: 勿自利也務在利民荆}
+  - {type: variant, offset: 1830, length: 1, content: 荊, WYG: 務在利民勿自利也荆}
+  - {type: variant, offset: 1830, length: 1, content: 荊, krp: 勿自利也務在利民荆}
+  - {type: variant, offset: 1834, length: 1, content: 弓, SBCK: 􅃓}
+  - {type: punctuation, offset: 1836, content: ，, id: KR3j0009_tls_001-bkkpn380}
+  - {type: 'tls:seg', offset: 1836, content: '', id: KR3j0009_tls_001-21a.15}
+  - {type: punctuation, offset: 1840, content: ，, id: KR3j0009_tls_001-bkkpn381}
+  - {type: 'tls:seg', offset: 1840, content: '', id: KR3j0009_tls_001-21a.16}
+  - {type: variant, offset: 1840, length: 0, content: '', SBCK: 也遺失}
+  - {type: variant, offset: 1840, length: 0, content: '', WYG: 遺失也}
+  - {type: variant, offset: 1840, length: 0, content: '', krp: 也遺失}
+  - {type: punctuation, offset: 1841, content: ：, id: KR3j0009_tls_001-bkkpn382}
+  - {type: 'tls:seg', offset: 1841, content: '', id: KR3j0009_tls_001-21a.17}
+  - {type: punctuation, offset: 1841, content: 「, id: KR3j0009_tls_001-bkkpn383}
+  - {type: variant, offset: 1841, length: 1, content: 荊, SBCK: 荆}
+  - {type: variant, offset: 1841, length: 1, content: 荊, WYG: 荆}
+  - {type: variant, offset: 1841, length: 1, content: 荊, krp: 荆}
+  - {type: punctuation, offset: 1845, content: ，, id: KR3j0009_tls_001-bkkpn384}
+  - {type: 'tls:seg', offset: 1845, content: '', id: KR3j0009_tls_001-21a.18}
+  - {type: variant, offset: 1845, length: 1, content: 荊, SBCK: 荆}
+  - {type: variant, offset: 1845, length: 1, content: 荊, WYG: 荆}
+  - {type: variant, offset: 1845, length: 1, content: 荊, krp: 荆}
+  - {type: punctuation, offset: 1849, content: ，, id: KR3j0009_tls_001-bkkpn385}
+  - {type: 'tls:seg', offset: 1849, content: '', id: KR3j0009_tls_001-21a.19}
+  - {type: punctuation, offset: 1853, content: ？, id: KR3j0009_tls_001-bkkpn386}
+  - {type: punctuation, offset: 1853, content: 」, id: KR3j0009_tls_001-bkkpn387}
+  - {type: 'tls:seg', offset: 1853, content: '', id: KR3j0009_tls_001-21a.20}
+  - {type: punctuation, offset: 1858, content: ：, id: KR3j0009_tls_001-bkkpn388}
+  - {type: 'tls:seg', offset: 1858, content: '', id: KR3j0009_tls_001-21a.21}
+  - {type: punctuation, offset: 1858, content: 「, id: KR3j0009_tls_001-bkkpn389}
+  - {type: punctuation, offset: 1860, content: 『, id: KR3j0009_tls_001-bkkpn390}
+  - {type: variant, offset: 1860, length: 1, content: 荊, SBCK: 荆}
+  - {type: page-break, offset: 1860, content: '', id: KR3j0009_SBCK_001-10a}
+  - {type: variant, offset: 1860, length: 1, content: 荊, WYG: 荆}
+  - {type: variant, offset: 1860, length: 1, content: 荊, krp: 荆}
+  - {type: punctuation, offset: 1861, content: 』, id: KR3j0009_tls_001-bkkpn391}
+  - {type: punctuation, offset: 1864, content: 。, id: KR3j0009_tls_001-bkkpn392}
+  - {type: punctuation, offset: 1864, content: 」, id: KR3j0009_tls_001-bkkpn393}
+  - {type: 'tls:seg', offset: 1864, content: '', id: KR3j0009_tls_001-21a.22}
+  - {type: variant, offset: 1864, length: 0, content: '', SBCK: 何必荆人也言人得之而巳}
+  - {type: variant, offset: 1864, length: 0, content: '', WYG: 言人得之而已何必荆人也}
+  - {type: variant, offset: 1864, length: 0, content: '', krp: 何必荆人也言人得之而巳}
+  - {type: variant, offset: 1865, length: 1, content: 聃, SBCK: 􅅨}
+  - {type: variant, offset: 1865, length: 1, content: 聃, WYG: 􅅨}
+  - {type: variant, offset: 1865, length: 1, content: 聃, krp: 𣆀}
+  - {type: punctuation, offset: 1869, content: ：, id: KR3j0009_tls_001-bkkpn394}
+  - {type: 'tls:seg', offset: 1869, content: '', id: KR3j0009_tls_001-21a.23}
+  - {type: punctuation, offset: 1869, content: 「, id: KR3j0009_tls_001-bkkpn395}
+  - {type: punctuation, offset: 1871, content: 『, id: KR3j0009_tls_001-bkkpn396}
+  - {type: punctuation, offset: 1872, content: 』, id: KR3j0009_tls_001-bkkpn397}
+  - {type: punctuation, offset: 1875, content: 。, id: KR3j0009_tls_001-bkkpn398}
+  - {type: punctuation, offset: 1875, content: 」, id: KR3j0009_tls_001-bkkpn399}
+  - {type: 'tls:seg', offset: 1875, content: '', id: KR3j0009_tls_001-21a.24}
+  - {type: variant, offset: 1877, length: 1, content: 聃, SBCK: 􅅨}
+  - {type: variant, offset: 1877, length: 1, content: 聃, WYG: 􅅨}
+  - {type: variant, offset: 1877, length: 1, content: 聃, krp: 𣆀}
+  - {type: punctuation, offset: 1882, content: 。, id: KR3j0009_tls_001-bkkpn400}
+  - {type: xml-element, offset: 1882, content: '', id: KR3j0009_tls_001-bkkxmlele96}
+  - {type: xml-element, offset: 1882, content: '', id: KR3j0009_tls_001-bkkxmlele97}
+  - {type: 'tls:seg', offset: 1882, content: '', id: KR3j0009_tls_001-21a.25}
+  - {type: variant, offset: 1882, length: 0, content: '', SBCK: 必人故曰至公無所私爲也公正也言天下得之而巳何}
+  - {type: variant, offset: 1882, length: 0, content: '', WYG: 公正也言天下得之而已何必人故曰至公無所私為也}
+  - {type: variant, offset: 1882, length: 0, content: '', krp: 必人故曰至公無所私爲也公正也言天下得之而巳何}
+  - {type: punctuation, offset: 1886, content: ，, id: KR3j0009_tls_001-bkkpn401}
+  - {type: 'tls:seg', offset: 1886, content: '', id: KR3j0009_tls_001-21a.26}
+  - {type: punctuation, offset: 1890, content: ，, id: KR3j0009_tls_001-bkkpn402}
+  - {type: 'tls:seg', offset: 1890, content: '', id: KR3j0009_tls_001-21a.27}
+  - {type: punctuation, offset: 1894, content: ，, id: KR3j0009_tls_001-bkkpn403}
+  - {type: 'tls:seg', offset: 1894, content: '', id: KR3j0009_tls_001-21a.28}
+  - {type: variant, offset: 1894, length: 0, content: '', SBCK: 以爲巳子成遂萬物不天大地大生育民人不有也以爲巳}
+  - {type: variant, offset: 1894, length: 0, content: '', WYG: 天大地大生育民人不以為已子成遂萬物不以為已有也}
+  - {type: variant, offset: 1894, length: 0, content: '', krp: 以爲巳子成遂萬物不天大地大生育民人不有也以爲巳}
+  - {type: punctuation, offset: 1900, content: 、, id: KR3j0009_tls_001-bkkpn404}
+  - {type: punctuation, offset: 1903, content: ，, id: KR3j0009_tls_001-bkkpn405}
+  - {type: 'tls:seg', offset: 1903, content: '', id: KR3j0009_tls_001-21a.29}
+  - {type: page-break, offset: 1906, content: '', id: KR3j0009_WYG_001-12a, image: WYG0848/WYG0848-0284a.png}
+  - {type: punctuation, offset: 1910, content: ，, id: KR3j0009_tls_001-bkkpn406}
+  - {type: 'tls:seg', offset: 1910, content: '', id: KR3j0009_tls_001-21a.30}
+  - {type: variant, offset: 1910, length: 0, content: '', SBCK: 從由役之劳擊壤於里陌自以爲當然故曰莫知其所從也萬物皆􅀩天地之澤而得其利若堯時父老無供也始}
+  - {type: variant, offset: 1910, length: 0, content: '', WYG: 由從也萬物皆蒙天地之澤而得其利若堯時父老無供役之勞擊壤於里陌自以為當然故曰莫知其所從始也}
+  - {type: variant, offset: 1910, length: 0, content: '', krp: 從由役之劳擊壤於里陌自以爲當然故曰莫知其所從也萬物皆蒙天地之澤而得其利若堯時父老無供也始}
+  - {type: punctuation, offset: 1913, content: 、, id: KR3j0009_tls_001-bkkpn407}
+  - {type: variant, offset: 1916, length: 1, content: 德, WYG: 徳也三皇五帝徳大能法天地民人被其澤而得其利亦不知其所從始也老子云聖人不仁以百姓為芻狗此之謂}
+  - {type: punctuation, offset: 1918, content: 。, id: KR3j0009_tls_001-bkkpn408}
+  - {type: xml-element, offset: 1918, content: '', id: KR3j0009_tls_001-bkkxmlele98}
+  - {type: xml-element, offset: 1918, content: '', id: KR3j0009_tls_001-bkkxmlele99}
+  - {type: 'tls:seg', offset: 1918, content: '', id: KR3j0009_tls_001-22a.1}
+  - {type: 'tls:seg', offset: 1918, content: '', id: KR3j0009_tls_001-22a.2}
+  - {type: variant, offset: 1918, length: 0, content: '', SBCK: 人被其澤而得其利亦不知三皇五帝德大能法天地民仁以百姓爲蒭狗此之謂也其所從始也老子云聖人不}
+  - {type: variant, offset: 1918, length: 0, content: '', krp: 人被其澤而得其利亦不知三皇五帝德大能法天地民仁以百姓爲蒭狗此之謂也其所從始也老子云聖人不}
+  - {type: punctuation, offset: 1922, content: ，, id: KR3j0009_tls_001-bkkpn409}
+  - {type: 'tls:seg', offset: 1922, content: '', id: KR3j0009_tls_001-22a.3}
+  - {type: variant, offset: 1924, length: 1, content: 往, SBCK: 徃}
+  - {type: variant, offset: 1924, length: 1, content: 往, krp: 徃}
+  - {type: punctuation, offset: 1927, content: ，, id: KR3j0009_tls_001-bkkpn410}
+  - {type: 'tls:seg', offset: 1927, content: '', id: KR3j0009_tls_001-22a.4}
+  - {type: punctuation, offset: 1928, content: ：, id: KR3j0009_tls_001-bkkpn411}
+  - {type: 'tls:seg', offset: 1928, content: '', id: KR3j0009_tls_001-22a.5}
+  - {type: punctuation, offset: 1928, content: 「, id: KR3j0009_tls_001-bkkpn412}
+  - {type: punctuation, offset: 1933, content: ，, id: KR3j0009_tls_001-bkkpn413}
+  - {type: 'tls:seg', offset: 1933, content: '', id: KR3j0009_tls_001-22a.6}
+  - {type: variant, offset: 1933, length: 0, content: '', SBCK: 也病困}
+  - {type: variant, offset: 1933, length: 0, content: '', WYG: 病困也}
+  - {type: variant, offset: 1933, length: 0, content: '', krp: 也病困}
+  - {type: punctuation, offset: 1935, content: ，, id: KR3j0009_tls_001-bkkpn414}
+  - {type: 'tls:seg', offset: 1935, content: '', id: KR3j0009_tls_001-22a.7}
+  - {type: variant, offset: 1935, length: 0, content: '', SBCK: 國人弗諱羊傳曰大青者漬亦病也按公言死生不可諱也何大漬也}
+  - {type: variant, offset: 1935, length: 0, content: '', krp: 國人弗諱羊傳曰大青者漬亦病也按公言死生不可諱也何大漬也}
+  - {type: punctuation, offset: 1939, content: ，, id: KR3j0009_tls_001-bkkpn415}
+  - {type: 'tls:seg', offset: 1939, content: '', id: KR3j0009_tls_001-22a.8}
+  - {type: variant, offset: 1939, length: 0, content: '', WYG: 漬亦病也按公羊傳曰大眚者何大漬也國人弗諱言死生不可諱也}
+  - {type: punctuation, offset: 1945, content: ？, id: KR3j0009_tls_001-bkkpn416}
+  - {type: punctuation, offset: 1945, content: 」, id: KR3j0009_tls_001-bkkpn417}
+  - {type: 'tls:seg', offset: 1945, content: '', id: KR3j0009_tls_001-22a.9}
+  - {type: variant, offset: 1945, length: 0, content: '', SBCK: 也属託}
+  - {type: variant, offset: 1945, length: 0, content: '', WYG: 屬託也}
+  - {type: variant, offset: 1945, length: 0, content: '', krp: 也属託}
+  - {type: punctuation, offset: 1949, content: ：, id: KR3j0009_tls_001-bkkpn418}
+  - {type: 'tls:seg', offset: 1949, content: '', id: KR3j0009_tls_001-22a.10}
+  - {type: punctuation, offset: 1949, content: 「, id: KR3j0009_tls_001-bkkpn419}
+  - {type: punctuation, offset: 1956, content: ，, id: KR3j0009_tls_001-bkkpn420}
+  - {type: 'tls:seg', offset: 1956, content: '', id: KR3j0009_tls_001-22a.11}
+  - {type: punctuation, offset: 1963, content: ，, id: KR3j0009_tls_001-bkkpn421}
+  - {type: 'tls:seg', offset: 1963, content: '', id: KR3j0009_tls_001-22a.12}
+  - {type: variant, offset: 1963, length: 0, content: '', SBCK: 知人也未足以}
+  - {type: variant, offset: 1963, length: 0, content: '', WYG: 未足以知人也}
+  - {type: variant, offset: 1963, length: 0, content: '', krp: 知人也未足以}
+  - {type: page-break, offset: 1966, content: '', id: KR3j0009_SBCK_001-10b}
+  - {type: punctuation, offset: 1971, content: ，, id: KR3j0009_tls_001-bkkpn422}
+  - {type: 'tls:seg', offset: 1971, content: '', id: KR3j0009_tls_001-22a.13}
+  - {type: punctuation, offset: 1975, content: ？, id: KR3j0009_tls_001-bkkpn423}
+  - {type: punctuation, offset: 1975, content: 」, id: KR3j0009_tls_001-bkkpn424}
+  - {type: xml-element, offset: 1975, content: '', id: KR3j0009_tls_001-bkkxmlele100}
+  - {type: xml-element, offset: 1975, content: '', id: KR3j0009_tls_001-bkkxmlele101}
+  - {type: 'tls:seg', offset: 1975, content: '', id: KR3j0009_tls_001-22a.14}
+  - {type: variant, offset: 1975, length: 0, content: '', SBCK: 也奚何}
+  - {type: variant, offset: 1975, length: 0, content: '', WYG: 奚何也}
+  - {type: variant, offset: 1975, length: 0, content: '', krp: 也奚何}
+  - {type: punctuation, offset: 1978, content: ：, id: KR3j0009_tls_001-bkkpn425}
+  - {type: 'tls:seg', offset: 1978, content: '', id: KR3j0009_tls_001-22a.15}
+  - {type: punctuation, offset: 1978, content: 「, id: KR3j0009_tls_001-bkkpn426}
+  - {type: punctuation, offset: 1982, content: ，, id: KR3j0009_tls_001-bkkpn427}
+  - {type: 'tls:seg', offset: 1982, content: '', id: KR3j0009_tls_001-22a.16}
+  - {type: variant, offset: 1986, length: 1, content: 教, SBCK: 敎}
+  - {type: variant, offset: 1986, length: 1, content: 教, krp: 敎}
+  - {type: punctuation, offset: 1990, content: 。, id: KR3j0009_tls_001-bkkpn428}
+  - {type: punctuation, offset: 1990, content: 」, id: KR3j0009_tls_001-bkkpn429}
+  - {type: 'tls:seg', offset: 1990, content: '', id: KR3j0009_tls_001-22a.17}
+  - {type: variant, offset: 1990, length: 0, content: '', SBCK: 告也敎猶}
+  - {type: variant, offset: 1990, length: 0, content: '', WYG: 敎猶告也}
+  - {type: variant, offset: 1990, length: 0, content: '', krp: 告也敎猶}
+  - {type: punctuation, offset: 1994, content: ，, id: KR3j0009_tls_001-bkkpn430}
+  - {type: 'tls:seg', offset: 1994, content: '', id: KR3j0009_tls_001-22a.18}
+  - {type: punctuation, offset: 1995, content: ：, id: KR3j0009_tls_001-bkkpn431}
+  - {type: 'tls:seg', offset: 1995, content: '', id: KR3j0009_tls_001-22a.19}
+  - {type: punctuation, offset: 1995, content: 「, id: KR3j0009_tls_001-bkkpn432}
+  - {type: variant, offset: 1998, length: 0, content: '', WYG: 相言欲用誰為}
+  - {type: punctuation, offset: 1999, content: ？, id: KR3j0009_tls_001-bkkpn433}
+  - {type: punctuation, offset: 1999, content: 」, id: KR3j0009_tls_001-bkkpn434}
+  - {type: 'tls:seg', offset: 1999, content: '', id: KR3j0009_tls_001-22a.20}
+  - {type: variant, offset: 1999, length: 0, content: '', SBCK: 誰爲相言欲用}
+  - {type: variant, offset: 1999, length: 0, content: '', krp: 誰爲相言欲用}
+  - {type: punctuation, offset: 2001, content: ：, id: KR3j0009_tls_001-bkkpn435}
+  - {type: 'tls:seg', offset: 2001, content: '', id: KR3j0009_tls_001-22a.21}
+  - {type: punctuation, offset: 2001, content: 「, id: KR3j0009_tls_001-bkkpn436}
+  - {type: page-break, offset: 2002, content: '', id: KR3j0009_WYG_001-12b, image: WYG0848/WYG0848-0284b.png}
+  - {type: punctuation, offset: 2006, content: ？, id: KR3j0009_tls_001-bkkpn437}
+  - {type: punctuation, offset: 2006, content: 」, id: KR3j0009_tls_001-bkkpn438}
+  - {type: xml-element, offset: 2006, content: '', id: KR3j0009_tls_001-bkkxmlele102}
+  - {type: xml-element, offset: 2006, content: '', id: KR3j0009_tls_001-bkkxmlele103}
+  - {type: 'tls:seg', offset: 2006, content: '', id: KR3j0009_tls_001-22a.22}
+  - {type: punctuation, offset: 2010, content: ：, id: KR3j0009_tls_001-bkkpn439}
+  - {type: 'tls:seg', offset: 2010, content: '', id: KR3j0009_tls_001-22a.23}
+  - {type: punctuation, offset: 2010, content: 「, id: KR3j0009_tls_001-bkkpn440}
+  - {type: punctuation, offset: 2012, content: 。, id: KR3j0009_tls_001-bkkpn441}
+  - {type: 'tls:seg', offset: 2012, content: '', id: KR3j0009_tls_001-22a.24}
+  - {type: punctuation, offset: 2018, content: ，, id: KR3j0009_tls_001-bkkpn442}
+  - {type: 'tls:seg', offset: 2018, content: '', id: KR3j0009_tls_001-22a.25}
+  - {type: variant, offset: 2018, length: 0, content: '', SBCK: 吾夷猶和也管仲名善}
+  - {type: variant, offset: 2018, length: 0, content: '', WYG: 夷吾管仲名善猶和也}
+  - {type: variant, offset: 2018, length: 0, content: '', krp: 吾夷猶和也管仲名善}
+  - {type: variant, offset: 2022, length: 1, content: 為, SBCK: 爲}
+  - {type: variant, offset: 2022, length: 1, content: 為, krp: 爲}
+  - {type: punctuation, offset: 2025, content: ，, id: KR3j0009_tls_001-bkkpn443}
+  - {type: 'tls:seg', offset: 2025, content: '', id: KR3j0009_tls_001-22a.26}
+  - {type: variant, offset: 2026, length: 1, content: 廉, WYG: 亷}
+  - {type: variant, offset: 2028, length: 1, content: 直, SBCK: 􅀡}
+  - {type: punctuation, offset: 2029, content: ，, id: KR3j0009_tls_001-bkkpn444}
+  - {type: 'tls:seg', offset: 2029, content: '', id: KR3j0009_tls_001-22a.27}
+  - {type: variant, offset: 2031, length: 1, content: 己, SBCK: 巳}
+  - {type: variant, offset: 2031, length: 1, content: 己, WYG: 巳}
+  - {type: variant, offset: 2031, length: 1, content: 己, krp: 巳}
+  - {type: punctuation, offset: 2034, content: ，, id: KR3j0009_tls_001-bkkpn445}
+  - {type: 'tls:seg', offset: 2034, content: '', id: KR3j0009_tls_001-22a.28}
+  - {type: punctuation, offset: 2038, content: ，, id: KR3j0009_tls_001-bkkpn446}
+  - {type: 'tls:seg', offset: 2038, content: '', id: KR3j0009_tls_001-22a.29}
+  - {type: variant, offset: 2038, length: 0, content: '', SBCK: 也比方}
+  - {type: variant, offset: 2038, length: 0, content: '', WYG: 比方也}
+  - {type: variant, offset: 2038, length: 0, content: '', krp: 也比方}
+  - {type: punctuation, offset: 2043, content: ，, id: KR3j0009_tls_001-bkkpn447}
+  - {type: 'tls:seg', offset: 2043, content: '', id: KR3j0009_tls_001-22a.30}
+  - {type: punctuation, offset: 2047, content: 。, id: KR3j0009_tls_001-bkkpn448}
+  - {type: punctuation, offset: 2047, content: 」, id: KR3j0009_tls_001-bkkpn449}
+  - {type: 'tls:seg', offset: 2047, content: '', id: KR3j0009_tls_001-22a.31}
+  - {type: punctuation, offset: 2047, content: 「, id: KR3j0009_tls_001-bkkpn450}
+  - {type: variant, offset: 2047, length: 0, content: '', SBCK: 亡人之功不念人之過必之相也可爲覇者}
+  - {type: variant, offset: 2047, length: 0, content: '', WYG: 念人之過必亡人之功不可為覇者之相也}
+  - {type: variant, offset: 2047, length: 0, content: '', krp: 亡人之功不念人之過必之相也可爲覇者}
+  - {type: variant, offset: 2048, length: 1, content: 已, SBCK: 巳}
+  - {type: variant, offset: 2048, length: 1, content: 已, WYG: 己}
+  - {type: variant, offset: 2048, length: 1, content: 已, krp: 巳}
+  - {type: punctuation, offset: 2049, content: ，, id: KR3j0009_tls_001-bkkpn451}
+  - {type: 'tls:seg', offset: 2049, content: '', id: KR3j0009_tls_001-22a.32}
+  - {type: punctuation, offset: 2055, content: ？, id: KR3j0009_tls_001-bkkpn452}
+  - {type: punctuation, offset: 2055, content: 」, id: KR3j0009_tls_001-bkkpn453}
+  - {type: xml-element, offset: 2055, content: '', id: KR3j0009_tls_001-bkkxmlele104}
+  - {type: xml-element, offset: 2055, content: '', id: KR3j0009_tls_001-bkkxmlele105}
+  - {type: 'tls:seg', offset: 2055, content: '', id: KR3j0009_tls_001-22a.33}
+  - {type: punctuation, offset: 2055, content: 「, id: KR3j0009_tls_001-bkkpn454}
+  - {type: variant, offset: 2058, length: 1, content: 為, SBCK: 爲}
+  - {type: variant, offset: 2058, length: 1, content: 為, krp: 爲}
+  - {type: punctuation, offset: 2061, content: ，, id: KR3j0009_tls_001-bkkpn455}
+  - {type: 'tls:seg', offset: 2061, content: '', id: KR3j0009_tls_001-22a.34}
+  - {type: punctuation, offset: 2066, content: ，, id: KR3j0009_tls_001-bkkpn456}
+  - {type: 'tls:seg', offset: 2066, content: '', id: KR3j0009_tls_001-22a.35}
+  - {type: variant, offset: 2066, length: 0, content: '', SBCK: 曰孔文子不耻下問是以謂之文也志上世賢人而模之也求猶問也論語}
+  - {type: variant, offset: 2066, length: 0, content: '', WYG: 志上世賢人而模之也求猶問也論語曰孔文子不恥下問是以謂之文也}
+  - {type: variant, offset: 2066, length: 0, content: '', krp: 曰孔文子不耻下問是以謂之文也志上世賢人而模之也求猶問也論語}
+  - {type: variant, offset: 2069, length: 1, content: 黃, SBCK: 黄}
+  - {type: variant, offset: 2069, length: 1, content: 黃, WYG: 黄}
+  - {type: variant, offset: 2069, length: 1, content: 黃, krp: 黄}
+  - {type: punctuation, offset: 2071, content: ，, id: KR3j0009_tls_001-bkkpn457}
+  - {type: 'tls:seg', offset: 2071, content: '', id: KR3j0009_tls_001-22a.36}
+  - {type: variant, offset: 2074, length: 1, content: 己, SBCK: 巳}
+  - {type: variant, offset: 2074, length: 1, content: 己, WYG: 已}
+  - {type: variant, offset: 2074, length: 1, content: 己, krp: 巳}
+  - {type: punctuation, offset: 2077, content: ，, id: KR3j0009_tls_001-bkkpn458}
+  - {type: 'tls:seg', offset: 2077, content: '', id: KR3j0009_tls_001-22a.37}
+  - {type: variant, offset: 2077, length: 0, content: '', SBCK: 山仰止景行行止郷昔人也自醜其德不如黄帝詩云高訓厲使與巳齊也哀不如巳者欲敎育}
+  - {type: variant, offset: 2077, length: 0, content: '', WYG: 自醜其徳不如黄帝詩云髙山仰止景行行止鄉昔人也哀不如已者欲敎育訓厲使與已齊也}
+  - {type: variant, offset: 2077, length: 0, content: '', krp: 山仰止景行行止郷昔人也自醜其德不如黄帝詩云高訓厲使與巳齊也哀不如巳者欲敎育}
+  - {type: punctuation, offset: 2081, content: ，, id: KR3j0009_tls_001-bkkpn459}
+  - {type: 'tls:seg', offset: 2081, content: '', id: KR3j0009_tls_001-22a.38}
+  - {type: punctuation, offset: 2085, content: ，, id: KR3j0009_tls_001-bkkpn460}
+  - {type: 'tls:seg', offset: 2085, content: '', id: KR3j0009_tls_001-22a.39}
+  - {type: variant, offset: 2085, length: 0, content: '', SBCK: 善也志在不求聞其巳矣利國而}
+  - {type: variant, offset: 2085, length: 0, content: '', WYG: 不求聞其善也志在利國而已矣}
+  - {type: variant, offset: 2085, length: 0, content: '', krp: 善也志在不求聞其巳矣利國而}
+  - {type: punctuation, offset: 2089, content: ，, id: KR3j0009_tls_001-bkkpn461}
+  - {type: 'tls:seg', offset: 2089, content: '', id: KR3j0009_tls_001-22a.40}
+  - {type: variant, offset: 2092, length: 0, content: '', WYG: 也物事也非其職事不求知之}
+  - {type: punctuation, offset: 2093, content: ，, id: KR3j0009_tls_001-bkkpn462}
+  - {type: 'tls:seg', offset: 2093, content: '', id: KR3j0009_tls_001-22a.41}
+  - {type: variant, offset: 2093, length: 0, content: '', SBCK: 事不求知之也物事也非其職}
+  - {type: variant, offset: 2093, length: 0, content: '', krp: 事不求知之也物事也非其職}
+  - {type: page-break, offset: 2096, content: '', id: KR3j0009_SBCK_001-11a}
+  - {type: punctuation, offset: 2097, content: ，, id: KR3j0009_tls_001-bkkpn463}
+  - {type: 'tls:seg', offset: 2097, content: '', id: KR3j0009_tls_001-22a.42}
+  - {type: punctuation, offset: 2101, content: 。, id: KR3j0009_tls_001-bkkpn464}
+  - {type: 'tls:seg', offset: 2101, content: '', id: KR3j0009_tls_001-22a.43}
+  - {type: variant, offset: 2101, length: 0, content: '', SBCK: 至而見之也此總說隰朋所行務在齊民求見之孝經曰非家}
+  - {type: variant, offset: 2101, length: 0, content: '', WYG: 務在齊民求見之孝經曰非家至而見之也此總說隰朋所行}
+  - {type: page-break, offset: 2101, content: '', id: KR3j0009_WYG_001-13a, image: WYG0848/WYG0848-0284c.png}
+  - {type: variant, offset: 2101, length: 0, content: '', krp: 至而見之也此總說隰朋所行務在齊民求見之孝經曰非家}
+  - {type: punctuation, offset: 2104, content: ，, id: KR3j0009_tls_001-bkkpn465}
+  - {type: 'tls:seg', offset: 2104, content: '', id: KR3j0009_tls_001-22a.44}
+  - {type: variant, offset: 2108, length: 0, content: '', WYG: 也言可用}
+  - {type: punctuation, offset: 2109, content: 。, id: KR3j0009_tls_001-bkkpn466}
+  - {type: punctuation, offset: 2109, content: 」, id: KR3j0009_tls_001-bkkpn467}
+  - {type: xml-element, offset: 2109, content: '', id: KR3j0009_tls_001-bkkxmlele106}
+  - {type: xml-element, offset: 2109, content: '', id: KR3j0009_tls_001-bkkxmlele107}
+  - {type: 'tls:seg', offset: 2109, content: '', id: KR3j0009_tls_001-22a.45}
+  - {type: variant, offset: 2109, length: 0, content: '', SBCK: 用也言可}
+  - {type: variant, offset: 2109, length: 0, content: '', krp: 用也言可}
+  - {type: punctuation, offset: 2111, content: ，, id: KR3j0009_tls_001-bkkpn468}
+  - {type: 'tls:seg', offset: 2111, content: '', id: KR3j0009_tls_001-22a.46}
+  - {type: punctuation, offset: 2114, content: 。, id: KR3j0009_tls_001-bkkpn469}
+  - {type: 'tls:seg', offset: 2114, content: '', id: KR3j0009_tls_001-22a.47}
+  - {type: punctuation, offset: 2118, content: ，, id: KR3j0009_tls_001-bkkpn470}
+  - {type: 'tls:seg', offset: 2118, content: '', id: KR3j0009_tls_001-22a.48}
+  - {type: punctuation, offset: 2122, content: ，, id: KR3j0009_tls_001-bkkpn471}
+  - {type: 'tls:seg', offset: 2122, content: '', id: KR3j0009_tls_001-22a.49}
+  - {type: variant, offset: 2122, length: 0, content: '', SBCK: 也察苛}
+  - {type: variant, offset: 2122, length: 0, content: '', WYG: 察苛也}
+  - {type: variant, offset: 2122, length: 0, content: '', krp: 也察苛}
+  - {type: punctuation, offset: 2126, content: ，, id: KR3j0009_tls_001-bkkpn472}
+  - {type: 'tls:seg', offset: 2126, content: '', id: KR3j0009_tls_001-22a.50}
+  - {type: variant, offset: 2126, length: 0, content: '', SBCK: 事以自矜伐也小智則好知小}
+  - {type: variant, offset: 2126, length: 0, content: '', WYG: 小智則好知小事以自矜伐也}
+  - {type: variant, offset: 2126, length: 0, content: '', krp: 事以自矜伐也小智則好知小}
+  - {type: punctuation, offset: 2128, content: ：, id: KR3j0009_tls_001-bkkpn473}
+  - {type: 'tls:seg', offset: 2128, content: '', id: KR3j0009_tls_001-22a.51}
+  - {type: variant, offset: 2131, length: 1, content: 斲, SBCK: 斵模範但視自斵削也而巳不復}
+  - {type: variant, offset: 2131, length: 1, content: 斲, WYG: 斵但視模範而已不復自斵削也}
+  - {type: variant, offset: 2131, length: 1, content: 斲, krp: 斵模範但視自斵削也而巳不復}
+  - {type: substitution, offset: 2131, original: 斲, replacement: 斫, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1805}}
+  - {type: punctuation, offset: 2132, content: ，, id: KR3j0009_tls_001-bkkpn474}
+  - {type: 'tls:seg', offset: 2132, content: '', id: KR3j0009_tls_001-22a.52}
+  - {type: punctuation, offset: 2136, content: ，, id: KR3j0009_tls_001-bkkpn475}
+  - {type: 'tls:seg', offset: 2136, content: '', id: KR3j0009_tls_001-22a.53}
+  - {type: variant, offset: 2136, length: 0, content: '', SBCK: 巳不復自列簠簋􅇼豆也但調和五味使神人享之而}
+  - {type: variant, offset: 2136, length: 0, content: '', WYG: 但調和五味使神人享之而已不復自列簠簋籩豆也}
+  - {type: variant, offset: 2136, length: 0, content: '', krp: 巳不復自列簠簋籩豆也但調和五味使神人享之而}
+  - {type: variant, offset: 2139, length: 1, content: 鬥, SBCK: 􅃲能服逺不復自􅃲也大勇之人折衝千里而}
+  - {type: variant, offset: 2139, length: 1, content: 鬥, WYG: 鬬大勇之人折衝千里而能服逺不復自鬭也}
+  - {type: variant, offset: 2139, length: 1, content: 鬥, krp: 鬪能服逺不復自鬪也大勇之人折衝千里而}
+  - {type: punctuation, offset: 2140, content: ，, id: KR3j0009_tls_001-bkkpn476}
+  - {type: 'tls:seg', offset: 2140, content: '', id: KR3j0009_tls_001-22a.54}
+  - {type: variant, offset: 2143, length: 1, content: 寇, SBCK: 冦武王之伐冦害也若湯之廟撫殷之民不冦害之也紂掃除無道􅇚箕子之囚朝成}
+  - {type: variant, offset: 2143, length: 1, content: 寇, WYG: 冦冦害也若武王之伐紂掃除無道􅇚箕子之囚朝成湯之廟撫殷之民不冦害之也}
+  - {type: variant, offset: 2143, length: 1, content: 寇, krp: 冦武王之伐冦害也若湯之廟撫殷之民不冦害之也紂掃除無道釋箕子之囚朝成}
+  - {type: punctuation, offset: 2144, content: 。, id: KR3j0009_tls_001-bkkpn477}
+  - {type: xml-element, offset: 2144, content: '', id: KR3j0009_tls_001-bkkxmlele108}
+  - {type: xml-element, offset: 2144, content: '', id: KR3j0009_tls_001-bkkxmlele109}
+  - {type: 'tls:seg', offset: 2144, content: '', id: KR3j0009_tls_001-22a.55}
+  - {type: punctuation, offset: 2151, content: ，, id: KR3j0009_tls_001-bkkpn478}
+  - {type: 'tls:seg', offset: 2151, content: '', id: KR3j0009_tls_001-22a.56}
+  - {type: variant, offset: 2151, length: 0, content: '', SBCK: 人於私也故曰去私也之過無所念無所}
+  - {type: variant, offset: 2151, length: 0, content: '', WYG: 於人之過無所念無所私也故曰去私也}
+  - {type: variant, offset: 2151, length: 0, content: '', krp: 人於私也故曰去私也之過無所念無所}
+  - {type: variant, offset: 2155, length: 1, content: 為, SBCK: 爲}
+  - {type: variant, offset: 2155, length: 1, content: 為, krp: 爲}
+  - {type: punctuation, offset: 2159, content: ，, id: KR3j0009_tls_001-bkkpn479}
+  - {type: 'tls:seg', offset: 2159, content: '', id: KR3j0009_tls_001-22a.57}
+  - {type: variant, offset: 2159, length: 0, content: '', SBCK: 也長上}
+  - {type: variant, offset: 2159, length: 0, content: '', WYG: 長上也}
+  - {type: variant, offset: 2159, length: 0, content: '', krp: 也長上}
+  - {type: punctuation, offset: 2164, content: ，, id: KR3j0009_tls_001-bkkpn480}
+  - {type: 'tls:seg', offset: 2164, content: '', id: KR3j0009_tls_001-22a.58}
+  - {type: variant, offset: 2165, length: 1, content: 豎, SBCK: 竪}
+  - {type: variant, offset: 2165, length: 1, content: 豎, WYG: 竪}
+  - {type: variant, offset: 2165, length: 1, content: 豎, krp: 竪}
+  - {type: variant, offset: 2171, length: 1, content: 戶, SBCK: 戸長其死也國亂民擾五子阿竪刁易牙之䛕不正適殯至使蟲流出户也爭立無主䘮六十日乃}
+  - {type: variant, offset: 2171, length: 1, content: 戶, WYG: 户阿竪刁易牙之諛不正適長其死也國亂民擾五子爭立無主䘮六十日乃殯至使蟲流出户也}
+  - {type: variant, offset: 2171, length: 1, content: 戶, krp: 戸長其死也國亂民擾五子阿竪刁易牙之䛕不正適殯至使蟲流出户也爭立無主䘮六十日乃}
+  - {type: punctuation, offset: 2172, content: 。, id: KR3j0009_tls_001-bkkpn481}
+  - {type: xml-element, offset: 2172, content: '', id: KR3j0009_tls_001-bkkxmlele110}
+  - {type: xml-element, offset: 2172, content: '', id: KR3j0009_tls_001-bkkxmlele111}
+  - {type: 'tls:seg', offset: 2172, content: '', id: KR3j0009_tls_001-23a.1}
+  - {type: 'tls:seg', offset: 2172, content: '', id: KR3j0009_tls_001-23a.2}
+  - {type: punctuation, offset: 2177, content: ，, id: KR3j0009_tls_001-bkkpn482}
+  - {type: 'tls:seg', offset: 2177, content: '', id: KR3j0009_tls_001-23a.3}
+  - {type: punctuation, offset: 2181, content: ，, id: KR3j0009_tls_001-bkkpn483}
+  - {type: 'tls:seg', offset: 2181, content: '', id: KR3j0009_tls_001-23a.4}
+  - {type: page-break, offset: 2182, content: '', id: KR3j0009_WYG_001-13b, image: WYG0848/WYG0848-0284d.png}
+  - {type: punctuation, offset: 2186, content: ，, id: KR3j0009_tls_001-bkkpn484}
+  - {type: 'tls:seg', offset: 2186, content: '', id: KR3j0009_tls_001-23a.5}
+  - {type: punctuation, offset: 2192, content: 。, id: KR3j0009_tls_001-bkkpn485}
+  - {type: 'tls:seg', offset: 2192, content: '', id: KR3j0009_tls_001-23a.6}
+  - {type: variant, offset: 2192, length: 0, content: '', SBCK: 用公則濟用私以敗}
+  - {type: variant, offset: 2192, length: 0, content: '', WYG: 用私以敗用公則濟}
+  - {type: variant, offset: 2192, length: 0, content: '', krp: 用公則濟用私以敗}
+  - {type: punctuation, offset: 2197, content: ，, id: KR3j0009_tls_001-bkkpn486}
+  - {type: 'tls:seg', offset: 2197, content: '', id: KR3j0009_tls_001-23a.7}
+  - {type: variant, offset: 2197, length: 0, content: '', SBCK: 曰勑飾讀紀猶無目欲視青黄無耳欲聽宫商也禮䘮不飲酒食肉而日醉於酒欲整䘮}
+  - {type: page-break, offset: 2197, content: '', id: KR3j0009_SBCK_001-11b}
+  - {type: variant, offset: 2197, length: 0, content: '', WYG: 飾讀曰勑禮䘮不飲酒食肉而日醉於酒欲整䘮紀猶無目欲視青黄無耳欲聽宮商也}
+  - {type: variant, offset: 2197, length: 0, content: '', krp: 曰勑飾讀紀猶無目欲視青黄無耳欲聽宫商也禮䘮不飲酒食肉而日醉於酒欲整䘮}
+  - {type: punctuation, offset: 2202, content: ，, id: KR3j0009_tls_001-bkkpn487}
+  - {type: 'tls:seg', offset: 2202, content: '', id: KR3j0009_tls_001-23a.8}
+  - {type: punctuation, offset: 2207, content: ，, id: KR3j0009_tls_001-bkkpn488}
+  - {type: 'tls:seg', offset: 2207, content: '', id: KR3j0009_tls_001-23a.9}
+  - {type: variant, offset: 2210, length: 1, content: 為, SBCK: 爲况凡人乎舜猶不能爲}
+  - {type: variant, offset: 2210, length: 1, content: 為, krp: 爲况凡人乎舜猶不能爲}
+  - {type: punctuation, offset: 2211, content: 。, id: KR3j0009_tls_001-bkkpn489}
+  - {type: xml-element, offset: 2211, content: '', id: KR3j0009_tls_001-bkkxmlele112}
+  - {type: xml-element, offset: 2211, content: '', id: KR3j0009_tls_001-bkkxmlele113}
+  - {type: 'tls:seg', offset: 2211, content: '', id: KR3j0009_tls_001-24a.1}
+  - {type: 'tls:seg', offset: 2211, content: '', id: KR3j0009_tls_001-24a.2}
+  - {type: punctuation, offset: 2211, content: 《, id: KR3j0009_tls_001-bkkpn490}
+  - {type: variant, offset: 2211, length: 0, content: '', WYG: 舜猶不能為况凡人乎}
+  - {type: punctuation, offset: 2213, content: 》, id: KR3j0009_tls_001-bkkpn491}
+  - {type: xml-element, offset: 2213, content: '', id: KR3j0009_tls_001-bkkxmlele114}
+  - {type: xml-element, offset: 2213, content: '', id: KR3j0009_tls_001-bkkxmlele115}
+  - {type: 'tls:seg', offset: 2213, content: '', id: KR3j0009_tls_001-25a.1}
+  - {type: 'tls:seg', offset: 2213, content: '', id: KR3j0009_tls_001-25a.2}
+  - {type: 'tls:seg', offset: 2215, content: '', id: KR3j0009_tls_001-25a.3}
+  - {type: punctuation, offset: 2220, content: ，, id: KR3j0009_tls_001-bkkpn492}
+  - {type: 'tls:seg', offset: 2220, content: '', id: KR3j0009_tls_001-25a.4}
+  - {type: punctuation, offset: 2225, content: ，, id: KR3j0009_tls_001-bkkpn493}
+  - {type: 'tls:seg', offset: 2225, content: '', id: KR3j0009_tls_001-25a.5}
+  - {type: punctuation, offset: 2231, content: ，, id: KR3j0009_tls_001-bkkpn494}
+  - {type: 'tls:seg', offset: 2231, content: '', id: KR3j0009_tls_001-25a.6}
+  - {type: variant, offset: 2236, length: 0, content: '', SBCK: 爲一作}
+  - {type: variant, offset: 2236, length: 0, content: '', WYG: 一作為}
+  - {type: variant, offset: 2236, length: 0, content: '', krp: 爲一作}
+  - {type: punctuation, offset: 2237, content: ，, id: KR3j0009_tls_001-bkkpn495}
+  - {type: 'tls:seg', offset: 2237, content: '', id: KR3j0009_tls_001-25a.7}
+  - {type: variant, offset: 2239, length: 1, content: 德, WYG: 徳}
+  - {type: punctuation, offset: 2247, content: 。, id: KR3j0009_tls_001-bkkpn496}
+  - {type: xml-element, offset: 2247, content: '', id: KR3j0009_tls_001-bkkxmlele116}
+  - {type: xml-element, offset: 2247, content: '', id: KR3j0009_tls_001-bkkxmlele117}
+  - {type: 'tls:seg', offset: 2247, content: '', id: KR3j0009_tls_001-26a.1}
+  - {type: 'tls:seg', offset: 2247, content: '', id: KR3j0009_tls_001-26a.2}
+  - {type: variant, offset: 2247, length: 1, content: 黃, SBCK: 也遂成黄}
+  - {type: variant, offset: 2247, length: 1, content: 黃, WYG: 遂成也黄}
+  - {type: variant, offset: 2247, length: 1, content: 黃, krp: 也遂成黄}
+  - {type: punctuation, offset: 2251, content: ：, id: KR3j0009_tls_001-bkkpn497}
+  - {type: 'tls:seg', offset: 2251, content: '', id: KR3j0009_tls_001-26a.3}
+  - {type: punctuation, offset: 2251, content: 「, id: KR3j0009_tls_001-bkkpn498}
+  - {type: punctuation, offset: 2254, content: ，, id: KR3j0009_tls_001-bkkpn499}
+  - {type: 'tls:seg', offset: 2254, content: '', id: KR3j0009_tls_001-26a.4}
+  - {type: variant, offset: 2254, length: 0, content: '', SBCK: 過其實也不欲虚名}
+  - {type: variant, offset: 2254, length: 0, content: '', WYG: 不欲虚名過其實也}
+  - {type: variant, offset: 2254, length: 0, content: '', krp: 過其實也不欲虚名}
+  - {type: punctuation, offset: 2257, content: ，, id: KR3j0009_tls_001-bkkpn500}
+  - {type: 'tls:seg', offset: 2257, content: '', id: KR3j0009_tls_001-26a.5}
+  - {type: variant, offset: 2257, length: 0, content: '', SBCK: 至滛縱也不欲好色}
+  - {type: variant, offset: 2257, length: 0, content: '', WYG: 不欲好色至淫縱也}
+  - {type: variant, offset: 2257, length: 0, content: '', krp: 至滛縱也不欲好色}
+  - {type: punctuation, offset: 2260, content: ，, id: KR3j0009_tls_001-bkkpn501}
+  - {type: 'tls:seg', offset: 2260, content: '', id: KR3j0009_tls_001-26a.6}
+  - {type: variant, offset: 2260, length: 0, content: '', SBCK: 欲不臧好聚鷸冠也衣服踰僣若子}
+  - {type: variant, offset: 2260, length: 0, content: '', WYG: 不欲衣服踰僣若子臧好聚鷸冠也}
+  - {type: variant, offset: 2260, length: 0, content: '', krp: 欲不臧好聚鷸冠也衣服踰僣若子}
+  - {type: punctuation, offset: 2263, content: ，, id: KR3j0009_tls_001-bkkpn502}
+  - {type: 'tls:seg', offset: 2263, content: '', id: KR3j0009_tls_001-26a.7}
+  - {type: variant, offset: 2263, length: 0, content: '', SBCK: 香聞四逺也不欲奢侈芬}
+  - {type: variant, offset: 2263, length: 0, content: '', WYG: 不欲奢侈芬香聞四逺也}
+  - {type: variant, offset: 2263, length: 0, content: '', krp: 香聞四逺也不欲奢侈芬}
+  - {type: punctuation, offset: 2266, content: ，, id: KR3j0009_tls_001-bkkpn503}
+  - {type: 'tls:seg', offset: 2266, content: '', id: KR3j0009_tls_001-26a.8}
+  - {type: variant, offset: 2266, length: 0, content: '', SBCK: 味勝食不欲厚性命氣傷}
+  - {type: variant, offset: 2266, length: 0, content: '', WYG: 不欲厚味勝食氣傷性命}
+  - {type: variant, offset: 2266, length: 0, content: '', krp: 味勝食不欲厚性命氣傷}
+  - {type: page-break, offset: 2268, content: '', id: KR3j0009_WYG_001-14a, image: WYG0848/WYG0848-0285a.png}
+  - {type: punctuation, offset: 2269, content: 。, id: KR3j0009_tls_001-bkkpn504}
+  - {type: punctuation, offset: 2269, content: 」, id: KR3j0009_tls_001-bkkpn505}
+  - {type: xml-element, offset: 2269, content: '', id: KR3j0009_tls_001-bkkxmlele118}
+  - {type: xml-element, offset: 2269, content: '', id: KR3j0009_tls_001-bkkxmlele119}
+  - {type: 'tls:seg', offset: 2269, content: '', id: KR3j0009_tls_001-27a.1}
+  - {type: 'tls:seg', offset: 2269, content: '', id: KR3j0009_tls_001-27a.2}
+  - {type: variant, offset: 2269, length: 0, content: '', SBCK: 使􅁟木勝也不欲宫室崇侈}
+  - {type: variant, offset: 2269, length: 0, content: '', WYG: 不欲宫室崇侈使土木勝也}
+  - {type: variant, offset: 2269, length: 0, content: '', krp: 使土木勝也不欲宫室崇侈}
+  - {type: punctuation, offset: 2274, content: ，, id: KR3j0009_tls_001-bkkpn506}
+  - {type: 'tls:seg', offset: 2274, content: '', id: KR3j0009_tls_001-27a.3}
+  - {type: punctuation, offset: 2281, content: ，, id: KR3j0009_tls_001-bkkpn507}
+  - {type: 'tls:seg', offset: 2281, content: '', id: KR3j0009_tls_001-27a.4}
+  - {type: variant, offset: 2281, length: 0, content: '', SBCK: 十子殆丹朱爲胤子不在數中孟子曰堯使九男二女事舜此曰}
+  - {type: variant, offset: 2281, length: 0, content: '', WYG: 孟子曰堯使九男二女事舜此曰十子殆丹朱為𦙍子不在數中}
+  - {type: variant, offset: 2281, length: 0, content: '', krp: 十子殆丹朱爲胤子不在數中孟子曰堯使九男二女事舜此曰}
+  - {type: punctuation, offset: 2286, content: ，, id: KR3j0009_tls_001-bkkpn508}
+  - {type: 'tls:seg', offset: 2286, content: '', id: KR3j0009_tls_001-27a.5}
+  - {type: punctuation, offset: 2293, content: ，, id: KR3j0009_tls_001-bkkpn509}
+  - {type: 'tls:seg', offset: 2293, content: '', id: KR3j0009_tls_001-27a.6}
+  - {type: punctuation, offset: 2296, content: 。, id: KR3j0009_tls_001-bkkpn510}
+  - {type: xml-element, offset: 2296, content: '', id: KR3j0009_tls_001-bkkxmlele120}
+  - {type: xml-element, offset: 2296, content: '', id: KR3j0009_tls_001-bkkxmlele121}
+  - {type: 'tls:seg', offset: 2296, content: '', id: KR3j0009_tls_001-28a.1}
+  - {type: 'tls:seg', offset: 2296, content: '', id: KR3j0009_tls_001-28a.2}
+  - {type: variant, offset: 2296, length: 0, content: '', SBCK: 九子不知出於何書也國語曰舜有商均此曰}
+  - {type: page-break, offset: 2296, content: '', id: KR3j0009_SBCK_001-12a}
+  - {type: variant, offset: 2296, length: 0, content: '', WYG: 國語曰舜有商均此曰九子不知出於何書也}
+  - {type: variant, offset: 2296, length: 0, content: '', krp: 九子不知出於何書也國語曰舜有商均此曰}
+  - {type: variant, offset: 2302, length: 1, content: 黃, SBCK: 黄}
+  - {type: variant, offset: 2302, length: 1, content: 黃, WYG: 黄}
+  - {type: variant, offset: 2302, length: 1, content: 黃, krp: 黄}
+  - {type: punctuation, offset: 2305, content: ：, id: KR3j0009_tls_001-bkkpn511}
+  - {type: 'tls:seg', offset: 2305, content: '', id: KR3j0009_tls_001-28a.3}
+  - {type: punctuation, offset: 2305, content: 「, id: KR3j0009_tls_001-bkkpn512}
+  - {type: punctuation, offset: 2309, content: ，, id: KR3j0009_tls_001-bkkpn513}
+  - {type: 'tls:seg', offset: 2309, content: '', id: KR3j0009_tls_001-28a.4}
+  - {type: variant, offset: 2313, length: 1, content: 為, SBCK: 爲}
+  - {type: variant, offset: 2313, length: 1, content: 為, krp: 爲}
+  - {type: punctuation, offset: 2315, content: ？, id: KR3j0009_tls_001-bkkpn514}
+  - {type: punctuation, offset: 2315, content: 」, id: KR3j0009_tls_001-bkkpn515}
+  - {type: 'tls:seg', offset: 2315, content: '', id: KR3j0009_tls_001-28a.5}
+  - {type: variant, offset: 2315, length: 0, content: '', SBCK: 陽南川之属皆是也令君也而能爲治晉山陽河北之邑今河内温陽樊}
+  - {type: variant, offset: 2315, length: 0, content: '', WYG: 南陽晉山陽河北之邑今河内温陽樊州之屬皆是也令君也而能為治}
+  - {type: variant, offset: 2315, length: 0, content: '', krp: 陽南川之属皆是也令君也而能爲治晉山陽河北之邑今河内温陽樊}
+  - {type: variant, offset: 2316, length: 1, content: 黃, SBCK: 黄}
+  - {type: variant, offset: 2316, length: 1, content: 黃, WYG: 黄}
+  - {type: variant, offset: 2316, length: 1, content: 黃, krp: 黄}
+  - {type: punctuation, offset: 2320, content: ：, id: KR3j0009_tls_001-bkkpn516}
+  - {type: 'tls:seg', offset: 2320, content: '', id: KR3j0009_tls_001-28a.6}
+  - {type: punctuation, offset: 2320, content: 「, id: KR3j0009_tls_001-bkkpn517}
+  - {type: punctuation, offset: 2323, content: 。, id: KR3j0009_tls_001-bkkpn518}
+  - {type: punctuation, offset: 2323, content: 」, id: KR3j0009_tls_001-bkkpn519}
+  - {type: 'tls:seg', offset: 2323, content: '', id: KR3j0009_tls_001-28a.7}
+  - {type: variant, offset: 2323, length: 0, content: '', SBCK: 祁奚之字黄羊晉大夫}
+  - {type: variant, offset: 2323, length: 0, content: '', WYG: 黄羊晉大夫祁奚之字}
+  - {type: variant, offset: 2323, length: 0, content: '', krp: 祁奚之字黄羊晉大夫}
+  - {type: punctuation, offset: 2326, content: ：, id: KR3j0009_tls_001-bkkpn520}
+  - {type: 'tls:seg', offset: 2326, content: '', id: KR3j0009_tls_001-28a.8}
+  - {type: punctuation, offset: 2326, content: 「, id: KR3j0009_tls_001-bkkpn521}
+  - {type: variant, offset: 2331, length: 1, content: 讎, SBCK: 讐}
+  - {type: variant, offset: 2331, length: 1, content: 讎, WYG: 讐}
+  - {type: variant, offset: 2331, length: 1, content: 讎, krp: 讐}
+  - {type: punctuation, offset: 2333, content: ？, id: KR3j0009_tls_001-bkkpn522}
+  - {type: punctuation, offset: 2333, content: 」, id: KR3j0009_tls_001-bkkpn523}
+  - {type: 'tls:seg', offset: 2333, content: '', id: KR3j0009_tls_001-28a.9}
+  - {type: variant, offset: 2333, length: 0, content: '', SBCK: 公之子彪平公晉悼}
+  - {type: variant, offset: 2333, length: 0, content: '', WYG: 平公晉悼公之子彪}
+  - {type: variant, offset: 2333, length: 0, content: '', krp: 公之子彪平公晉悼}
+  - {type: punctuation, offset: 2335, content: ：, id: KR3j0009_tls_001-bkkpn524}
+  - {type: 'tls:seg', offset: 2335, content: '', id: KR3j0009_tls_001-28a.10}
+  - {type: punctuation, offset: 2335, content: 「, id: KR3j0009_tls_001-bkkpn525}
+  - {type: punctuation, offset: 2338, content: ，, id: KR3j0009_tls_001-bkkpn526}
+  - {type: 'tls:seg', offset: 2338, content: '', id: KR3j0009_tls_001-28a.11}
+  - {type: variant, offset: 2342, length: 1, content: 讎, SBCK: 讐}
+  - {type: variant, offset: 2342, length: 1, content: 讎, WYG: 讐}
+  - {type: variant, offset: 2342, length: 1, content: 讎, krp: 讐}
+  - {type: punctuation, offset: 2344, content: 。, id: KR3j0009_tls_001-bkkpn527}
+  - {type: punctuation, offset: 2344, content: 」, id: KR3j0009_tls_001-bkkpn528}
+  - {type: 'tls:seg', offset: 2344, content: '', id: KR3j0009_tls_001-28a.12}
+  - {type: punctuation, offset: 2347, content: ：, id: KR3j0009_tls_001-bkkpn529}
+  - {type: 'tls:seg', offset: 2347, content: '', id: KR3j0009_tls_001-28a.13}
+  - {type: punctuation, offset: 2347, content: 「, id: KR3j0009_tls_001-bkkpn530}
+  - {type: punctuation, offset: 2348, content: 。, id: KR3j0009_tls_001-bkkpn531}
+  - {type: punctuation, offset: 2348, content: 」, id: KR3j0009_tls_001-bkkpn532}
+  - {type: 'tls:seg', offset: 2348, content: '', id: KR3j0009_tls_001-28a.14}
+  - {type: punctuation, offset: 2351, content: 。, id: KR3j0009_tls_001-bkkpn533}
+  - {type: 'tls:seg', offset: 2351, content: '', id: KR3j0009_tls_001-28a.15}
+  - {type: punctuation, offset: 2356, content: 。, id: KR3j0009_tls_001-bkkpn534}
+  - {type: xml-element, offset: 2356, content: '', id: KR3j0009_tls_001-bkkxmlele122}
+  - {type: xml-element, offset: 2356, content: '', id: KR3j0009_tls_001-bkkxmlele123}
+  - {type: 'tls:seg', offset: 2356, content: '', id: KR3j0009_tls_001-28a.16}
+  - {type: punctuation, offset: 2359, content: ，, id: KR3j0009_tls_001-bkkpn535}
+  - {type: 'tls:seg', offset: 2359, content: '', id: KR3j0009_tls_001-28a.17}
+  - {type: variant, offset: 2359, length: 0, content: '', SBCK: 也間頃}
+  - {type: variant, offset: 2359, length: 0, content: '', WYG: 間頃也}
+  - {type: variant, offset: 2359, length: 0, content: '', krp: 也間頃}
+  - {type: variant, offset: 2364, length: 1, content: 黃, SBCK: 黄}
+  - {type: variant, offset: 2364, length: 1, content: 黃, WYG: 黄}
+  - {type: variant, offset: 2364, length: 1, content: 黃, krp: 黄}
+  - {type: punctuation, offset: 2367, content: ：, id: KR3j0009_tls_001-bkkpn536}
+  - {type: 'tls:seg', offset: 2367, content: '', id: KR3j0009_tls_001-28a.18}
+  - {type: punctuation, offset: 2367, content: 「, id: KR3j0009_tls_001-bkkpn537}
+  - {type: punctuation, offset: 2370, content: ，, id: KR3j0009_tls_001-bkkpn538}
+  - {type: 'tls:seg', offset: 2370, content: '', id: KR3j0009_tls_001-28a.19}
+  - {type: variant, offset: 2374, length: 1, content: 為, SBCK: 爲}
+  - {type: variant, offset: 2374, length: 1, content: 為, krp: 爲}
+  - {type: punctuation, offset: 2376, content: ？, id: KR3j0009_tls_001-bkkpn539}
+  - {type: punctuation, offset: 2376, content: 」, id: KR3j0009_tls_001-bkkpn540}
+  - {type: 'tls:seg', offset: 2376, content: '', id: KR3j0009_tls_001-28a.20}
+  - {type: punctuation, offset: 2378, content: ：, id: KR3j0009_tls_001-bkkpn541}
+  - {type: 'tls:seg', offset: 2378, content: '', id: KR3j0009_tls_001-28a.21}
+  - {type: punctuation, offset: 2378, content: 「, id: KR3j0009_tls_001-bkkpn542}
+  - {type: variant, offset: 2379, length: 0, content: '', WYG: 可傳曰祁奚請老晉侯問嗣焉稱解狐其讐也將立之而卒又問對曰午也}
+  - {type: page-break, offset: 2379, content: '', id: KR3j0009_WYG_001-14b, image: WYG0848/WYG0848-0285b.png}
+  - {type: punctuation, offset: 2380, content: 。, id: KR3j0009_tls_001-bkkpn543}
+  - {type: punctuation, offset: 2380, content: 」, id: KR3j0009_tls_001-bkkpn544}
+  - {type: 'tls:seg', offset: 2380, content: '', id: KR3j0009_tls_001-28a.22}
+  - {type: variant, offset: 2380, length: 0, content: '', SBCK: 稱解狐其讐也將立之而卒傳曰祁奚請老晉侯問嗣焉午也可又問對曰}
+  - {type: variant, offset: 2380, length: 0, content: '', krp: 稱解狐其讐也將立之而卒傳曰祁奚請老晉侯問嗣焉午也可又問對曰}
+  - {type: punctuation, offset: 2383, content: ：, id: KR3j0009_tls_001-bkkpn545}
+  - {type: 'tls:seg', offset: 2383, content: '', id: KR3j0009_tls_001-28a.23}
+  - {type: punctuation, offset: 2383, content: 「, id: KR3j0009_tls_001-bkkpn546}
+  - {type: punctuation, offset: 2389, content: ？, id: KR3j0009_tls_001-bkkpn547}
+  - {type: punctuation, offset: 2389, content: 」, id: KR3j0009_tls_001-bkkpn548}
+  - {type: 'tls:seg', offset: 2389, content: '', id: KR3j0009_tls_001-28a.24}
+  - {type: punctuation, offset: 2391, content: ：, id: KR3j0009_tls_001-bkkpn549}
+  - {type: 'tls:seg', offset: 2391, content: '', id: KR3j0009_tls_001-28a.25}
+  - {type: punctuation, offset: 2391, content: 「, id: KR3j0009_tls_001-bkkpn550}
+  - {type: punctuation, offset: 2394, content: ，, id: KR3j0009_tls_001-bkkpn551}
+  - {type: 'tls:seg', offset: 2394, content: '', id: KR3j0009_tls_001-28a.26}
+  - {type: punctuation, offset: 2400, content: 。, id: KR3j0009_tls_001-bkkpn552}
+  - {type: punctuation, offset: 2400, content: 」, id: KR3j0009_tls_001-bkkpn553}
+  - {type: 'tls:seg', offset: 2400, content: '', id: KR3j0009_tls_001-28a.27}
+  - {type: punctuation, offset: 2403, content: ：, id: KR3j0009_tls_001-bkkpn554}
+  - {type: 'tls:seg', offset: 2403, content: '', id: KR3j0009_tls_001-28a.28}
+  - {type: punctuation, offset: 2403, content: 「, id: KR3j0009_tls_001-bkkpn555}
+  - {type: punctuation, offset: 2404, content: 。, id: KR3j0009_tls_001-bkkpn556}
+  - {type: punctuation, offset: 2404, content: 」, id: KR3j0009_tls_001-bkkpn557}
+  - {type: 'tls:seg', offset: 2404, content: '', id: KR3j0009_tls_001-28a.29}
+  - {type: punctuation, offset: 2408, content: 。, id: KR3j0009_tls_001-bkkpn558}
+  - {type: 'tls:seg', offset: 2408, content: '', id: KR3j0009_tls_001-28a.30}
+  - {type: punctuation, offset: 2413, content: 。, id: KR3j0009_tls_001-bkkpn559}
+  - {type: xml-element, offset: 2413, content: '', id: KR3j0009_tls_001-bkkxmlele124}
+  - {type: xml-element, offset: 2413, content: '', id: KR3j0009_tls_001-bkkxmlele125}
+  - {type: 'tls:seg', offset: 2413, content: '', id: KR3j0009_tls_001-28a.31}
+  - {type: punctuation, offset: 2418, content: ：, id: KR3j0009_tls_001-bkkpn560}
+  - {type: 'tls:seg', offset: 2418, content: '', id: KR3j0009_tls_001-28a.32}
+  - {type: punctuation, offset: 2418, content: 「, id: KR3j0009_tls_001-bkkpn561}
+  - {type: punctuation, offset: 2420, content: ！, id: KR3j0009_tls_001-bkkpn562}
+  - {type: 'tls:seg', offset: 2420, content: '', id: KR3j0009_tls_001-28a.33}
+  - {type: variant, offset: 2421, length: 1, content: 黃, SBCK: 黄}
+  - {type: variant, offset: 2421, length: 1, content: 黃, WYG: 黄}
+  - {type: variant, offset: 2421, length: 1, content: 黃, krp: 黄}
+  - {type: punctuation, offset: 2426, content: ，, id: KR3j0009_tls_001-bkkpn563}
+  - {type: 'tls:seg', offset: 2426, content: '', id: KR3j0009_tls_001-28a.34}
+  - {type: variant, offset: 2430, length: 1, content: 讎, SBCK: 讐}
+  - {type: variant, offset: 2430, length: 1, content: 讎, WYG: 讐}
+  - {type: variant, offset: 2430, length: 1, content: 讎, krp: 讐}
+  - {type: punctuation, offset: 2431, content: ，, id: KR3j0009_tls_001-bkkpn564}
+  - {type: 'tls:seg', offset: 2431, content: '', id: KR3j0009_tls_001-28a.35}
+  - {type: variant, offset: 2431, length: 1, content: 內, SBCK: 内}
+  - {type: variant, offset: 2431, length: 1, content: 內, WYG: 内}
+  - {type: variant, offset: 2431, length: 1, content: 內, krp: 内}
+  - {type: punctuation, offset: 2436, content: 。, id: KR3j0009_tls_001-bkkpn565}
+  - {type: punctuation, offset: 2436, content: 」, id: KR3j0009_tls_001-bkkpn566}
+  - {type: 'tls:seg', offset: 2436, content: '', id: KR3j0009_tls_001-28a.36}
+  - {type: variant, offset: 2437, length: 1, content: 黃, SBCK: 黄}
+  - {type: variant, offset: 2437, length: 1, content: 黃, WYG: 黄}
+  - {type: variant, offset: 2437, length: 1, content: 黃, krp: 黄}
+  - {type: punctuation, offset: 2443, content: 。, id: KR3j0009_tls_001-bkkpn567}
+  - {type: xml-element, offset: 2443, content: '', id: KR3j0009_tls_001-bkkxmlele126}
+  - {type: xml-element, offset: 2443, content: '', id: KR3j0009_tls_001-bkkxmlele127}
+  - {type: 'tls:seg', offset: 2443, content: '', id: KR3j0009_tls_001-29a.1}
+  - {type: 'tls:seg', offset: 2443, content: '', id: KR3j0009_tls_001-29a.2}
+  - {type: substitution, offset: 2446, original: 鉅, replacement: 巨, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0038}}
+  - {type: variant, offset: 2449, length: 1, content: 𪏆, SBCK: 䵍}
+  - {type: variant, offset: 2449, length: 1, content: 𪏆, WYG: 䵍}
+  - {type: variant, offset: 2449, length: 1, content: 𪏆, krp: 䵍}
+  - {type: punctuation, offset: 2450, content: ，, id: KR3j0009_tls_001-bkkpn568}
+  - {type: 'tls:seg', offset: 2450, content: '', id: KR3j0009_tls_001-29a.3}
+  - {type: punctuation, offset: 2452, content: ，, id: KR3j0009_tls_001-bkkpn569}
+  - {type: 'tls:seg', offset: 2452, content: '', id: KR3j0009_tls_001-29a.4}
+  - {type: variant, offset: 2452, length: 0, content: '', SBCK: 稱腹䵍字鉅姓子通車笔之笔也䵍讀曰}
+  - {type: page-break, offset: 2452, content: '', id: KR3j0009_SBCK_001-12b}
+  - {type: variant, offset: 2452, length: 0, content: '', WYG: 鉅姓子通稱腹䵍字也䵍讀曰車􅀢之􅀢}
+  - {type: variant, offset: 2452, length: 0, content: '', krp: 稱腹䵍字鉅姓子通車笔之笔也䵍讀曰}
+  - {type: punctuation, offset: 2456, content: ，, id: KR3j0009_tls_001-bkkpn570}
+  - {type: 'tls:seg', offset: 2456, content: '', id: KR3j0009_tls_001-29a.5}
+  - {type: punctuation, offset: 2460, content: ：, id: KR3j0009_tls_001-bkkpn571}
+  - {type: 'tls:seg', offset: 2460, content: '', id: KR3j0009_tls_001-29a.6}
+  - {type: punctuation, offset: 2460, content: 「, id: KR3j0009_tls_001-bkkpn572}
+  - {type: punctuation, offset: 2466, content: ，, id: KR3j0009_tls_001-bkkpn573}
+  - {type: 'tls:seg', offset: 2466, content: '', id: KR3j0009_tls_001-29a.7}
+  - {type: punctuation, offset: 2471, content: ，, id: KR3j0009_tls_001-bkkpn574}
+  - {type: 'tls:seg', offset: 2471, content: '', id: KR3j0009_tls_001-29a.8}
+  - {type: variant, offset: 2473, length: 1, content: 已, SBCK: 巳}
+  - {type: variant, offset: 2473, length: 1, content: 已, krp: 巳}
+  - {type: punctuation, offset: 2479, content: ，, id: KR3j0009_tls_001-bkkpn575}
+  - {type: 'tls:seg', offset: 2479, content: '', id: KR3j0009_tls_001-29a.9}
+  - {type: variant, offset: 2479, length: 0, content: '', SBCK: 公子異人惠王秦孝}
+  - {type: variant, offset: 2479, length: 0, content: '', WYG: 惠王秦孝公子異人}
+  - {type: variant, offset: 2479, length: 0, content: '', krp: 公子異人惠王秦孝}
+  - {type: punctuation, offset: 2488, content: 。, id: KR3j0009_tls_001-bkkpn576}
+  - {type: punctuation, offset: 2488, content: 」, id: KR3j0009_tls_001-bkkpn577}
+  - {type: xml-element, offset: 2488, content: '', id: KR3j0009_tls_001-bkkxmlele128}
+  - {type: xml-element, offset: 2488, content: '', id: KR3j0009_tls_001-bkkxmlele129}
+  - {type: 'tls:seg', offset: 2488, content: '', id: KR3j0009_tls_001-29a.10}
+  - {type: variant, offset: 2489, length: 1, content: 𪏆, SBCK: 䵍}
+  - {type: variant, offset: 2489, length: 1, content: 𪏆, WYG: 䵍}
+  - {type: variant, offset: 2489, length: 1, content: 𪏆, krp: 䵍}
+  - {type: punctuation, offset: 2492, content: ：, id: KR3j0009_tls_001-bkkpn578}
+  - {type: 'tls:seg', offset: 2492, content: '', id: KR3j0009_tls_001-29a.11}
+  - {type: punctuation, offset: 2492, content: 「, id: KR3j0009_tls_001-bkkpn579}
+  - {type: punctuation, offset: 2497, content: ：, id: KR3j0009_tls_001-bkkpn580}
+  - {type: 'tls:seg', offset: 2497, content: '', id: KR3j0009_tls_001-29a.12}
+  - {type: punctuation, offset: 2497, content: 『, id: KR3j0009_tls_001-bkkpn581}
+  - {type: punctuation, offset: 2501, content: ，, id: KR3j0009_tls_001-bkkpn582}
+  - {type: 'tls:seg', offset: 2501, content: '', id: KR3j0009_tls_001-29a.13}
+  - {type: punctuation, offset: 2505, content: 』, id: KR3j0009_tls_001-bkkpn583}
+  - {type: punctuation, offset: 2505, content: ，, id: KR3j0009_tls_001-bkkpn584}
+  - {type: 'tls:seg', offset: 2505, content: '', id: KR3j0009_tls_001-29a.14}
+  - {type: punctuation, offset: 2513, content: 。, id: KR3j0009_tls_001-bkkpn585}
+  - {type: 'tls:seg', offset: 2513, content: '', id: KR3j0009_tls_001-29a.15}
+  - {type: punctuation, offset: 2519, content: ，, id: KR3j0009_tls_001-bkkpn586}
+  - {type: 'tls:seg', offset: 2519, content: '', id: KR3j0009_tls_001-29a.16}
+  - {type: page-break, offset: 2524, content: '', id: KR3j0009_WYG_001-15a, image: WYG0848/WYG0848-0285c.png}
+  - {type: punctuation, offset: 2525, content: 。, id: KR3j0009_tls_001-bkkpn587}
+  - {type: 'tls:seg', offset: 2525, content: '', id: KR3j0009_tls_001-29a.17}
+  - {type: variant, offset: 2527, length: 1, content: 為, SBCK: 爲}
+  - {type: variant, offset: 2527, length: 1, content: 為, krp: 爲}
+  - {type: variant, offset: 2529, length: 0, content: '', SBCK: 賜也受}
+  - {type: variant, offset: 2529, length: 0, content: '', krp: 賜也受}
+  - {type: punctuation, offset: 2530, content: ，, id: KR3j0009_tls_001-bkkpn588}
+  - {type: 'tls:seg', offset: 2530, content: '', id: KR3j0009_tls_001-29a.18}
+  - {type: variant, offset: 2530, length: 0, content: '', WYG: 受賜也}
+  - {type: punctuation, offset: 2535, content: ，, id: KR3j0009_tls_001-bkkpn589}
+  - {type: 'tls:seg', offset: 2535, content: '', id: KR3j0009_tls_001-29a.19}
+  - {type: variant, offset: 2536, length: 1, content: 𪏆, SBCK: 䵍}
+  - {type: variant, offset: 2536, length: 1, content: 𪏆, WYG: 䵍}
+  - {type: variant, offset: 2536, length: 1, content: 𪏆, krp: 䵍}
+  - {type: punctuation, offset: 2545, content: 。, id: KR3j0009_tls_001-bkkpn590}
+  - {type: punctuation, offset: 2545, content: 」, id: KR3j0009_tls_001-bkkpn591}
+  - {type: xml-element, offset: 2545, content: '', id: KR3j0009_tls_001-bkkxmlele130}
+  - {type: xml-element, offset: 2545, content: '', id: KR3j0009_tls_001-bkkxmlele131}
+  - {type: 'tls:seg', offset: 2545, content: '', id: KR3j0009_tls_001-29a.20}
+  - {type: variant, offset: 2545, length: 0, content: '', SBCK: 殺其子也欲必以行之}
+  - {type: variant, offset: 2545, length: 0, content: '', WYG: 欲必以行之殺其子也}
+  - {type: variant, offset: 2545, length: 0, content: '', krp: 殺其子也欲必以行之}
+  - {type: punctuation, offset: 2549, content: ，, id: KR3j0009_tls_001-bkkpn592}
+  - {type: 'tls:seg', offset: 2549, content: '', id: KR3j0009_tls_001-29a.21}
+  - {type: punctuation, offset: 2553, content: 。, id: KR3j0009_tls_001-bkkpn593}
+  - {type: 'tls:seg', offset: 2553, content: '', id: KR3j0009_tls_001-29a.22}
+  - {type: punctuation, offset: 2559, content: ，, id: KR3j0009_tls_001-bkkpn594}
+  - {type: 'tls:seg', offset: 2559, content: '', id: KR3j0009_tls_001-29a.23}
+  - {type: variant, offset: 2559, length: 0, content: '', SBCK: 也私愛}
+  - {type: variant, offset: 2559, length: 0, content: '', WYG: 私愛也}
+  - {type: variant, offset: 2559, length: 0, content: '', krp: 也私愛}
+  - {type: punctuation, offset: 2566, content: ，, id: KR3j0009_tls_001-bkkpn595}
+  - {type: 'tls:seg', offset: 2566, content: '', id: KR3j0009_tls_001-29a.24}
+  - {type: variant, offset: 2566, length: 0, content: '', SBCK: 行之忍也忍讀曰仁}
+  - {type: variant, offset: 2566, length: 0, content: '', WYG: 忍讀曰仁行之忍也}
+  - {type: variant, offset: 2566, length: 0, content: '', krp: 行之忍也忍讀曰仁}
+  - {type: substitution, offset: 2566, original: 鉅, replacement: 巨, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0038}}
+  - {type: punctuation, offset: 2572, content: 。, id: KR3j0009_tls_001-bkkpn596}
+  - {type: xml-element, offset: 2572, content: '', id: KR3j0009_tls_001-bkkxmlele132}
+  - {type: xml-element, offset: 2572, content: '', id: KR3j0009_tls_001-bkkxmlele133}
+  - {type: 'tls:seg', offset: 2572, content: '', id: KR3j0009_tls_001-30a.1}
+  - {type: 'tls:seg', offset: 2572, content: '', id: KR3j0009_tls_001-30a.2}
+  - {type: punctuation, offset: 2580, content: ，, id: KR3j0009_tls_001-bkkpn597}
+  - {type: 'tls:seg', offset: 2580, content: '', id: KR3j0009_tls_001-30a.3}
+  - {type: variant, offset: 2583, length: 1, content: 為, SBCK: 爲}
+  - {type: variant, offset: 2583, length: 1, content: 為, krp: 爲}
+  - {type: punctuation, offset: 2585, content: 。, id: KR3j0009_tls_001-bkkpn598}
+  - {type: 'tls:seg', offset: 2585, content: '', id: KR3j0009_tls_001-30a.4}
+  - {type: punctuation, offset: 2594, content: ，, id: KR3j0009_tls_001-bkkpn599}
+  - {type: 'tls:seg', offset: 2594, content: '', id: KR3j0009_tls_001-30a.5}
+  - {type: variant, offset: 2598, length: 1, content: 為, SBCK: 爲}
+  - {type: variant, offset: 2598, length: 1, content: 為, krp: 爲}
+  - {type: punctuation, offset: 2601, content: 。, id: KR3j0009_tls_001-bkkpn600}
+  - {type: 'tls:seg', offset: 2601, content: '', id: KR3j0009_tls_001-30a.6}
+  - {type: punctuation, offset: 2607, content: ，, id: KR3j0009_tls_001-bkkpn601}
+  - {type: 'tls:seg', offset: 2607, content: '', id: KR3j0009_tls_001-30a.7}
+  - {type: variant, offset: 2608, length: 1, content: 暴, SBCK: 􅍊}
+  - {type: punctuation, offset: 2612, content: ，, id: KR3j0009_tls_001-bkkpn602}
+  - {type: 'tls:seg', offset: 2612, content: '', id: KR3j0009_tls_001-30a.8}
+  - {type: punctuation, offset: 2619, content: ，, id: KR3j0009_tls_001-bkkpn603}
+  - {type: 'tls:seg', offset: 2619, content: '', id: KR3j0009_tls_001-30a.9}
+  - {type: variant, offset: 2622, length: 1, content: 為, SBCK: 爲}
+  - {type: variant, offset: 2622, length: 1, content: 為, krp: 爲}
+  - {type: punctuation, offset: 2625, content: ，, id: KR3j0009_tls_001-bkkpn604}
+  - {type: 'tls:seg', offset: 2625, content: '', id: KR3j0009_tls_001-30a.10}
+  - {type: page-break, offset: 2631, content: '', id: KR3j0009_SBCK_001-13a}
+  - {type: variant, offset: 2632, length: 1, content: 暴, SBCK: 􅍊}
+  - {type: punctuation, offset: 2636, content: ，, id: KR3j0009_tls_001-bkkpn605}
+  - {type: 'tls:seg', offset: 2636, content: '', id: KR3j0009_tls_001-30a.11}
+  - {type: variant, offset: 2641, length: 1, content: 為, SBCK: 爲}
+  - {type: variant, offset: 2641, length: 1, content: 為, krp: 爲}
+  - {type: punctuation, offset: 2645, content: 。, id: KR3j0009_tls_001-bkkpn606}
+  - {type: xml-element, offset: 2645, content: '', id: KR3j0009_tls_001-bkkxmlele134}
+  - {type: xml-element, offset: 2645, content: '', id: KR3j0009_tls_001-bkkxmlele135}
+  - {type: variant, offset: 2645, length: 0, content: '', SBCK: 其愛雖小必濟傳曰作事威克私枉則不可以爲王伯君矣故曰誅暴而弗私也假令有所呂氏春秋第一卷終}
+  - {type: page-break, offset: 2645, content: '', id: KR3j0009_SBCK_001-13b}
+  - {type: variant, offset: 2645, length: 0, content: '', WYG: 傳曰作事威克其愛雖小必濟故曰誅暴而弗私也假令有所私枉則不可以為王伯君矣呂氏春秋卷一}
+  - {type: page-break, offset: 2645, content: '', id: KR3j0009_WYG_001-15b, image: WYG0848/WYG0848-0285d.png}
+  - {type: variant, offset: 2645, length: 0, content: '', krp: 其愛雖小必濟傳曰作事威克私枉則不可以爲王伯君矣故曰誅暴而弗私也假令有所呂氏春秋第一卷終}
+  back: []
+hash: sha256:2a8cb5e18928722ff9247032e0324283b08c70d2cc0e82bf19d3fb0bacdc9161

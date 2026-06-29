@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR3j0009/WYG/v1/juan/25
+seq: 25
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 呂氏春秋
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-09-11 03:55:33.188412'
+  source:
+    repository: kanripo
+    path: KR3j0009/KR3j0009_025.txt
+hash: sha256:fcd0468fd843fe09a332bb1d5f2318aa88095bc9bc4b54041c0361d26f5ccd06

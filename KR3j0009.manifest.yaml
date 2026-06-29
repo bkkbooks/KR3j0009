@@ -1,0 +1,599 @@
+canonical_identifier: bkk:krp/KR3j0009/v1
+canonical_location: https://kanripo.org/bkk/KR3j0009/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 呂氏春秋
+  identifiers:
+    krp: KR3j0009
+  tags:
+    kr-categories: KR3j
+    tls-internal:
+    - core
+    - swl
+    - tr-en
+    - tr-zh
+    - tr-de
+    tls-dates: dat08110
+  source:
+    repository: tls-texts
+    path: data/tls/KR3j0009.xml
+  edition:
+    short: bkk
+editions:
+- short: SBCK
+  label: 【四部叢刊】
+- short: WYG
+  label: 【四庫全書・文淵閣】
+- short: krp
+assets:
+  parts:
+  - {seq: 1, filename: KR3j0009_001.yaml, hash: 'sha256:e57cc6769d491ac026ed203e6ad934405ac7836eebd8287265d4bd490b8d3c77'}
+  - {seq: 2, filename: KR3j0009_002.yaml, hash: 'sha256:c3b050fcbdccfb1a61a40260f78bd889f93dda7282ffe6a69a7358dd9677f94d'}
+  - {seq: 3, filename: KR3j0009_003.yaml, hash: 'sha256:076ab27ad246e43bd1d35773945d1c5cc60f049f5568da85a349f098ead5a639'}
+  - {seq: 4, filename: KR3j0009_004.yaml, hash: 'sha256:0f583f5f3ca96b7cede0a373ec8a0d5cadf04d598cc5d42e41f90da15871ccdf'}
+  - {seq: 5, filename: KR3j0009_005.yaml, hash: 'sha256:6d4a68c2078b55f0ca91aaf69c436b66babfe559e1269ba2551d837dc6c7797d'}
+  - {seq: 6, filename: KR3j0009_006.yaml, hash: 'sha256:9b0bdb5228b6e5c29ecdba24c4d64ab1373238d43d64f52ffd11e8ea2e905503'}
+  - {seq: 7, filename: KR3j0009_007.yaml, hash: 'sha256:85097aa899fdf90542a295845c5562ffba1fbf5fd403075d0c85156bc2c4261b'}
+  - {seq: 8, filename: KR3j0009_008.yaml, hash: 'sha256:4bf7ee8d9570ab0eedb5e7ccf30e896aa2711181824c7a6f8a4f7dd515ee708d'}
+  - {seq: 9, filename: KR3j0009_009.yaml, hash: 'sha256:f089a4fff70fd34b4d8879be561684085bbbcb80457aed302fbcb9607a4a2d63'}
+  - {seq: 10, filename: KR3j0009_010.yaml, hash: 'sha256:5ef02a903fad1af08581c228b059934147e8a964a0d81f908294d9e227faf373'}
+  - {seq: 11, filename: KR3j0009_011.yaml, hash: 'sha256:819f376b0a8c9e69954641c4e155dd23c6b450e4af7c5d67b4aae8c82893175b'}
+  - {seq: 12, filename: KR3j0009_012.yaml, hash: 'sha256:89d6db01d9b5bd2b16c03eb15c83e9d8369575acce7fdb119e0a490bfd6d9861'}
+  - {seq: 13, filename: KR3j0009_013.yaml, hash: 'sha256:5ef41659570b9010b124ede63451bd76ddabd072c49f0327273390864018e11e'}
+  - {seq: 14, filename: KR3j0009_014.yaml, hash: 'sha256:80319b10ccdb2229aaf06fe2eafd2305794e34adf6e265b48a764e401b2792ca'}
+  - {seq: 15, filename: KR3j0009_015.yaml, hash: 'sha256:e51c6458b2005ea9e9dacd0ee77fbf772ebab7b7fa7facc73e82930b8634724e'}
+  - {seq: 16, filename: KR3j0009_016.yaml, hash: 'sha256:65900a3b75a8d5842fbb83cb8beca3f1770b761d24fe83251779f541798aba7a'}
+  - {seq: 17, filename: KR3j0009_017.yaml, hash: 'sha256:527ec38ab3c1d7a0e46834b933f025f06e5064b223c3a4a85067ac0e8d8303a3'}
+  - {seq: 18, filename: KR3j0009_018.yaml, hash: 'sha256:bef35ee8e7d960740831d26e52762f17ab9bc88ba44f3a596db164138640a478'}
+  - {seq: 19, filename: KR3j0009_019.yaml, hash: 'sha256:d778c4b96bca411a5201501747a2d14468046e30df7a88f091fbbbc31f5c2c3e'}
+  - {seq: 20, filename: KR3j0009_020.yaml, hash: 'sha256:4102b5175a4c642b1e3f75fd2e3ea092de42dd7d6c27048f6b4c71be351abff6'}
+  - {seq: 21, filename: KR3j0009_021.yaml, hash: 'sha256:332d8029b4ff384be9d3410fbc9640f804d726ea0431ab528b0f7ddad7342217'}
+  - {seq: 22, filename: KR3j0009_022.yaml, hash: 'sha256:c6aef55dea7f6d8ad28240c6dddc1ed80393577efee2758a88aa3dce24fd8b9a'}
+  - {seq: 23, filename: KR3j0009_023.yaml, hash: 'sha256:1ed628c7f89c31bc03100af18f09692cad927d14aca633c35ca8982a983f8136'}
+  - {seq: 24, filename: KR3j0009_024.yaml, hash: 'sha256:cbeff7b67c384fa260b7740f35626f623185d0d5016ba3539c3816d3c2c62a40'}
+  - {seq: 25, filename: KR3j0009_025.yaml, hash: 'sha256:af48dd65fa29379f3d45aeb6489b5712d7cca6029700a8b27ed4227dc567f5e8'}
+  - {seq: 26, filename: KR3j0009_026.yaml, hash: 'sha256:be6c655a2626aaa94133063fc7831dce7dcd6d75e7ef791574a7180af939ead3'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR3j0009_001.markers.yaml, hash: 'sha256:2a8cb5e18928722ff9247032e0324283b08c70d2cc0e82bf19d3fb0bacdc9161'}
+  - {seq: 2, role: markers, filename: assets/KR3j0009_002.markers.yaml, hash: 'sha256:d09d380b120b39db90a1fb71965fe6cbca6451ddc49c8fa166603c8180e298b2'}
+  - {seq: 3, role: markers, filename: assets/KR3j0009_003.markers.yaml, hash: 'sha256:f3664d2ee58e518a9699819cbc308177e0c3326cb8748e6661f1d909f68ec7fe'}
+  - {seq: 4, role: markers, filename: assets/KR3j0009_004.markers.yaml, hash: 'sha256:ed938a0c3ae3e1f1f500050178ed3c04d27e8ab0e1a65aa311997e59f248b5a6'}
+  - {seq: 5, role: markers, filename: assets/KR3j0009_005.markers.yaml, hash: 'sha256:1abe12c4a2717437e976e42b736ca2f2189ccebbf55edc2558edff1f09ddb676'}
+  - {seq: 6, role: markers, filename: assets/KR3j0009_006.markers.yaml, hash: 'sha256:b0b214f49a2c2f307a7eb80acd9ce94ce040e06c3f6f61f89f9a1293e5875b7b'}
+  - {seq: 7, role: markers, filename: assets/KR3j0009_007.markers.yaml, hash: 'sha256:856e8dae3a3d751b680b56029ec6349837adb3ddc725104ea477ecc5de013fc4'}
+  - {seq: 8, role: markers, filename: assets/KR3j0009_008.markers.yaml, hash: 'sha256:a356c37b61b6a7706d103639aba3b65f827beeb2faa33aed33cee9b66c478af4'}
+  - {seq: 9, role: markers, filename: assets/KR3j0009_009.markers.yaml, hash: 'sha256:c60da5d5628df55795a5a580248c2ffde0c991d6ba4196272b4792d2f30ec0fd'}
+  - {seq: 10, role: markers, filename: assets/KR3j0009_010.markers.yaml, hash: 'sha256:c769c810d8d1c29b6078469c059e155ce09f727611b56daeec77fb34b26e843c'}
+  - {seq: 11, role: markers, filename: assets/KR3j0009_011.markers.yaml, hash: 'sha256:66fd9d0ccd5ee4ddf817d45a63c458e473cfbffe18c4f19fe264610eacca09dc'}
+  - {seq: 12, role: markers, filename: assets/KR3j0009_012.markers.yaml, hash: 'sha256:9aba2a55aced0c972b16253246d80527184266b8b3987839640e43df6a90f74b'}
+  - {seq: 13, role: markers, filename: assets/KR3j0009_013.markers.yaml, hash: 'sha256:37f7cfda00dc36c3a27201989c75ee5bcaed7a52c15fffb21ddcc0a8bf88b02e'}
+  - {seq: 14, role: markers, filename: assets/KR3j0009_014.markers.yaml, hash: 'sha256:92386e84f7fc46e64d7ef0c47668915bb69728f5badd907d6bb809aa229e3f5d'}
+  - {seq: 15, role: markers, filename: assets/KR3j0009_015.markers.yaml, hash: 'sha256:fd97ed0bdcd834ceee706fc9096eda0b4e45a1487ffcc41f3b450073fe13a7d0'}
+  - {seq: 16, role: markers, filename: assets/KR3j0009_016.markers.yaml, hash: 'sha256:1c4669bac322e5de685ea431d2b7b0b04ef648c75429d0218302953e77c2f46d'}
+  - {seq: 17, role: markers, filename: assets/KR3j0009_017.markers.yaml, hash: 'sha256:cdcb73bca40b70b4fcf8e33c784f73ed336fc3172a9c4d385e722aad029a6413'}
+  - {seq: 18, role: markers, filename: assets/KR3j0009_018.markers.yaml, hash: 'sha256:4b93a65a8f08b8c7fb112b68f405e1b779b757b5578eb010d1f5f1a1af2a8ebf'}
+  - {seq: 19, role: markers, filename: assets/KR3j0009_019.markers.yaml, hash: 'sha256:e5b475ab25a488d1ba33e3a1525b88c62d75248a93f2972f67237b944cb459e9'}
+  - {seq: 20, role: markers, filename: assets/KR3j0009_020.markers.yaml, hash: 'sha256:d8fee6dab37a4bbd212531bc1f7a5830547c08be37249a1c1e4f61f482997c5c'}
+  - {seq: 21, role: markers, filename: assets/KR3j0009_021.markers.yaml, hash: 'sha256:ebc1fd11663631112c90bdaeec1224a4daa2ebd36320cc96b866a5efcfa6d4f3'}
+  - {seq: 22, role: markers, filename: assets/KR3j0009_022.markers.yaml, hash: 'sha256:01b96e4a1499b6dd21a46d65ae5279a5b4e830179af85e1521df5b1f376e8810'}
+  - {seq: 23, role: markers, filename: assets/KR3j0009_023.markers.yaml, hash: 'sha256:613e812923ecb0373f90aea66d7d23fddab8bd4a60c3a5883ce8a8066ac16e46'}
+  - {seq: 24, role: markers, filename: assets/KR3j0009_024.markers.yaml, hash: 'sha256:b7dbb3edde11b7a23c10b7b9cc3c7cf4e2a580ab751801e6d203f152d445f934'}
+  - {seq: 25, role: markers, filename: assets/KR3j0009_025.markers.yaml, hash: 'sha256:5361b5d88373d8587c36e2c800ee31089c7039f87ff7760583047ae84e075073'}
+  - {seq: 26, role: markers, filename: assets/KR3j0009_026.markers.yaml, hash: 'sha256:3ebe4e3bfe4d4f0de770ab0e6732229a820bb3216cb93e797536f49833704c7d'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR3j0009_tls_001-1a.3-h
+    span:
+    - body
+    - 0
+    - 2645
+  label: 孟春紀第一
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3j0009_tls_001-1a.3-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 孟春紀第一
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3j0009_tls_002-1a.3-h
+    span:
+    - body
+    - 0
+    - 2851
+  label: 仲春紀第二
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3j0009_tls_002-1a.3-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 仲春紀第二
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3j0009_tls_003-1a.3-h
+    span:
+    - body
+    - 0
+    - 2787
+  label: 季春紀第三
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR3j0009_tls_003-1a.3-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 季春紀第三
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR3j0009_tls_004-1a.3-h
+    span:
+    - body
+    - 0
+    - 2754
+  label: 孟夏紀第四
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR3j0009_tls_004-1a.3-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 孟夏紀第四
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR3j0009_tls_005-1a.3-h
+    span:
+    - body
+    - 0
+    - 2760
+  label: 仲夏紀第五
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR3j0009_tls_005-1a.3-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 仲夏紀第五
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR3j0009_tls_006-1a.3-h
+    span:
+    - body
+    - 0
+    - 2773
+  label: 季夏紀第六
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR3j0009_tls_006-1a.3-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 季夏紀第六
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR3j0009_tls_007-2a.1-h
+    span:
+    - body
+    - 0
+    - 2608
+  label: 孟秋紀第七
+  type: section
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR3j0009_tls_007-2a.1-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 孟秋紀第七
+  type: section
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR3j0009_tls_008-2a.1-h
+    span:
+    - body
+    - 0
+    - 2620
+  label: 仲秋紀第八
+  type: section
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR3j0009_tls_008-2a.1-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 仲秋紀第八
+  type: section
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR3j0009_tls_009-2a.1-h
+    span:
+    - body
+    - 0
+    - 2726
+  label: 季秋紀第九
+  type: section
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR3j0009_tls_009-2a.1-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 季秋紀第九
+  type: section
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR3j0009_tls_010-2a.1-h
+    span:
+    - body
+    - 0
+    - 2923
+  label: 孟冬紀第十
+  type: section
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR3j0009_tls_010-2a.1-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 孟冬紀第十
+  type: section
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR3j0009_tls_011-2a.1-h
+    span:
+    - body
+    - 0
+    - 2968
+  label: 仲冬紀第十一
+  type: section
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR3j0009_tls_011-2a.1-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 仲冬紀第十一
+  type: section
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR3j0009_tls_012-2a.1-h
+    span:
+    - body
+    - 0
+    - 2852
+  label: 季冬紀第十二
+  type: section
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR3j0009_tls_012-2a.1-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 季冬紀第十二
+  type: section
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR3j0009_tls_013-1a.3-h
+    span:
+    - body
+    - 0
+    - 3875
+  label: 有始覽第一
+  type: section
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR3j0009_tls_013-1a.3-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 有始覽第一
+  type: section
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR3j0009_tls_014-1a.3-h
+    span:
+    - body
+    - 0
+    - 6387
+  label: 孝行覽第二
+  type: section
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR3j0009_tls_014-1a.3-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 孝行覽第二
+  type: section
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR3j0009_tls_015-1a.3-h
+    span:
+    - body
+    - 0
+    - 6465
+  label: 慎大覽第三
+  type: section
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR3j0009_tls_015-1a.3-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 慎大覽第三
+  type: section
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR3j0009_tls_016-1a.3-h
+    span:
+    - body
+    - 0
+    - 6263
+  label: 先識覽第四
+  type: section
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR3j0009_tls_016-1a.3-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 先識覽第四
+  type: section
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR3j0009_tls_017-1a.3-h
+    span:
+    - body
+    - 0
+    - 5892
+  label: 審分覽第五
+  type: section
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR3j0009_tls_017-1a.3-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 審分覽第五
+  type: section
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR3j0009_tls_018-1a.3-h
+    span:
+    - body
+    - 0
+    - 6378
+  label: 審應覽第六
+  type: section
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR3j0009_tls_018-1a.3-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 審應覽第六
+  type: section
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR3j0009_tls_019-1a.3-h
+    span:
+    - body
+    - 0
+    - 6475
+  label: 離俗覽第七
+  type: section
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR3j0009_tls_019-1a.3-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 離俗覽第七
+  type: section
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR3j0009_tls_020-1a.3-h
+    span:
+    - body
+    - 0
+    - 6303
+  label: 恃君覽第八
+  type: section
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR3j0009_tls_020-1a.3-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 恃君覽第八
+  type: section
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR3j0009_tls_021-1a.3-h
+    span:
+    - body
+    - 0
+    - 3231
+  label: 開春論第一
+  type: section
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR3j0009_tls_021-1a.3-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 開春論第一
+  type: section
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR3j0009_tls_022-1a.3-h
+    span:
+    - body
+    - 0
+    - 3419
+  label: 慎行論第二
+  type: section
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR3j0009_tls_022-1a.3-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 慎行論第二
+  type: section
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR3j0009_tls_023-1a.3-h
+    span:
+    - body
+    - 0
+    - 3378
+  label: 貴直論第三
+  type: section
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR3j0009_tls_023-1a.3-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 貴直論第三
+  type: section
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR3j0009_tls_024-1a.3-h
+    span:
+    - body
+    - 0
+    - 3360
+  label: 不苟論第四
+  type: section
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR3j0009_tls_024-1a.3-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 不苟論第四
+  type: section
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR3j0009_tls_025-1a.3-h
+    span:
+    - body
+    - 0
+    - 3439
+  label: 似順論第五
+  type: section
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR3j0009_tls_025-1a.3-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 似順論第五
+  type: section
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR3j0009_tls_026-1a.3-h
+    span:
+    - body
+    - 0
+    - 3453
+  label: 士容論第六
+  type: section
+  level: 1
+hash: sha256:141ab9e8cde43ce6448a19f53682732995955a8f303f4137f6fd2e531cb83969
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
