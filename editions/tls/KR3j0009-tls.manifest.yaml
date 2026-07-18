@@ -51,7 +51,7 @@ assets:
   - {seq: 26, filename: KR3j0009_026-tls.yaml, hash: 'sha256:0f3320b12c4be9c525940ed1feedb16f9c69d3a7377d138e7ff03cf92a8378ff'}
   markers:
   - {seq: 1, role: markers, filename: assets/KR3j0009_001-tls.markers.yaml, hash: 'sha256:2c6f9553f6d0810eb43167731674833a419bb137f0d12e9f926dabbb647fbd96'}
-  - {seq: 2, role: markers, filename: assets/KR3j0009_002-tls.markers.yaml, hash: 'sha256:ff92be99f79364291a370aa54bdacc05e08134d32a40bb91a3651f6173f0db5f'}
+  - {seq: 2, role: markers, filename: assets/KR3j0009_002-tls.markers.yaml, hash: 'sha256:e2e02ea7e4df06649dd4ffc36678aecbe3f628e9bb27b8653f2faf3c382bfed5'}
   - {seq: 3, role: markers, filename: assets/KR3j0009_003-tls.markers.yaml, hash: 'sha256:0b1b173bda93213375125254e1b4edb934375443021c51452b88a823edad19b2'}
   - {seq: 4, role: markers, filename: assets/KR3j0009_004-tls.markers.yaml, hash: 'sha256:c740b86ccbbefe6ba2c85658dee4141eb1d16a1db6d09cdbb7b9a73fe843b290'}
   - {seq: 5, role: markers, filename: assets/KR3j0009_005-tls.markers.yaml, hash: 'sha256:0ce2205faf492a9ea463239fa2f42f48c26b4aec8260422fa7a74d885e688fac'}
@@ -60,7 +60,7 @@ assets:
   - {seq: 8, role: markers, filename: assets/KR3j0009_008-tls.markers.yaml, hash: 'sha256:5bfa3dc9785691674adcc965cbbb3700399bffc0e87af3221af36ed78ce724cb'}
   - {seq: 9, role: markers, filename: assets/KR3j0009_009-tls.markers.yaml, hash: 'sha256:279e39df33445e17462d2751762ffb67e2913eba6a6e8038a3d3087bd565d3c2'}
   - {seq: 10, role: markers, filename: assets/KR3j0009_010-tls.markers.yaml, hash: 'sha256:28a09139499d5190d1aaf51bb7e5a712f75e18ca36c4cc87319cd98ee42df85c'}
-  - {seq: 11, role: markers, filename: assets/KR3j0009_011-tls.markers.yaml, hash: 'sha256:2aed8365d60959551a2ce59a88f977209f315d6949afc283a73cff4a064c3545'}
+  - {seq: 11, role: markers, filename: assets/KR3j0009_011-tls.markers.yaml, hash: 'sha256:7385625fce4a9057d8af46a781907f73f9e53418c58dd993a9896138e3214e54'}
   - {seq: 12, role: markers, filename: assets/KR3j0009_012-tls.markers.yaml, hash: 'sha256:2d0a7ac98b77eb850be5d8ce37bc752ffca2f0e3643ed3a6d05bdb5454569156'}
   - {seq: 13, role: markers, filename: assets/KR3j0009_013-tls.markers.yaml, hash: 'sha256:4baf2e24691a8ece7ca0dbc40380e5462df268ec6e3a948e2ecf06f730d31a67'}
   - {seq: 14, role: markers, filename: assets/KR3j0009_014-tls.markers.yaml, hash: 'sha256:305e5fa9098a7af3fdc0531e20a450e9f1ff016889560c9c477cf5c94ee6e5a8'}
@@ -587,4 +587,4 @@ table_of_contents:
   label: 士容論第六
   type: section
   level: 1
-hash: sha256:7f7e30ab8a0e30d631d8e4c688ab7c104c19e676d7fca6fc10924ca4e2d8afe5
+hash: sha256:1a0b7dafd892766179c11932d0e62752e637ddcc4dc50f0566150134ff77219a

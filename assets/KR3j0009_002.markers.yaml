@@ -1068,6 +1068,7 @@ markers:
   - {type: variant, offset: 1312, length: 1, content: 腫, SBCK: ''}
   - {type: variant, offset: 1312, length: 1, content: 腫, WYG: ''}
   - {type: variant, offset: 1312, length: 1, content: 腫, krp: ''}
+  - {type: voice, offset: 1312, length: 1, name: note, id: n1}
   - {type: punctuation, offset: 1313, content: ), id: KR3j0009_tls_002-bkkpn294}
   - {type: punctuation, offset: 1313, content: ，, id: KR3j0009_tls_002-bkkpn295}
   - {type: 'tls:seg', offset: 1313, content: '', id: KR3j0009_tls_002-20a.8}
@@ -1808,6 +1809,7 @@ markers:
   - {type: variant, offset: 2275, length: 1, content: 平, SBCK: ''}
   - {type: variant, offset: 2275, length: 1, content: 平, WYG: ''}
   - {type: variant, offset: 2275, length: 1, content: 平, krp: ''}
+  - {type: voice, offset: 2275, length: 1, name: note, id: n2}
   - {type: punctuation, offset: 2276, content: ), id: KR3j0009_tls_002-bkkpn481}
   - {type: variant, offset: 2280, length: 1, content: 往, SBCK: 徃}
   - {type: variant, offset: 2280, length: 1, content: 往, krp: 徃}
@@ -2097,6 +2099,7 @@ markers:
   - {type: variant, offset: 2655, length: 2, content: 趣是, SBCK: ''}
   - {type: variant, offset: 2655, length: 2, content: 趣是, WYG: ''}
   - {type: variant, offset: 2655, length: 2, content: 趣是, krp: ''}
+  - {type: voice, offset: 2655, length: 1, name: note, id: n3}
   - {type: punctuation, offset: 2656, content: '?', id: KR3j0009_tls_002-bkkpn554}
   - {type: punctuation, offset: 2656, content: ), id: KR3j0009_tls_002-bkkpn555}
   - {type: punctuation, offset: 2656, content: 。, id: KR3j0009_tls_002-bkkpn556}
@@ -2119,6 +2122,7 @@ markers:
   - {type: variant, offset: 2677, length: 1, content: 趣, SBCK: ''}
   - {type: variant, offset: 2677, length: 1, content: 趣, WYG: ''}
   - {type: variant, offset: 2677, length: 1, content: 趣, krp: ''}
+  - {type: voice, offset: 2677, length: 1, name: note, id: n4}
   - {type: punctuation, offset: 2678, content: '?', id: KR3j0009_tls_002-bkkpn562}
   - {type: punctuation, offset: 2678, content: ), id: KR3j0009_tls_002-bkkpn563}
   - {type: punctuation, offset: 2678, content: ，, id: KR3j0009_tls_002-bkkpn564}
@@ -2140,6 +2144,7 @@ markers:
   - {type: variant, offset: 2695, length: 1, content: 趣, SBCK: ''}
   - {type: variant, offset: 2695, length: 1, content: 趣, WYG: ''}
   - {type: variant, offset: 2695, length: 1, content: 趣, krp: ''}
+  - {type: voice, offset: 2695, length: 1, name: note, id: n5}
   - {type: punctuation, offset: 2696, content: '?', id: KR3j0009_tls_002-bkkpn570}
   - {type: punctuation, offset: 2696, content: ), id: KR3j0009_tls_002-bkkpn571}
   - {type: punctuation, offset: 2697, content: ，, id: KR3j0009_tls_002-bkkpn572}
@@ -2173,6 +2178,7 @@ markers:
   - {type: variant, offset: 2726, length: 1, content: 趣, SBCK: 亂止亂何治之有故行不傳曰以化平化謂之治以民無肯歸走也異亂雖欲信利}
   - {type: variant, offset: 2726, length: 1, content: 趣, WYG: 傳曰以化平化謂之治以亂止亂何治之有故行不異亂雖欲信利民無肯歸走也}
   - {type: variant, offset: 2726, length: 1, content: 趣, krp: 亂止亂何治之有故行不傳曰以化平化謂之治以民無肯歸走也異亂雖欲信利}
+  - {type: voice, offset: 2726, length: 1, name: note, id: n6}
   - {type: punctuation, offset: 2727, content: '?', id: KR3j0009_tls_002-bkkpn580}
   - {type: punctuation, offset: 2727, content: ), id: KR3j0009_tls_002-bkkpn581}
   - {type: punctuation, offset: 2727, content: 。, id: KR3j0009_tls_002-bkkpn582}
@@ -2181,6 +2187,7 @@ markers:
   - {type: variant, offset: 2730, length: 1, content: 趣, SBCK: ''}
   - {type: variant, offset: 2730, length: 1, content: 趣, WYG: ''}
   - {type: variant, offset: 2730, length: 1, content: 趣, krp: ''}
+  - {type: voice, offset: 2730, length: 1, name: note, id: n7}
   - {type: punctuation, offset: 2731, content: '?', id: KR3j0009_tls_002-bkkpn584}
   - {type: punctuation, offset: 2731, content: ), id: KR3j0009_tls_002-bkkpn585}
   - {type: punctuation, offset: 2731, content: ，, id: KR3j0009_tls_002-bkkpn586}
@@ -2272,4 +2279,4 @@ markers:
   - {type: page-break, offset: 2851, content: '', id: KR3j0009_WYG_002-15b, image: WYG0848/WYG0848-0293b.png}
   - {type: variant, offset: 2851, length: 0, content: '', krp: 惡名故曰必由其理爲善得善名爲惡得吕氏春秋第二卷終}
   back: []
-hash: sha256:c4b9d6c5ac9a1fb9a40437fc3b26acefbbef4244c7026fefeae1f547a78e99ca
+hash: sha256:93da8a17e27537e64029450cf2ef9eec99771c19b8f26b1a4803a4a7bb77274a

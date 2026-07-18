@@ -1541,6 +1541,7 @@ markers:
   - {type: variant, offset: 1975, length: 2, content: 穀毃, WYG: 糓}
   - {type: variant, offset: 1975, length: 2, content: 穀毃, krp: 糓}
   - {type: punctuation, offset: 1976, content: (, id: KR3j0009_tls_011-bkkpn466}
+  - {type: voice, offset: 1976, length: 1, name: note, id: n1}
   - {type: punctuation, offset: 1977, content: ), id: KR3j0009_tls_011-bkkpn467}
   - {type: punctuation, offset: 1980, content: 。, id: KR3j0009_tls_011-bkkpn468}
   - {type: punctuation, offset: 1980, content: 」, id: KR3j0009_tls_011-bkkpn469}
@@ -2285,4 +2286,4 @@ markers:
   - {type: variant, offset: 2968, length: 0, content: '', WYG: 悖者不自知為悖故謂不悖者為悖吕氏春秋卷十一}
   - {type: variant, offset: 2968, length: 0, content: '', krp: 悖者不自知為悖故吕氏春秋第十一卷終}
   back: []
-hash: sha256:cc2d4b14e0523693eade09d19f9301c929d16a9d1a8af4f559eb1123ffcf8b37
+hash: sha256:08494489ff9942d97757d003a013a89ee682a9f4c0004c742477c449ee2cb3a8

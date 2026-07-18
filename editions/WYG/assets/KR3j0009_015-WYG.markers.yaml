@@ -3452,9 +3452,10 @@ markers:
       ', id: KR3j0009_WYG_015-bkkkrnewl471}
   - {type: line-break, offset: 10051, content: '', id: KR3j0009_WYG_016-1a07}
   - {type: punctuation, offset: 10051, content: (, id: KR3j0009_WYG_015-bkkpn1123}
+  - {type: 'voice:problem', offset: 10051, length: 0, id: KR3j0009_WYG_015-bkkvprob1, source: parens, bucket: body, code: unmatched-open, message: unmatched '(' at offset 10051}
   - {type: line-break, offset: 10054, content: '', id: KR3j0009_WYG_016-1a08}
   - {type: 'kr:newline', offset: 10055, content: '
 
       ', id: KR3j0009_WYG_015-bkkkrnewl472}
   back: []
-hash: sha256:c88d2f5cd402042d8c1410314d378f9bcdcf3b7e3d692acdff9609dea254aa2f
+hash: sha256:e606cd908ba5517953ced8c64a0217a5bfd82b6f11ad82552dc19209ad535691
